@@ -216,9 +216,11 @@ nav:
   - Appendices:
       - List of Appendices: appendices/index.md
       - "A. Why PWM Servos Won't Work": appendices/pwm-servos/index.md
+      - "B. Unpacking": appendices/unpacking.md
 
   - Glossary: glossary.md
   - FAQ: faq.md
+  - "Teacher's Guide": teachers-guide/index.md
   - License: license.md
   - Contact: contact.md
 
@@ -350,7 +352,7 @@ extra:
   textbook_name: 'Controlling a Robot Arm'
   textbook_version: '0.1'
 
-  # Google Analytics — uncomment once a property ID exists:
-  # analytics:
-  #   provider: google
-  #   property: G-XXXXXXXXXX
+  # Google Analytics — property ID: G-RM2RYMCZQ1
+  analytics:
+    provider: google
+    property: G-RM2RYMCZQ1

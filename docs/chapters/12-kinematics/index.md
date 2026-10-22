@@ -170,7 +170,7 @@ One caution that is simple to test. The signs here are the signs of the URDF. Wh
 
 #### Diagram: Transform Chain Calculator
 
-<iframe src="../../sims/transform-chain-calculator/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/transform-chain-calculator/main.html" height="662px" width="100%" scrolling="no"></iframe>
 
 [Run the Transform Chain Calculator MicroSim fullscreen](../../sims/transform-chain-calculator/main.html){ .md-button .md-button--primary }
 
@@ -250,7 +250,7 @@ A target is an **unreachable target** when no angles can put the hand there, and
 
 #### Diagram: IK Target Classifier
 
-<iframe src="../../sims/ik-target-classifier/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/ik-target-classifier/main.html" height="662px" width="100%" scrolling="no"></iframe>
 
 [Run the IK Target Classifier MicroSim fullscreen](../../sims/ik-target-classifier/main.html){ .md-button .md-button--primary }
 
@@ -338,7 +338,7 @@ A **singular pose** is one where the Jacobian cannot be solved, because some dir
 
 #### Diagram: Singularity Spotter
 
-<iframe src="../../sims/singularity-spotter/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/singularity-spotter/main.html" height="627px" width="100%" scrolling="no"></iframe>
 
 [Run the Singularity Spotter MicroSim fullscreen](../../sims/singularity-spotter/main.html){ .md-button .md-button--primary }
 
@@ -378,12 +378,12 @@ The three classes: "Safe", "Near a singularity", "Singular". Eight elbow angles 
 | 4 | 45 degrees | 0.707 | Safe | abs(sin) is well above 0.3. |
 | 5 | 180 degrees | 0.000 | Singular | The arm is folded back on itself and the determinant is zero. |
 | 6 | -5 degrees | 0.087 | Near a singularity | The sign does not matter, and abs(sin) is below 0.3. |
-| 7 | 170 degrees | 0.174 | Near a singularity | The arm is almost folded back, and abs(sin) is below 0.3. |
+| 7 | 170 degrees | 0.174 | Near a singularity | The arm is almost folded back, and abs(sin) is below 0.3. The condition number is only 6.9 here, but one joint still needs about 280 degrees per second. |
 | 8 | 20 degrees | 0.342 | Safe | abs(sin) is above 0.3, so the pose is acceptable. |
 
-**Provenance:** The determinant l1 l2 sin(theta2) is from the chapter section "Singular Poses". The thresholds 0.02 and 0.3 are teaching values chosen for this sim, and the sim labels them "teaching thresholds".
+**Provenance:** The determinant l1 l2 sin(theta2) is from the chapter section "Singular Poses". The thresholds 0.01 and 0.3 are teaching values chosen for this sim, and the sim labels them "teaching thresholds".
 
-**Rules:** Singular: abs(sin(theta2)) < 0.02. Near a singularity: 0.02 <= abs(sin(theta2)) < 0.3. Safe: abs(sin(theta2)) >= 0.3. In Explore mode the determinant is l1 l2 abs(sin(theta2)), the condition number comes from the singular values of the Jacobian at theta1 = 20 degrees, and the joint speeds are shown as undefined when the class is Singular.
+**Rules:** Singular: abs(sin(theta2)) < 0.01, which at the slider's 1 degree step means only a straight arm (0 degrees) or a folded one (180 or -180 degrees). Near a singularity: 0.01 <= abs(sin(theta2)) < 0.3. Safe: abs(sin(theta2)) >= 0.3. In Explore mode the determinant is l1 l2 abs(sin(theta2)), the condition number comes from the singular values of the Jacobian at theta1 = 20 degrees, and the joint speeds are shown as undefined when the class is Singular.
 
 **Learner Activity:**
 

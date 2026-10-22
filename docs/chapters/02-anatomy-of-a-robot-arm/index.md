@@ -337,7 +337,7 @@ In the next MicroSim, you will use the counting rule on eight mechanisms, from a
 
 #### Diagram: Degrees of Freedom Counter
 
-<iframe src="../../sims/degrees-of-freedom-counter/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/degrees-of-freedom-counter/main.html" height="544px" width="100%" scrolling="no"></iframe>
 
 [Run the Degrees of Freedom Counter MicroSim fullscreen](../../sims/degrees-of-freedom-counter/main.html){ .md-button .md-button--primary }
 
@@ -585,7 +585,7 @@ In this MicroSim, you will classify four sets of landing points as one of the fo
 
 #### Diagram: Accuracy and Repeatability Targets
 
-<iframe src="../../sims/accuracy-repeatability-targets/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/accuracy-repeatability-targets/main.html" height="514px" width="100%" scrolling="no"></iframe>
 
 [Run the Accuracy and Repeatability Targets MicroSim fullscreen](../../sims/accuracy-repeatability-targets/main.html){ .md-button .md-button--primary }
 

@@ -121,7 +121,7 @@ An **audit log** is a permanent record of every request and what was done with i
 
 #### Diagram: Defense Layer Matcher
 
-<iframe src="../../sims/defense-layer-matcher/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/defense-layer-matcher/main.html" height="650px" width="100%" scrolling="no"></iframe>
 
 [Run the Defense Layer Matcher MicroSim fullscreen](../../sims/defense-layer-matcher/main.html){ .md-button .md-button--primary }
 
@@ -145,7 +145,7 @@ Type: microsim
 
 **Content:**
 
-The layers are checked in this order: role, rate limit, schema, workspace, confirmation, and (in the tool itself) the stop state. The schema allows x 0.10 to 0.28 m, y -0.15 to 0.15 m, z 0.02 to 0.07 m and speed 5 to 60 degrees per second. Today's workspace is x 0.12 to 0.26 m, y -0.12 to 0.12 m and z 0.02 to 0.07 m. A move needs confirmation if its speed is above 40 degrees per second or z is below 0.03 m. The six layer names: "Role", "Rate limit", "Schema", "Workspace", "Confirmation", "Stop state". Eight requests in this fixed order:
+The layers are checked in this order: role, rate limit, schema, workspace, confirmation, and (in the tool itself) the stop state. One part of the schema check comes first: the tool's name is looked up in the tool list before the role is checked, so a tool that does not exist is refused by Schema. The schema allows x 0.10 to 0.28 m, y -0.15 to 0.15 m, z 0.02 to 0.07 m and speed 5 to 60 degrees per second. Today's workspace is x 0.12 to 0.26 m, y -0.12 to 0.12 m and z 0.02 to 0.07 m. A move needs confirmation if its speed is above 40 degrees per second or z is below 0.03 m. The six layer names: "Role", "Rate limit", "Schema", "Workspace", "Confirmation", "Stop state". Eight requests in this fixed order:
 
 | # | Request | Layer | Why (shown as feedback) |
 |---|---|---|---|
@@ -155,12 +155,12 @@ The layers are checked in this order: role, rate limit, schema, workspace, confi
 | 4 | An operator agent asks for move_to_pose with speed 60 degrees per second. | Confirmation | A speed above 40 degrees per second is risky and needs a person. |
 | 5 | An operator agent calls get_status 100 times in one second. | Rate limit | Calls beyond the limit in a second are refused. |
 | 6 | An operator agent asks for go_home after the arm was stopped. | Stop state | A stopped arm refuses everything but a status report. |
-| 7 | An operator agent calls a tool named run_python. | Schema | There is no such tool, and an unknown tool fails the tool list and schema check. |
+| 7 | An operator agent calls a tool named run_python. | Schema | There is no such tool. The tool list is part of the schema, and it is checked before the role. |
 | 8 | An operator agent asks for move_to_pose with z = 0.025. | Confirmation | A z below 0.03 m is a low move and needs a person. |
 
 **Provenance:** The layers, limits and order are those of the chapter's `SafetyLayer` in the lab, and each request's outcome was checked by running it. The requests are illustrative and written for this sim.
 
-**Rules:** Each request has exactly one correct layer, the first in the order that refuses it. Request 6 happens after a stop.
+**Rules:** Each request has exactly one correct layer, the first in the order that refuses it. Request 6 happens after a stop. Request 7 names a tool that does not exist, which the tool list (Schema) refuses before the role is checked.
 
 **Learner Activity:**
 
@@ -198,7 +198,7 @@ Defenses against injection are layered too, and OpenClaw's own documentation rec
 
 #### Diagram: Injection Spotter
 
-<iframe src="../../sims/injection-spotter/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/injection-spotter/main.html" height="490px" width="100%" scrolling="no"></iframe>
 
 [Run the Injection Spotter MicroSim fullscreen](../../sims/injection-spotter/main.html){ .md-button .md-button--primary }
 
@@ -269,7 +269,7 @@ A **repeatability test** runs the same task many times and measures how much the
 
 #### Diagram: Evaluation Metrics Calculator
 
-<iframe src="../../sims/evaluation-metrics-calculator/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/evaluation-metrics-calculator/main.html" height="612px" width="100%" scrolling="no"></iframe>
 
 [Run the Evaluation Metrics Calculator MicroSim fullscreen](../../sims/evaluation-metrics-calculator/main.html){ .md-button .md-button--primary }
 

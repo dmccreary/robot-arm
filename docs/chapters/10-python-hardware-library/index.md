@@ -98,7 +98,7 @@ The next MicroSim lets you practise these conversions with the calibration of th
 
 #### Diagram: Unit Converter Drill
 
-<iframe src="../../sims/unit-converter-drill/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/unit-converter-drill/main.html" height="622px" width="100%" scrolling="no"></iframe>
 
 [Run the Unit Converter Drill MicroSim fullscreen](../../sims/unit-converter-drill/main.html){ .md-button .md-button--primary }
 
@@ -268,7 +268,7 @@ The next MicroSim practises seeing through the layers. You are given one call on
 
 #### Diagram: Driver Swap Tracer
 
-<iframe src="../../sims/driver-swap-tracer/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/driver-swap-tracer/main.html" height="644px" width="100%" scrolling="no"></iframe>
 
 [Run the Driver Swap Tracer MicroSim fullscreen](../../sims/driver-swap-tracer/main.html){ .md-button .md-button--primary }
 
@@ -362,7 +362,7 @@ but you cannot forget the second form's `finally`. The lab runs four versions of
 
 #### Diagram: With Block Predictor
 
-<iframe src="../../sims/with-block-predictor/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/with-block-predictor/main.html" height="664px" width="100%" scrolling="no"></iframe>
 
 [Run the With Block Predictor MicroSim fullscreen](../../sims/with-block-predictor/main.html){ .md-button .md-button--primary }
 

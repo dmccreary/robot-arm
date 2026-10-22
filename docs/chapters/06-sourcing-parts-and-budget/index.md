@@ -222,11 +222,11 @@ A **classroom parts order** multiplies a single build by the number of student t
 
 ### Cost Calculator
 
-A **cost calculator** is a tool that totals a BOM and adds the extras, and a spreadsheet or a Python script can be one. The first MicroSim here is a small one. You enter the sticker price, shipping, tax and fees of an order, and it shows the landed cost and the overhead. After you explore, four problems check that you can total an order yourself, including the project's own.
+A **cost calculator** is a tool that totals a BOM and adds the extras, and a spreadsheet or a Python script can be one. The first MicroSim here is a small one. You enter the sticker price, shipping, tax and fees of an order, and it shows the landed cost and the overhead. After you explore, five problems check that you can total an order yourself, including the project's own.
 
 #### Diagram: Landed Cost Calculator
 
-<iframe src="../../sims/landed-cost-calculator/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/landed-cost-calculator/main.html" height="584px" width="100%" scrolling="no"></iframe>
 
 [Run the Landed Cost Calculator MicroSim fullscreen](../../sims/landed-cost-calculator/main.html){ .md-button .md-button--primary }
 
@@ -307,7 +307,7 @@ Specifications in articles, listings and even repositories can disagree, and the
 
 #### Diagram: Sourcing Listing Checker
 
-<iframe src="../../sims/sourcing-listing-checker/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/sourcing-listing-checker/main.html" height="526px" width="100%" scrolling="no"></iframe>
 
 [Run the Sourcing Listing Checker MicroSim fullscreen](../../sims/sourcing-listing-checker/main.html){ .md-button .md-button--primary }
 
@@ -331,7 +331,7 @@ Type: microsim
 
 **Content:**
 
-The reference plan for every listing is an SO-ARM101 build that uses 7.4 V STS3215 servos at $13.89 each, a 5 V power supply with a 5.5 × 2.1 mm barrel jack, and servo control boards for serial bus servos. The three verdicts are: "Buy", "Check first", "Avoid". Eight listings in this fixed order:
+The reference plan for listings 1 to 7 is an SO-ARM101 build that uses 7.4 V STS3215 servos at $13.89 each, a 5 V power supply with a 5.5 × 2.1 mm barrel jack, and servo control boards for serial bus servos. Listing 8 states its own plan, with a 24 V power supply, and the sim shows that as a note with the listing. The three verdicts are: "Buy", "Check first", "Avoid". Eight listings in this fixed order:
 
 | # | Listing text | Verdict | Why (shown as feedback) |
 |---|---|---|---|

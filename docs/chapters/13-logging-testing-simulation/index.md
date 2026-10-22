@@ -95,7 +95,7 @@ The next MicroSim practises choosing levels.
 
 #### Diagram: Log Level Sorter
 
-<iframe src="../../sims/log-level-sorter/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/log-level-sorter/main.html" height="627px" width="100%" scrolling="no"></iframe>
 
 [Run the Log Level Sorter MicroSim fullscreen](../../sims/log-level-sorter/main.html){ .md-button .md-button--primary }
 
@@ -138,7 +138,7 @@ Explore mode shows a stream of the eight messages and a control that sets the mi
 
 **Learner Activity:**
 
-1. In Explore mode the learner sets the minimum level and watches which of the eight messages remain. The learner should notice that at WARNING only three of them are left.
+1. In Explore mode the learner sets the minimum level and watches which of the eight messages remain. The learner should notice that at WARNING only four of them are left.
 2. The learner switches to the eight messages. Message 1 is shown.
 3. The learner chooses a level and commits.
 4. The sim shows whether the choice was correct and the Why text, then moves on. After message 8 it shows the score.
@@ -196,7 +196,7 @@ The next MicroSim practises reading the failures that pytest prints, which are r
 
 #### Diagram: Pytest Output Reader
 
-<iframe src="../../sims/pytest-output-reader/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/pytest-output-reader/main.html" height="642px" width="100%" scrolling="no"></iframe>
 
 [Run the Pytest Output Reader MicroSim fullscreen](../../sims/pytest-output-reader/main.html){ .md-button .md-button--primary }
 
@@ -334,7 +334,7 @@ The **Isaac Sim tour** is short, because the tool is heavy. NVIDIA Isaac Sim is 
 
 #### Diagram: ROS Concept Matcher
 
-<iframe src="../../sims/ros-concept-matcher/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/ros-concept-matcher/main.html" height="597px" width="100%" scrolling="no"></iframe>
 
 [Run the ROS Concept Matcher MicroSim fullscreen](../../sims/ros-concept-matcher/main.html){ .md-button .md-button--primary }
 

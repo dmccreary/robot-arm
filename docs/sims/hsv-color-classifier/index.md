@@ -1,82 +1,49 @@
 ---
 title: "HSV Color Classifier"
-description: "The learner will classify eight pixels given as OpenCV HSV values as red, green, blue, or none of the three, according to the thresholds of the chapter, with at least 7 of 8 correct on the first attempt."
-status: scaffold
-library: p5.js
-bloom_level: Understand
+description: "Set the hue, saturation and value of one pixel and see its color and which of the chapter's three color ranges contains it. Then classify eight pixels, given as OpenCV HSV values, as red, green, blue, or none of the three. Used in Chapter 14."
+status: built
+image: /sims/hsv-color-classifier/hsv-color-classifier.png
+og:image: /sims/hsv-color-classifier/hsv-color-classifier.png
+twitter:image: /sims/hsv-color-classifier/hsv-color-classifier.png
+social:
+   cards: false
 ---
 
 # HSV Color Classifier
 
+<iframe src="main.html" height="652px" width="100%" scrolling="no"></iframe>
 
+[Run the HSV Color Classifier MicroSim Fullscreen](./main.html){ .md-button .md-button--primary }
 
-<iframe src="main.html" width="100%" height="600"></iframe>
+You can include this MicroSim on your website using the following `iframe`:
 
-[Run MicroSim in Fullscreen](main.html){ .md-button .md-button--primary }
+```html
+<iframe src="https://dmccreary.github.io/robot-arm/sims/hsv-color-classifier/main.html"
+        height="652px" width="100%" scrolling="no"></iframe>
+```
+
+## Description
+
+Set the hue, saturation and value of one pixel and see its color and which of the chapter's three color ranges contains it. Then classify eight pixels, given as OpenCV HSV values, as red, green, blue, or none of the three. Used in Chapter 14.
+
+The numbers use OpenCV's scale: hue runs from 0 to 179, and saturation and value run from 0 to 255. Every range needs a saturation of at least 120 and a value of at least 70.
+
+- **Red:** hue 0 to 10, or hue 170 to 179 (red wraps around the end of the scale)
+- **Green:** hue 45 to 75
+- **Blue:** hue 100 to 130
+
+## Lesson Plan
+
+**Grade level:** Middle school and up (age 12+).  **Time:** 10 to 15 minutes.
+
+1. **Explore the hue.** Start at hue 60 with full saturation and value. Slide the hue down to 5 and then up to 175. Which colors do you pass through, and where does red come back?
+2. **Explore the other two.** Set a green hue and lower the saturation below 120. Then raise it again and lower the value below 70. What does each change do to the swatch and to the class?
+3. **Eight pixels.** Choose **Eight pixels** in the menu. Check all three numbers of each pixel against the ranges, then press its class. Pressing a button commits your answer. You get one attempt at each, and 7 of 8 is mastery.
+4. **Think about it.** Why does a red mask in OpenCV need two calls to `cv2.inRange`, joined with `|`?
+
+The marks on the three strips show the ranges of the chapter's `COLOR_RANGES` table. A marker shows where the pixel falls on each strip. In the quiz the markers appear after you answer.
 
 ## Specification
 
-The full specification below is extracted from
+The learning objective, evidence of mastery and content for this MicroSim are specified in
 [Chapter 14: Cameras, Perception, and Learning from Demonstration](../../chapters/14-perception-and-learning/index.md).
-
-```text
-Type: microsim
-**sim-id:** hsv-color-classifier<br/>
-**Library:** p5.js<br/>
-**Status:** Specified<br/>
-**Bloom Level:** Understand<br/>
-**Bloom Verb:** classify<br/>
-**Learning Objective:** The learner will classify eight pixels given as OpenCV HSV values as red, green, blue, or none of the three, according to the thresholds of the chapter, with at least 7 of 8 correct on the first attempt.
-
-**Prerequisites:** color space, HSV, hue, saturation, value, color thresholding, the red wrap-around (all defined in the section "Color Spaces and Color Thresholding" above this block).
-
-**Evidence of Mastery:** For each of eight pixels the learner chooses one of four classes and commits. A choice is correct when it matches the Class column in Content. Mastery is 7 of 8 correct on the first attempt. Changing the hue, saturation and value in Explore mode is exploration, not evidence.
-
-**Misconceptions:** (1) Red is one range of hues. (It wraps around: 0 to 10 and 170 to 179.) (2) Any pixel with a blue hue is blue. (A pale or dark pixel is not inside the range.) (3) Hue alone decides the color. (Saturation and value must be high enough as well.)
-
-**Instructional Rationale:** An Understand-level classify objective asks the learner to sort examples by a rule. Each pixel tests one clause of the rule (a wrap-around, a hue outside every range, low saturation, low value), so the learner must apply all three channels.
-
-**Content:**
-
-Explore mode shows a swatch for a hue, saturation and value that the learner sets, and says which of the three color ranges (if any) contains it.
-
-| Quantity | Min | Max | Step | Default | Unit |
-|---|---|---|---|---|---|
-| Hue | 0 | 179 | 1 | 60 | OpenCV hue units |
-| Saturation | 0 | 255 | 1 | 255 | none |
-| Value | 0 | 255 | 1 | 255 | none |
-
-The three ranges, each requiring saturation >= 120 and value >= 70: red is hue 0 to 10 or 170 to 179, green is hue 45 to 75, and blue is hue 100 to 130. The four classes: "Red", "Green", "Blue", "None of the three". Eight pixels in this fixed order:
-
-| # | Pixel (H, S, V) | Class | Why (shown as feedback) |
-|---|---|---|---|
-| 1 | (5, 200, 200) | Red | Hue 5 is in 0 to 10, and saturation and value are high enough. |
-| 2 | (175, 180, 150) | Red | Hue 175 is in 170 to 179, the part of red that wraps around. |
-| 3 | (60, 255, 255) | Green | Hue 60 is inside 45 to 75. |
-| 4 | (120, 200, 100) | Blue | Hue 120 is inside 100 to 130, and value 100 is at least 70. |
-| 5 | (30, 255, 255) | None of the three | Hue 30 is yellow, which none of the three ranges contains. |
-| 6 | (60, 40, 200) | None of the three | Saturation 40 is below 120: a pale, grayish pixel with a green hue. |
-| 7 | (0, 255, 30) | None of the three | Value 30 is below 70: too dark to tell the color. |
-| 8 | (110, 130, 90) | Blue | Hue 110 is in range, and saturation 130 and value 90 are above the minimums. |
-
-**Provenance:** The ranges are those of the chapter's `COLOR_RANGES` table in the lab. The hue values for pure colors (red 0, yellow 30, green 60, blue 120) were checked with OpenCV 4.14 and 5.0. The pixels are illustrative and written for this sim.
-
-**Rules:** A pixel is Red when (0 <= H <= 10 or 170 <= H <= 179) and S >= 120 and V >= 70. It is Green when 45 <= H <= 75 and S >= 120 and V >= 70. It is Blue when 100 <= H <= 130 and S >= 120 and V >= 70. Otherwise it is None of the three.
-
-**Learner Activity:**
-
-1. In Explore mode the learner changes the three channels and watches the swatch and the class. The learner should notice that moving the hue from 5 up to 175 passes through colors that are not red, and that reducing the saturation turns every hue gray.
-2. The learner switches to the eight pixels. Pixel 1 is shown as a swatch with its HSV values.
-3. The learner chooses a class and commits.
-4. The sim shows whether the choice was correct and the Why text, then moves on. After pixel 8 it shows the score.
-
-**Feedback:** Eight pixels, fixed order, one attempt each. Correct: "Correct: <class>. <Why>". Incorrect: "Not quite. This pixel is: <class>. <Why>". The correct class is revealed after each commit. A running count "Correct: n of 8" is shown and the final screen says whether mastery (7 of 8) was reached.
-
-**Starting State:** Explore mode with hue 60, saturation 255 and value 255, showing a green swatch and the class "Green".
-
-**Chapter Anchors:** The chapter states OpenCV hues run from 0 to 179, that pure red, yellow, green and blue have hues of 0, 30, 60 and 120, that red needs two ranges (0 to 10 and 170 to 179), and the minimum saturation of 120 and value of 70. The sim has eight pixels and mastery is 7 of 8.
-```
-
-## Related Resources
-
-- [Chapter 14: Cameras, Perception, and Learning from Demonstration](../../chapters/14-perception-and-learning/index.md)

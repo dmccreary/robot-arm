@@ -1,74 +1,45 @@
 ---
 title: "Bus Fault Finder"
-description: "The learner will differentiate six causes of serial bus failure by choosing the most likely cause for each of eight symptom reports, with at least 6 of 8 correct on the first attempt."
-status: scaffold
-library: p5.js
-bloom_level: Analyze
+description: "Read eight symptom reports from a servo bus, each with a scan result and the bytes received, and choose the most likely of six causes: wrong port, no motor power, baud rate mismatch, duplicate ID, broken chain link, or noise and a missing ground. Used in Chapter 4."
+status: built
+image: /sims/bus-fault-finder/bus-fault-finder.png
+og:image: /sims/bus-fault-finder/bus-fault-finder.png
+twitter:image: /sims/bus-fault-finder/bus-fault-finder.png
+social:
+   cards: false
 ---
 
 # Bus Fault Finder
 
+<iframe src="main.html" height="622px" width="100%" scrolling="no"></iframe>
 
+[Run the Bus Fault Finder MicroSim Fullscreen](./main.html){ .md-button .md-button--primary }
 
-<iframe src="main.html" width="100%" height="600"></iframe>
+You can include this MicroSim on your website using the following `iframe`:
 
-[Run MicroSim in Fullscreen](main.html){ .md-button .md-button--primary }
+```html
+<iframe src="https://dmccreary.github.io/robot-arm/sims/bus-fault-finder/main.html"
+        height="622px" width="100%" scrolling="no"></iframe>
+```
+
+## Description
+
+Read eight symptom reports from a servo bus, each with a scan result and the bytes received, and choose the most likely of six causes: wrong port, no motor power, baud rate mismatch, duplicate ID, broken chain link, or noise and a missing ground. Used in Chapter 4.
+
+The six causes come from the table of communication errors in Chapter 4. The reports are illustrative and were written for this MicroSim. The bytes in report 3 are invented and are labeled "illustrative".
+
+## Lesson Plan
+
+**Grade level:** Middle school and up (age 12+).  **Time:** 10 to 15 minutes.
+
+1. **Learn the signs.** In Explore mode, press each cause button. Read what its evidence looks like and what to try first.
+2. **Eight reports.** Read the report, the scan result and the bytes received. Choose the most likely cause and press Check. You get one try for each report, and 6 of 8 is mastery.
+3. **Read the feedback.** After each answer the sim names the evidence that decides the cause.
+4. **Think about it.** Reports 2, 7 and 8 all show a silent bus. Which words in each report tell the three apart?
+
+A silent bus is usually the port, the power or the baud rate, and only rarely a broken motor. Let the bytes decide before you change anything.
 
 ## Specification
 
-The full specification below is extracted from
+The learning objective, evidence of mastery and content for this MicroSim are specified in
 [Chapter 4: Serial and CAN Communication](../../chapters/04-serial-and-can-communication/index.md).
-
-```text
-Type: microsim
-**sim-id:** bus-fault-finder<br/>
-**Library:** p5.js<br/>
-**Status:** Specified<br/>
-**Bloom Level:** Analyze<br/>
-**Bloom Verb:** differentiate<br/>
-**Learning Objective:** The learner will differentiate six causes of serial bus failure by choosing the most likely cause for each of eight symptom reports, with at least 6 of 8 correct on the first attempt.
-
-**Prerequisites:** baud rate, serial port, device ID, daisy chain wiring, bus scan, checksum, communication timeout, communication errors, common ground (all defined in the sections above this block).
-
-**Evidence of Mastery:** For each of eight symptom reports the learner chooses one of six causes and commits. A choice is correct when it matches the Cause column in Content. Mastery is 6 of 8 correct on the first attempt. Viewing the cause list and the packet traces in Explore mode is exploration, not evidence.
-
-**Misconceptions:** (1) Silence always means the motor is broken. (Silence is usually the port, the power or the baud rate.) (2) Garbage means the cable is bad. (It usually means a baud rate mismatch.) (3) A partial scan means a bad adapter. (It points to the chain.)
-
-**Instructional Rationale:** An Analyze-level differentiate objective asks the learner to tell similar-looking cases apart by the evidence. Each report includes the scan result and the raw bytes, so the learner must separate causes by what the bytes show, not by the first guess.
-
-**Content:**
-
-The six causes: "Wrong port", "No motor power", "Baud rate mismatch", "Duplicate ID", "Broken chain link", "Noise or missing ground". Eight reports in this fixed order:
-
-| # | Symptom report | Cause | Why (shown as feedback) |
-|---|---|---|---|
-| 1 | The program raises an error that the port `/dev/ttyACM1` does not exist. `list_ports` shows only `/dev/ttyACM0`. | Wrong port | The port named in the program is not the one the computer sees. |
-| 2 | The port opens and the adapter is listed by the computer. A scan of IDs 1 to 6 returns nothing, and the barrel-jack supply is switched off. | No motor power | USB carries data only, and the motors need their own supply. |
-| 3 | A scan of IDs 1 to 6 returns nothing. The bytes received after each ping are `00 FE 80 00 F8`, and the motors have power. The port is open at 115,200 baud. | Baud rate mismatch | The motors answer at 1,000,000 baud, so the reply is read as garbage. |
-| 4 | A scan finds IDs 1, 2 and 3 only. IDs 4, 5 and 6 never answer, and a cable between motors 3 and 4 is half unplugged. | Broken chain link | Everything after the break is silent, and everything before it answers. |
-| 5 | A ping to ID 2 sometimes gets a good reply and sometimes one that fails its checksum. Two motors are on the bus, and both are set to ID 2. | Duplicate ID | Two servos answered together and their replies overlapped. |
-| 6 | Pings succeed, but about one read in five fails its checksum. The cable to the motors is long, and the controller and the motors run from different supplies whose grounds are not joined. | Noise or missing ground | Poor grounding and long wires corrupt bits at random. |
-| 7 | A scan on `/dev/ttyACM0` returns nothing although the arm is powered. The follower's adapter is the second entry in `list_ports`, `/dev/ttyACM1`. | Wrong port | The script opened the other adapter's port. |
-| 8 | All six motors stay silent. The supply's label reads 5 V, and the supply's plug is in the wall, but its barrel jack is not in the board. | No motor power | The supply is not connected to the board, so the motors have no power. |
-
-**Provenance:** The symptoms are illustrative and written for this sim from the chapter's table of communication errors. The garbage bytes in report 3 are invented for illustration and are labeled "illustrative".
-
-**Rules:** Each report has exactly one correct cause among the six. A choice is scored once and cannot be changed after it is committed.
-
-**Learner Activity:**
-
-1. In Explore mode the learner reads the six causes and the typical signs of each.
-2. The learner switches to the reports. Report 1 is shown with its scan result and bytes.
-3. The learner chooses one of the six causes and commits.
-4. The sim shows whether the choice was correct, the Why text, and the evidence that decided it. After report 8 it shows the score.
-
-**Feedback:** Eight reports, fixed order, one attempt each. Correct: "Correct: <cause>. <Why>". Incorrect: "Not quite. The most likely cause is <cause>. <Why>". The correct cause is revealed after each commit. A running count "Correct: n of 8" is shown and the final screen says whether mastery (6 of 8) was reached.
-
-**Starting State:** Explore mode with the six causes listed and the prompt "Read the evidence, then choose the most likely cause."
-
-**Chapter Anchors:** The chapter's error table lists the same kinds of symptoms (silence, garbage, partial replies, duplicate IDs, intermittent checksums). The sim has six causes and eight reports, and mastery is 6 of 8.
-```
-
-## Related Resources
-
-- [Chapter 4: Serial and CAN Communication](../../chapters/04-serial-and-can-communication/index.md)

@@ -1,82 +1,46 @@
 ---
 title: "MIT Frame Packer"
-description: "The learner will calculate the whole number that a value becomes when it is packed into an MIT-mode field of a Damiao motor, in six problems, with at least 5 of 6 correct on the first attempt."
-status: scaffold
-library: p5.js
-bloom_level: Apply
+description: "Set the position, speed, Kp, Kd and torque of an MIT-mode command for a Damiao motor and see each value become a whole number, its hexadecimal form and the eight bytes of the CAN frame. Then work out the whole number yourself in six problems. Used in Chapter 9."
+status: built
+image: /sims/mit-frame-packer/mit-frame-packer.png
+og:image: /sims/mit-frame-packer/mit-frame-packer.png
+twitter:image: /sims/mit-frame-packer/mit-frame-packer.png
+social:
+   cards: false
 ---
 
 # MIT Frame Packer
 
+<iframe src="main.html" height="672px" width="100%" scrolling="no"></iframe>
 
+[Run the MIT Frame Packer MicroSim Fullscreen](./main.html){ .md-button .md-button--primary }
 
-<iframe src="main.html" width="100%" height="600"></iframe>
+You can include this MicroSim on your website using the following `iframe`:
 
-[Run MicroSim in Fullscreen](main.html){ .md-button .md-button--primary }
+```html
+<iframe src="https://dmccreary.github.io/robot-arm/sims/mit-frame-packer/main.html"
+        height="672px" width="100%" scrolling="no"></iframe>
+```
+
+## Description
+
+Set the position, speed, Kp, Kd and torque of an MIT-mode command for a Damiao motor and see each value become a whole number, its hexadecimal form and the eight bytes of the CAN frame. Then work out the whole number yourself in six problems. Used in Chapter 9.
+
+An MIT-mode command carries five numbers in the 8 data bytes of one CAN frame. Each number is first turned into a whole number: 16 bits for the position and 12 bits each for the speed, Kp, Kd and the torque. The table shows that step for every value, and the row of boxes shows the eight bytes, coloured by the value each byte carries. Bytes 3 and 6 are shared by two values. The formula, the bit counts and the ranges are those of the Chapter 9 section "An MIT Frame in Eight Bytes". This MicroSim is a calculator and sends nothing to a motor.
+
+## Lesson Plan
+
+**Grade level:** Middle school and up (age 12+).  **Time:** 15 minutes.
+
+1. **Start with the chapter's example.** Explore mode opens on a DM4310 with a position of 1.0 rad, which packs to 35388, or `0x8A3C`. Find those two bytes in the row of boxes.
+2. **Explore.** Change one value at a time and watch which bytes change. Set the speed to 0 and look at its whole number. Is it exactly half of 4095?
+3. **Change the model.** Switch to the DM4340P. The speed and torque limits change, so the same speed packs to a different number.
+4. **Six problems.** Work out the whole number for each value and type it. You get one try for each problem, and 5 of 6 is mastery. The working is shown after each answer.
+5. **Think about it.** The formula drops the fraction. How large is the biggest error that can cause in a 16-bit position?
+
+A value outside its range is limited to the range before the formula is applied, and the sim says so when it happens.
 
 ## Specification
 
-The full specification below is extracted from
+The learning objective, evidence of mastery and content for this MicroSim are specified in
 [Chapter 9: Building the reBot-DevArm and Choosing a Platform](../../chapters/09-building-the-rebot-devarm/index.md).
-
-```text
-Type: microsim
-**sim-id:** mit-frame-packer<br/>
-**Library:** p5.js<br/>
-**Status:** Specified<br/>
-**Bloom Level:** Apply<br/>
-**Bloom Verb:** calculate<br/>
-**Learning Objective:** The learner will calculate the whole number that a value becomes when it is packed into an MIT-mode field of a Damiao motor, in six problems, with at least 5 of 6 correct on the first attempt.
-
-**Prerequisites:** CAN frame, MIT mode, bits, PMAX, VMAX, TMAX, the packing formula (all defined in the section "An MIT Frame in Eight Bytes" above this block).
-
-**Evidence of Mastery:** For each of six problems the learner types a whole number and commits. An answer is correct when it equals the Correct column in Content exactly. Mastery is 5 of 6 correct on the first attempt. Changing the values in Explore mode is exploration, not evidence.
-
-**Misconceptions:** (1) A value of zero maps to the middle number exactly. (With an even number of steps the middle falls between two integers and the whole number is rounded down.) (2) All the fields have the same range. (Each field has its own range and number of bits.) (3) The conversion rounds to the nearest whole number. (It drops the fraction.)
-
-**Instructional Rationale:** An Apply-level calculate objective needs the learner to carry out the formula on new values with an immediate check. Typing the integer, and seeing the formula worked afterwards, ties the formula to the bytes that the lab produces.
-
-**Content:**
-
-The formula is integer = floor((x - x_min) x (2^n - 1) / (x_max - x_min)). In Explore mode the learner can choose a model (DM4310 or DM4340P), set the five values, and see each integer, its hexadecimal form, and the eight packed bytes.
-
-| Quantity | Min | Max | Step | Default | Unit |
-|---|---|---|---|---|---|
-| Position | -12.5 | 12.5 | 0.1 | 1.0 | rad |
-| Speed (DM4310: limit 30, DM4340P: limit 8) | the negative limit | the limit | 0.1 | 0.0 | rad/s |
-| Kp | 0 | 500 | 1 | 20 | none |
-| Kd | 0 | 5 | 0.1 | 1.0 | none |
-| Torque (DM4310: limit 10, DM4340P: limit 28) | the negative limit | the limit | 0.1 | 0.0 | N·m |
-
-Six problems in this fixed order:
-
-| # | Problem | Bits | Correct | Why (shown as feedback) |
-|---|---|---|---|---|
-| 1 | DM4310, position 0 rad (range -12.5 to 12.5). | 16 | 32767 | 12.5 x 65535 / 25 = 32767.5, and the fraction is dropped. |
-| 2 | DM4310, Kd = 1.0 (range 0 to 5). | 12 | 819 | 1.0 x 4095 / 5 = 819. |
-| 3 | DM4310, Kp = 20 (range 0 to 500). | 12 | 163 | 20 x 4095 / 500 = 163.8, and the fraction is dropped. |
-| 4 | DM4340P, speed 3 rad/s (range -8 to 8). | 12 | 2815 | (3 + 8) x 4095 / 16 = 2815.3, and the fraction is dropped. |
-| 5 | DM4340P, torque -7 N·m (range -28 to 28). | 12 | 1535 | (-7 + 28) x 4095 / 56 = 1535.6, and the fraction is dropped. |
-| 6 | DM4310, position 1.0 rad (range -12.5 to 12.5). | 16 | 35388 | 13.5 x 65535 / 25 = 35388.9, and the fraction is dropped. |
-
-**Provenance:** The formula, the bit counts, the Kp and Kd ranges and the PMAX, VMAX and TMAX values are from the chapter section "An MIT Frame in Eight Bytes", which follows the Damiao Python library in Seeed's wiki read on 2026-10-07. The problems are illustrative and written for this sim.
-
-**Rules:** integer = floor((x - x_min) x (2^n - 1) / (x_max - x_min)). A typed answer is a whole number between 0 and 2^n - 1, and is correct only if it equals the Correct value. A value outside its range is limited to the range before the formula is applied.
-
-**Learner Activity:**
-
-1. In Explore mode the learner changes the model and the five values and watches the integers, the hexadecimal values and the eight bytes update. The learner should notice that a speed of exactly 0 does not give exactly the middle integer.
-2. The learner switches to the six problems. Problem 1 is shown.
-3. The learner types a whole number and presses Check to commit.
-4. The sim shows whether the answer was correct and the worked formula with the Why text, then moves on. After problem 6 it shows the score.
-
-**Feedback:** Six problems, fixed order, one attempt each. Correct: "Correct: <value>. <Why>". Incorrect: "Not quite. The answer is <value>. <Why>". The correct value is revealed after each commit. A running count "Correct: n of 6" is shown and the final screen says whether mastery (5 of 6) was reached.
-
-**Starting State:** Explore mode with the DM4310 and the defaults, showing the packed bytes 8A 3C 7F F0 A3 33 37 FF.
-
-**Chapter Anchors:** The chapter's worked example is a DM4310 at 1.0 rad, which is 35388 or 0x8A3C, with Kd = 1.0 giving 819. The sim has six problems and mastery is 5 of 6.
-```
-
-## Related Resources
-
-- [Chapter 9: Building the reBot-DevArm and Choosing a Platform](../../chapters/09-building-the-rebot-devarm/index.md)

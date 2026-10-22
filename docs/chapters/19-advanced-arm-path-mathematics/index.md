@@ -159,7 +159,7 @@ If the dot product is negative, negate \( q_1 \) first, so that the rotation tak
 
 #### Diagram: Quaternion Calculator
 
-<iframe src="../../sims/quaternion-calculator/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/quaternion-calculator/main.html" height="522px" width="100%" scrolling="no"></iframe>
 
 [Run the Quaternion Calculator MicroSim fullscreen](../../sims/quaternion-calculator/main.html){ .md-button .md-button--primary }
 
@@ -267,7 +267,7 @@ So the steps are exact where it is safe and tame where it is not. The lab's `ada
 
 #### Diagram: Manipulability Calculator
 
-<iframe src="../../sims/manipulability-calculator/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/manipulability-calculator/main.html" height="612px" width="100%" scrolling="no"></iframe>
 
 [Run the Manipulability Calculator MicroSim fullscreen](../../sims/manipulability-calculator/main.html){ .md-button .md-button--primary }
 
@@ -390,7 +390,7 @@ A **via-point trajectory** passes through several poses on the way, at set times
 
 #### Diagram: Polynomial Order Chooser
 
-<iframe src="../../sims/polynomial-order-chooser/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/polynomial-order-chooser/main.html" height="597px" width="100%" scrolling="no"></iframe>
 
 [Run the Polynomial Order Chooser MicroSim fullscreen](../../sims/polynomial-order-chooser/main.html){ .md-button .md-button--primary }
 
@@ -511,7 +511,7 @@ Smoothing makes new segments that the planner never tested, so it must be follow
 
 #### Diagram: RRT Step Tracer
 
-<iframe src="../../sims/rrt-step-tracer/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/rrt-step-tracer/main.html" height="677px" width="100%" scrolling="no"></iframe>
 
 [Run the RRT Step Tracer MicroSim fullscreen](../../sims/rrt-step-tracer/main.html){ .md-button .md-button--primary }
 

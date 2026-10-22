@@ -253,7 +253,7 @@ The next MicroSim lets you open each stage and then sort five real error message
 
 #### Diagram: Python Run Stage Sorter
 
-<iframe src="../../sims/python-run-stage-sorter/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/python-run-stage-sorter/main.html" height="574px" width="100%" scrolling="no"></iframe>
 
 [Run the Python Run Stage Sorter MicroSim fullscreen](../../sims/python-run-stage-sorter/main.html){ .md-button .md-button--primary }
 
@@ -501,7 +501,7 @@ Before the next MicroSim, three terms. The **active environment** is the one you
 
 #### Diagram: Virtual Environment Explorer
 
-<iframe src="../../sims/virtual-environment-explorer/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/virtual-environment-explorer/main.html" height="602px" width="100%" scrolling="no"></iframe>
 
 [Run the Virtual Environment Explorer MicroSim fullscreen](../../sims/virtual-environment-explorer/main.html){ .md-button .md-button--primary }
 
@@ -561,7 +561,7 @@ Free exploration commands (available after the eight scenarios): activate `arm-l
 
 **Feedback:** Eight scenarios, fixed order, one attempt each. Correct: "Correct: <Why>". Incorrect: "Not quite. The answer is (<letter>): <Why>". The correct answer is revealed after each commitment. A running count "Correct: n of 8" is shown, and the final screen says whether mastery (7 of 8) was reached.
 
-**Starting State:** The three environments are shown with their packages, no environment is active, and the first scenario asks "What happens when this command runs?"
+**Starting State:** The three environments are shown with their packages, `arm-lab` is active as scenario 1 requires, and the first scenario asks "What happens when this command runs?"
 
 **Chapter Anchors:** The chapter says the MicroSim has eight situations and three environments (system Python, `arm-lab`, `old-project`) with illustrative package versions, and that `pip install` with no environment active is refused on modern systems.
 </details>
@@ -730,7 +730,7 @@ In the next MicroSim you practice this skill on five real tracebacks. For each o
 
 #### Diagram: Traceback Detective
 
-<iframe src="../../sims/traceback-detective/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/traceback-detective/main.html" height="624px" width="100%" scrolling="no"></iframe>
 
 [Run the Traceback Detective MicroSim fullscreen](../../sims/traceback-detective/main.html){ .md-button .md-button--primary }
 
@@ -948,7 +948,7 @@ In the next MicroSim you practice resolving paths. The project folder in the sim
 
 #### Diagram: File Path Resolver
 
-<iframe src="../../sims/file-path-resolver/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/file-path-resolver/main.html" height="626px" width="100%" scrolling="no"></iframe>
 
 [Run the File Path Resolver MicroSim fullscreen](../../sims/file-path-resolver/main.html){ .md-button .md-button--primary }
 
@@ -1104,7 +1104,7 @@ This prints `3`. A single misplaced comma makes `json.load` raise a `JSONDecodeE
 
 #### Diagram: JSON Syntax Doctor
 
-<iframe src="../../sims/json-syntax-doctor/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/json-syntax-doctor/main.html" height="606px" width="100%" scrolling="no"></iframe>
 
 [Run the JSON Syntax Doctor MicroSim fullscreen](../../sims/json-syntax-doctor/main.html){ .md-button .md-button--primary }
 

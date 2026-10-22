@@ -113,7 +113,7 @@ The **agent planner** is the part that produces such a list. In the lab it is a 
 
 #### Diagram: Plan Checker
 
-<iframe src="../../sims/plan-checker/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/plan-checker/main.html" height="630px" width="100%" scrolling="no"></iframe>
 
 [Run the Plan Checker MicroSim fullscreen](../../sims/plan-checker/main.html){ .md-button .md-button--primary }
 
@@ -137,7 +137,7 @@ Type: microsim
 
 **Content:**
 
-The model plan, shown in Explore mode, is the ten-step plan of the chapter. The six outcomes: "Valid plan", "Missing status check", "Gripper closed on approach", "Value out of range", "No grasp check before lifting", "Uses a tool that does not exist". Eight plans in this fixed order, each a short list of steps:
+The model plan, shown in Explore mode, is the ten-step plan of the chapter. In that plan the grasp is checked inside step 5: close_gripper reports holding_something and the executor reads it. The plans below write that reading as its own line, "check holding_something", so that a plan that skips it can be told apart. It is not a separate tool. The six outcomes: "Valid plan", "Missing status check", "Gripper closed on approach", "Value out of range", "No grasp check before lifting", "Uses a tool that does not exist". Eight plans in this fixed order, each a short list of steps:
 
 | # | Plan | Outcome | Why (shown as feedback) |
 |---|---|---|---|
@@ -239,7 +239,7 @@ Treat every box as a *claim*. The provider's own documentation says that a model
 
 #### Diagram: Failure Recovery Chooser
 
-<iframe src="../../sims/failure-recovery-chooser/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/failure-recovery-chooser/main.html" height="562px" width="100%" scrolling="no"></iframe>
 
 [Run the Failure Recovery Chooser MicroSim fullscreen](../../sims/failure-recovery-chooser/main.html){ .md-button .md-button--primary }
 
@@ -282,7 +282,7 @@ The four actions: "Retry once", "Replan", "Ask a human", "Stop the arm". Eight s
 
 **Learner Activity:**
 
-1. In Explore mode the learner reads the table of situations and actions.
+1. In Explore mode the learner reads the four actions and when each one fits. The eight situations are not shown there, so the answers are not given away.
 2. The learner switches to the eight situations. Situation 1 is shown.
 3. The learner chooses an action and commits.
 4. The sim shows whether the choice was correct and the Why text, then moves on. After situation 8 it shows the score.
@@ -336,7 +336,7 @@ The lab's `check_secrets.py` is a small version of such a scanner. It looks for 
 
 #### Diagram: HTTP Status Reader
 
-<iframe src="../../sims/http-status-reader/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/http-status-reader/main.html" height="550px" width="100%" scrolling="no"></iframe>
 
 [Run the HTTP Status Reader MicroSim fullscreen](../../sims/http-status-reader/main.html){ .md-button .md-button--primary }
 

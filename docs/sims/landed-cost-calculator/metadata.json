@@ -1,23 +1,111 @@
 {
   "title": "Landed Cost Calculator",
-  "description": "The learner will calculate the landed cost, the overhead percentage or the remaining budget of a parts order from its sticker price, shipping, tax and fees, to within one cent (or 0.1 percent), in five problems, with at least 4 of 5 correct on the first attempt.",
-  "creator": "Controlling a Robot Arm",
-  "author": "Dan McCreary",
+  "creator": "Dan McCreary",
+  "subject": "Sourcing and Budgeting",
+  "description": "Change the sticker price, shipping, tax and fees of a parts order and watch the landed cost and the overhead on a stacked bar, then solve five problems on real and illustrative orders. Used in Chapter 6.",
   "date": "2026-10-08",
-  "subject": [
-    "Controlling a Robot Arm"
-  ],
   "type": "Interactive Simulation",
   "format": "text/html",
-  "language": "en",
+  "language": "en-US",
   "rights": "CC BY-NC-SA 4.0",
-  "identifier": "landed-cost-calculator",
-  "library": "p5.js",
-  "bloomLevel": "Apply",
-  "bloomVerb": "calculate",
-  "completion_status": "scaffold",
-  "chapter_number": 6,
-  "chapter_title": "Sourcing Parts and Planning a Budget",
-  "chapter_dir": "06-sourcing-parts-and-budget",
-  "chapter_rel_dir": "chapters/06-sourcing-parts-and-budget"
+  "identifier": "https://dmccreary.github.io/robot-arm/sims/landed-cost-calculator/",
+  "contributor": [
+    "Claude Code"
+  ],
+  "educational": {
+    "gradeLevel": [
+      "Middle School",
+      "High School",
+      "Maker"
+    ],
+    "subjectArea": "Robotics",
+    "topic": "Landed cost, overhead and budgeting for a parts order",
+    "learningObjectives": [
+      "Calculate the landed cost, the overhead percentage or the remaining budget of a parts order from its sticker price, shipping, tax and fees, to within one cent (or 0.1 percent), in five problems, with at least 4 of 5 correct on the first attempt"
+    ],
+    "bloomsTaxonomy": "Apply",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "bill of materials",
+      "shipping and customs",
+      "total build cost",
+      "landed cost",
+      "overhead",
+      "budgeting"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.2",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 582
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5.js CDN"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": false
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "See each charge stacked on top of the sticker price before computing the overhead, then type the result of the procedure on new numbers with an immediate check",
+    "keyQuestions": [
+      "How much do shipping, tax and fees add to the sticker price?",
+      "Is the overhead a percentage of the sticker price or of the landed cost?",
+      "What does the tax apply to in this problem?"
+    ],
+    "commonMisconceptions": [
+      "The sticker price is what you pay",
+      "Overhead is a percentage of the landed cost",
+      "Tax applies to every charge in the same way"
+    ],
+    "assessmentOpportunities": [
+      "Five typed answers, one attempt each, correct within 0.01 dollars or 0.1 percentage points; 4 of 5 for mastery"
+    ]
+  },
+  "ui": {
+    "controls": [
+      {
+        "type": "select",
+        "label": "Mode",
+        "values": [
+          "Explore",
+          "Problems (5)"
+        ]
+      },
+      {
+        "type": "input",
+        "label": "Sticker price",
+        "range": "0 to 2000 USD, step 0.01, default 258.94"
+      },
+      {
+        "type": "input",
+        "label": "Shipping",
+        "range": "0 to 300 USD, step 0.01, default 46.55"
+      },
+      {
+        "type": "input",
+        "label": "Tax",
+        "range": "0 to 300 USD, step 0.01, default 26.05"
+      },
+      {
+        "type": "input",
+        "label": "Fees",
+        "range": "0 to 50 USD, step 0.01, default 0.50"
+      },
+      {
+        "type": "input",
+        "label": "Your answer",
+        "range": "0 to 10000, step 0.01, no default"
+      },
+      {
+        "type": "button",
+        "label": "Check / Next problem / See score / Try again"
+      }
+    ]
+  }
 }

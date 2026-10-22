@@ -108,7 +108,7 @@ A **color space** is a way of writing a color as numbers. The BGR of a camera fr
 
 #### Diagram: HSV Color Classifier
 
-<iframe src="../../sims/hsv-color-classifier/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/hsv-color-classifier/main.html" height="652px" width="100%" scrolling="no"></iframe>
 
 [Run the HSV Color Classifier MicroSim fullscreen](../../sims/hsv-color-classifier/main.html){ .md-button .md-button--primary }
 
@@ -195,7 +195,7 @@ The four numbers are the **camera intrinsics**: the focal lengths \( f_x \) and 
 
 #### Diagram: Pinhole Projection Calculator
 
-<iframe src="../../sims/pinhole-projection-calculator/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/pinhole-projection-calculator/main.html" height="602px" width="100%" scrolling="no"></iframe>
 
 [Run the Pinhole Projection Calculator MicroSim fullscreen](../../sims/pinhole-projection-calculator/main.html){ .md-button .md-button--primary }
 
@@ -394,7 +394,7 @@ The next MicroSim practises the judgement that every dataset needs: which episod
 
 #### Diagram: Demo Episode Judge
 
-<iframe src="../../sims/demo-episode-judge/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/demo-episode-judge/main.html" height="517px" width="100%" scrolling="no"></iframe>
 
 [Run the Demo Episode Judge MicroSim fullscreen](../../sims/demo-episode-judge/main.html){ .md-button .md-button--primary }
 

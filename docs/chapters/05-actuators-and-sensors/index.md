@@ -228,7 +228,7 @@ In the next MicroSim you use the gear equations on five problems: speeds, torque
 
 #### Diagram: Gear Ratio Explorer
 
-<iframe src="../../sims/gear-ratio-explorer/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/gear-ratio-explorer/main.html" height="662px" width="100%" scrolling="no"></iframe>
 
 [Run the Gear Ratio Explorer MicroSim fullscreen](../../sims/gear-ratio-explorer/main.html){ .md-button .md-button--primary }
 
@@ -311,7 +311,7 @@ In the next MicroSim you work with encoder numbers: the size of one step, the co
 
 #### Diagram: Encoder Resolution Reader
 
-<iframe src="../../sims/encoder-resolution-reader/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/encoder-resolution-reader/main.html" height="592px" width="100%" scrolling="no"></iframe>
 
 [Run the Encoder Resolution Reader MicroSim fullscreen](../../sims/encoder-resolution-reader/main.html){ .md-button .md-button--primary }
 
@@ -476,7 +476,7 @@ The next MicroSim practises telling the three families apart. You read eight sho
 
 #### Diagram: Actuator Type Matcher
 
-<iframe src="../../sims/actuator-type-matcher/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/actuator-type-matcher/main.html" height="542px" width="100%" scrolling="no"></iframe>
 
 [Run the Actuator Type Matcher MicroSim fullscreen](../../sims/actuator-type-matcher/main.html){ .md-button .md-button--primary }
 
@@ -571,7 +571,7 @@ In the next MicroSim you tune the toy joint. Sliders set the three gains and a g
 
 #### Diagram: PID Step Response
 
-<iframe src="../../sims/pid-step-response/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/pid-step-response/main.html" height="637px" width="100%" scrolling="no"></iframe>
 
 [Run the PID Step Response MicroSim fullscreen](../../sims/pid-step-response/main.html){ .md-button .md-button--primary }
 
@@ -664,7 +664,7 @@ The next MicroSim practises the judgement behind these settings. You are given f
 
 #### Diagram: Joint Limit Chooser
 
-<iframe src="../../sims/joint-limit-chooser/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/joint-limit-chooser/main.html" height="638px" width="100%" scrolling="no"></iframe>
 
 [Run the Joint Limit Chooser MicroSim fullscreen](../../sims/joint-limit-chooser/main.html){ .md-button .md-button--primary }
 
@@ -693,7 +693,7 @@ The rule of thumb for this sim, stated in the chapter, is: choose the smallest a
 | # | Task | Torque needed | Options (torque limit) | Correct limit | Why (shown as feedback) |
 |---|---|---|---|---|---|
 | 1 | The gripper holds a 50 g block. | 15 percent | 20, 30, 100 percent | 30 percent | 1.5 × 15 = 22.5, so 20 is too low. 30 is the smallest that is enough, and 100 is more than the task needs. |
-| 2 | The shoulder-lift joint holds the arm up with a 0.3 kg load at reach. | 60 percent | 80, 90, 100 percent | 100 percent | 1.5 × 60 = 90, and 90 is only just enough. With the arm's own weight, 100 is the only option with margin. |
+| 2 | The shoulder-lift joint holds the arm up with a 0.3 kg load at reach. | 60 percent | 80, 90, 100 percent | 90 percent | 1.5 × 60 = 90, so 80 is too low. 90 is the smallest that is enough, and 100 would be no limit at all. |
 | 3 | The wrist roll turns a light camera. | 10 percent | 10, 20, 50 percent | 20 percent | 1.5 × 10 = 15, so 10 is too low and 20 is the smallest that is enough. |
 | 4 | The gripper closes near students during a demo. | 20 percent | 25, 40, 100 percent | 40 percent | 1.5 × 20 = 30, so 25 is too low, and 100 is a needless risk near people. |
 | 5 | A first test of an untested program, small and slow. | 30 percent | 30, 50, 100 percent | 50 percent | 1.5 × 30 = 45, so 30 is too low, and a test should not use 100 percent. |

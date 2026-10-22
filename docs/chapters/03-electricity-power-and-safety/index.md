@@ -489,7 +489,7 @@ The next MicroSim practises the method on four arm setups. For each one, you cal
 
 #### Diagram: Power Budget Sizer
 
-<iframe src="../../sims/power-budget-sizer/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/power-budget-sizer/main.html" height="524px" width="100%" scrolling="no"></iframe>
 
 [Run the Power Budget Sizer MicroSim fullscreen](../../sims/power-budget-sizer/main.html){ .md-button .md-button--primary }
 
@@ -623,7 +623,7 @@ Two of the four are high, and the controls for them are the habits in the safe p
 
 #### Diagram: Workcell Hazard Spotter
 
-<iframe src="../../sims/workcell-hazard-spotter/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/workcell-hazard-spotter/main.html" height="546px" width="100%" scrolling="no"></iframe>
 
 [Run the Workcell Hazard Spotter MicroSim fullscreen](../../sims/workcell-hazard-spotter/main.html){ .md-button .md-button--primary }
 
@@ -657,7 +657,7 @@ The scene is a top view of a desk with an SO-ARM101 follower inside a taped circ
 | 4 | A cup of water beside the power supply | Electrical | Water near a supply and its connectors is an electrical hazard as well as a spill risk. |
 | 5 | A power cable with cracked insulation held together with tape | Electrical | Damaged insulation can expose live conductors and overheat. |
 | 6 | A long loose sleeve hanging near the base joint | Pinch point | Cloth can be drawn into a joint, trapping the arm or the person wearing it. |
-| 7 | Tape on the table marking the work envelope, with nothing inside | Acceptable | The marked, clear envelope is good practice. |
+| 7 | Tape on the table marking the work envelope | Acceptable | Marking the work envelope is good practice. The envelope must also be kept clear. |
 | 8 | A hardware E-stop button on the table edge within easy reach | Acceptable | An E-stop that can be reached in one move is the intended arrangement. |
 
 **Provenance:** The items are written for this sim from the chapter sections "Pinch Point", "Collision", "Safe Work Envelope", "Mains Power Safety" and "Emergency Stop". The scene is an illustration, not a photograph of a real desk, and the sim labels it "schematic".
@@ -850,7 +850,7 @@ The sequence for **power-down** reverses the idea: send the arm home, turn the t
 
 #### Diagram: Safe Power-Up Sequencer
 
-<iframe src="../../sims/safe-power-up-sequencer/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/safe-power-up-sequencer/main.html" height="586px" width="100%" scrolling="no"></iframe>
 
 [Run the Safe Power-Up Sequencer MicroSim fullscreen](../../sims/safe-power-up-sequencer/main.html){ .md-button .md-button--primary }
 
@@ -862,11 +862,11 @@ Type: microsim
 **Status:** Specified<br/>
 **Bloom Level:** Apply<br/>
 **Bloom Verb:** implement<br/>
-**Learning Objective:** The learner will implement the safe power-up sequence by arranging seven shuffled steps in the correct order, with at least 6 of the 7 steps in their correct positions on the first attempt.
+**Learning Objective:** The learner will implement the safe power-up sequence by arranging seven shuffled steps in the correct order, with all 7 steps in their correct positions on the first attempt.
 
 **Prerequisites:** work envelope, polarity, fuse, hardware E-stop, torque, simulation (all defined in the sections above this block).
 
-**Evidence of Mastery:** The learner arranges the seven steps in a vertical list and commits with Check. A step is in the correct position when its position in the learner's list equals its position in the Content table. Mastery is 6 of 7 steps in the correct position on the first commit. Rearranging the list before committing is exploration, not evidence.
+**Evidence of Mastery:** The learner arranges the seven steps in a vertical list and commits with Check. A step is in the correct position when its position in the learner's list equals its position in the Content table. Mastery is all 7 steps in the correct position on the first commit. A score of exactly 6 cannot happen: if six steps are in place, the seventh is too. Rearranging the list before committing is exploration, not evidence.
 
 **Misconceptions:** (1) Power on first, then check. (The checks come before the supply is switched on.) (2) Simulating the program is optional. (It is step 3 and comes before any power.) (3) The E-stop can be reached for later. (Your hand is placed within reach before power is on.)
 
@@ -898,11 +898,11 @@ Seven steps, shown to the learner in this shuffled order: 5, 2, 7, 4, 1, 6, 3 (t
 4. The sim marks each step as in the correct position or not, shows the correct list with each Why text, and shows the score.
 5. The learner can press Shuffle to practise again. Only the first commit counts as evidence.
 
-**Feedback:** One arrangement, one attempt for the evidence score. Correct position: "Step <n>: in the right place. <Why>". Wrong position: "Step <text> belongs at position <n>. <Why>". The correct list is revealed after the commit. The final line is "Steps in the correct position: n of 7" and says whether mastery (6 of 7) was reached.
+**Feedback:** One arrangement, one attempt for the evidence score. Correct position: "Step <n>: in the right place. <Why>". Wrong position: "Step <text> belongs at position <n>. <Why>". The correct list is revealed after the commit. The final line is "Steps in the correct position: n of 7" and says whether mastery (7 of 7) was reached.
 
 **Starting State:** The seven steps in the shuffled order, with the prompt "Put the steps in the order you would do them before the first power-up."
 
-**Chapter Anchors:** The chapter's list has seven steps in this order: clear the envelope, check label, polarity and fuse, simulate, park home, hand near the E-stop, switch on the supply, enable one small slow move. The chapter says the checks come before power. The sim has seven steps and mastery is 6 of 7.
+**Chapter Anchors:** The chapter's list has seven steps in this order: clear the envelope, check label, polarity and fuse, simulate, park home, hand near the E-stop, switch on the supply, enable one small slow move. The chapter says the checks come before power. The sim has seven steps and mastery is 7 of 7.
 </details>
 
 ## Lab: Check Your Power and Safety Numbers in Python

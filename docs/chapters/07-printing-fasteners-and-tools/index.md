@@ -162,7 +162,7 @@ Here is a worked example with a real size. The STS3215 servo body is 45.2 × 24.
 
 #### Diagram: Tolerance Fit Explorer
 
-<iframe src="../../sims/tolerance-fit-explorer/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/tolerance-fit-explorer/main.html" height="652px" width="100%" scrolling="no"></iframe>
 
 [Run the Tolerance Fit Explorer MicroSim fullscreen](../../sims/tolerance-fit-explorer/main.html){ .md-button .md-button--primary }
 
@@ -239,7 +239,7 @@ A good inspection goes in this order: look, then feel, then measure, then test-f
 
 #### Diagram: Print Defect Diagnoser
 
-<iframe src="../../sims/print-defect-diagnoser/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/print-defect-diagnoser/main.html" height="564px" width="100%" scrolling="no"></iframe>
 
 [Run the Print Defect Diagnoser MicroSim fullscreen](../../sims/print-defect-diagnoser/main.html){ .md-button .md-button--primary }
 
@@ -374,7 +374,7 @@ In the following MicroSim you practise the three choices that every measurement 
 
 #### Diagram: Multimeter Practice
 
-<iframe src="../../sims/multimeter-practice/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/multimeter-practice/main.html" height="642px" width="100%" scrolling="no"></iframe>
 
 [Run the Multimeter Practice MicroSim fullscreen](../../sims/multimeter-practice/main.html){ .md-button .md-button--primary }
 

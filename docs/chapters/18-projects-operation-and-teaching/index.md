@@ -106,7 +106,7 @@ A script is not a poor choice. If the blocks are always in the same place, a scr
 
 #### Diagram: Script Policy Agent Sorter
 
-<iframe src="../../sims/script-policy-agent-sorter/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/script-policy-agent-sorter/main.html" height="548px" width="100%" scrolling="no"></iframe>
 
 [Run the Script Policy Agent Sorter MicroSim fullscreen](../../sims/script-policy-agent-sorter/main.html){ .md-button .md-button--primary }
 
@@ -199,7 +199,7 @@ The **shutdown procedure** reverses it. The arm goes to its home pose, the folde
 
 #### Diagram: Startup Order Sequencer
 
-<iframe src="../../sims/startup-order-sequencer/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/startup-order-sequencer/main.html" height="600px" width="100%" scrolling="no"></iframe>
 
 [Run the Startup Order Sequencer MicroSim fullscreen](../../sims/startup-order-sequencer/main.html){ .md-button .md-button--primary }
 
@@ -291,7 +291,7 @@ The printed parts wear in a different way. PLA softens as it warms, with a glass
 
 #### Diagram: Maintenance Due Calculator
 
-<iframe src="../../sims/maintenance-due-calculator/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/maintenance-due-calculator/main.html" height="662px" width="100%" scrolling="no"></iframe>
 
 [Run the Maintenance Due Calculator MicroSim fullscreen](../../sims/maintenance-due-calculator/main.html){ .md-button .md-button--primary }
 

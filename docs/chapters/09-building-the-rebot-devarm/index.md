@@ -202,7 +202,7 @@ The first MicroSim of the chapter makes you do the first step of this by hand: t
 
 #### Diagram: MIT Frame Packer
 
-<iframe src="../../sims/mit-frame-packer/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/mit-frame-packer/main.html" height="672px" width="100%" scrolling="no"></iframe>
 
 [Run the MIT Frame Packer MicroSim fullscreen](../../sims/mit-frame-packer/main.html){ .md-button .md-button--primary }
 
@@ -351,7 +351,7 @@ A *requirement* (the arm must carry 2 kg) is a filter that removes any arm that 
 
 #### Diagram: Platform Chooser
 
-<iframe src="../../sims/platform-chooser/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/platform-chooser/main.html" height="702px" width="100%" scrolling="no"></iframe>
 
 [Run the Platform Chooser MicroSim fullscreen](../../sims/platform-chooser/main.html){ .md-button .md-button--primary }
 

@@ -138,7 +138,7 @@ The next MicroSim practises the arithmetic of loops. You predict the rate of a n
 
 #### Diagram: Loop Rate Calculator
 
-<iframe src="../../sims/loop-rate-calculator/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/loop-rate-calculator/main.html" height="604px" width="100%" scrolling="no"></iframe>
 
 [Run the Loop Rate Calculator MicroSim fullscreen](../../sims/loop-rate-calculator/main.html){ .md-button .md-button--primary }
 
@@ -256,7 +256,7 @@ Next, a MicroSim for the trapezoid arithmetic.
 
 #### Diagram: Trapezoid Profile Calculator
 
-<iframe src="../../sims/trapezoid-profile-calculator/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/trapezoid-profile-calculator/main.html" height="642px" width="100%" scrolling="no"></iframe>
 
 [Run the Trapezoid Profile Calculator MicroSim fullscreen](../../sims/trapezoid-profile-calculator/main.html){ .md-button .md-button--primary }
 
@@ -362,7 +362,7 @@ The next MicroSim practises the order of the steps.
 
 #### Diagram: Pick and Place Sequencer
 
-<iframe src="../../sims/pick-and-place-sequencer/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/pick-and-place-sequencer/main.html" height="656px" width="100%" scrolling="no"></iframe>
 
 [Run the Pick and Place Sequencer MicroSim fullscreen](../../sims/pick-and-place-sequencer/main.html){ .md-button .md-button--primary }
 
@@ -374,11 +374,11 @@ Type: microsim
 **Status:** Specified<br/>
 **Bloom Level:** Analyze<br/>
 **Bloom Verb:** organize<br/>
-**Learning Objective:** The learner will organize the eight steps of a pick-and-place task into their correct order, with at least 7 of the 8 steps in their correct positions within three attempts.
+**Learning Objective:** The learner will organize the eight steps of a pick-and-place task into their correct order, with all 8 steps in their correct positions within three attempts.
 
 **Prerequisites:** pick and place, pre-grasp approach, lift and retreat, gripper control, state machine (all defined in the section "The Pick-and-Place State Machine" above this block).
 
-**Evidence of Mastery:** The learner arranges eight shuffled step cards into an order and presses Check. An arrangement is scored by the number of cards in their correct position, as given in the Position column in Content. Mastery is 7 or more of 8 cards in the correct position within three attempts. Reading the explanations in Explore mode is exploration, not evidence.
+**Evidence of Mastery:** The learner arranges eight shuffled step cards into an order and presses Check. An arrangement is scored by the number of cards in their correct position, as given in the Position column in Content. Mastery is all 8 cards in the correct position within three attempts. A score of exactly 7 cannot happen: if seven cards are in place, the eighth is too. Reading the explanations in Explore mode is exploration, not evidence.
 
 **Misconceptions:** (1) The arm should go straight to the object's height from home. (It approaches from above first, so that the fingers do not hit the object.) (2) The gripper closes at the same time as the arm descends. (It closes after the arm has stopped at the object.) (3) The arm can move away as soon as the gripper opens. (It must retreat upward, clear of what it placed.)
 
@@ -401,7 +401,7 @@ The eight steps, with the correct position of each:
 
 **Provenance:** The steps and their order are from the chapter section "The Pick-and-Place State Machine".
 
-**Rules:** An arrangement has exactly one correct order, the one in the Position column. The score is the number of cards whose position equals their correct position. Mastery is a score of 7 or 8. The three attempts are separate: each attempt starts from the card order the learner left.
+**Rules:** An arrangement has exactly one correct order, the one in the Position column. The score is the number of cards whose position equals their correct position. Mastery is a score of 8. The three attempts are separate: each attempt starts from the card order the learner left.
 
 **Learner Activity:**
 
@@ -411,11 +411,11 @@ The eight steps, with the correct position of each:
 4. The sim shows the score and marks the cards that are in a wrong position, without revealing the right place for each. The learner can rearrange and check again, up to three attempts in all.
 5. After the last attempt, or after a score of 8, the sim shows the correct order with the explanations.
 
-**Feedback:** One exercise, up to three attempts. After each attempt: "<n> of 8 cards are in the right place." and the wrong cards are marked. After a score of 7 or 8: "Mastery reached." After the third attempt with a score below 7, the correct order is shown with the explanations, and the exercise counts as missed.
+**Feedback:** One exercise, up to three attempts. After each attempt: "<n> of 8 cards are in the right place." and the wrong cards are marked. After a score of 8: "Mastery reached." After the third attempt with a score below 8, the correct order is shown with the explanations, and the exercise counts as missed.
 
 **Starting State:** Explore mode with the correct order shown, and the prompt "Put the steps in the order you would do them." ready for the exercise.
 
-**Chapter Anchors:** The chapter's table has eight steps: approach, descend, grasp, lift, transport, lower, release and retreat. The sim has eight steps, three attempts, and mastery is 7 of 8 in the correct position.
+**Chapter Anchors:** The chapter's table has eight steps: approach, descend, grasp, lift, transport, lower, release and retreat. The sim has eight steps, three attempts, and mastery is all 8 in the correct position.
 </details>
 
 ## Teleoperation

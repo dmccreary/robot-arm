@@ -131,7 +131,7 @@ The next MicroSim practises the formula. You choose a baud rate and a packet, wa
 
 #### Diagram: UART Frame Timeline
 
-<iframe src="../../sims/uart-frame-timeline/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/uart-frame-timeline/main.html" height="622px" width="100%" scrolling="no"></iframe>
 
 [Run the UART Frame Timeline MicroSim fullscreen](../../sims/uart-frame-timeline/main.html){ .md-button .md-button--primary }
 
@@ -343,7 +343,7 @@ In the next MicroSim you calculate the checksum byte of six packets. Each shows 
 
 #### Diagram: Packet Checksum Calculator
 
-<iframe src="../../sims/packet-checksum-calculator/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/packet-checksum-calculator/main.html" height="652px" width="100%" scrolling="no"></iframe>
 
 [Run the Packet Checksum Calculator MicroSim fullscreen](../../sims/packet-checksum-calculator/main.html){ .md-button .md-button--primary }
 
@@ -412,7 +412,7 @@ The next MicroSim practises reading replies. You are shown six reply packets as 
 
 #### Diagram: Status Packet Decoder
 
-<iframe src="../../sims/status-packet-decoder/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/status-packet-decoder/main.html" height="562px" width="100%" scrolling="no"></iframe>
 
 [Run the Status Packet Decoder MicroSim fullscreen](../../sims/status-packet-decoder/main.html){ .md-button .md-button--primary }
 
@@ -545,7 +545,7 @@ The next MicroSim turns the table into a troubleshooting exercise. It shows eigh
 
 #### Diagram: Bus Fault Finder
 
-<iframe src="../../sims/bus-fault-finder/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/bus-fault-finder/main.html" height="622px" width="100%" scrolling="no"></iframe>
 
 [Run the Bus Fault Finder MicroSim fullscreen](../../sims/bus-fault-finder/main.html){ .md-button .md-button--primary }
 
@@ -684,7 +684,7 @@ In the next MicroSim you read a resistance from a virtual meter across a CAN bus
 
 #### Diagram: CAN Termination Meter
 
-<iframe src="../../sims/can-termination-meter/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/can-termination-meter/main.html" height="672px" width="100%" scrolling="no"></iframe>
 
 [Run the CAN Termination Meter MicroSim fullscreen](../../sims/can-termination-meter/main.html){ .md-button .md-button--primary }
 

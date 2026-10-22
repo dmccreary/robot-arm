@@ -102,7 +102,7 @@ The next MicroSim practises telling these systems apart.
 
 #### Diagram: Agent or Workflow Sorter
 
-<iframe src="../../sims/agent-or-workflow-sorter/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/agent-or-workflow-sorter/main.html" height="510px" width="100%" scrolling="no"></iframe>
 
 [Run the Agent or Workflow Sorter MicroSim fullscreen](../../sims/agent-or-workflow-sorter/main.html){ .md-button .md-button--primary }
 
@@ -234,7 +234,7 @@ The next MicroSim has you act as the validator for the arm's most important tool
 
 #### Diagram: Tool Call Checker
 
-<iframe src="../../sims/tool-call-checker/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/tool-call-checker/main.html" height="600px" width="100%" scrolling="no"></iframe>
 
 [Run the Tool Call Checker MicroSim fullscreen](../../sims/tool-call-checker/main.html){ .md-button .md-button--primary }
 
@@ -367,7 +367,7 @@ The skill uses the command line `robot_cli.py` for a reason. An agent that can r
 
 #### Diagram: Skill File Checker
 
-<iframe src="../../sims/skill-file-checker/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/skill-file-checker/main.html" height="640px" width="100%" scrolling="no"></iframe>
 
 [Run the Skill File Checker MicroSim fullscreen](../../sims/skill-file-checker/main.html){ .md-button .md-button--primary }
 
@@ -395,8 +395,8 @@ The rules shown in Explore mode: name and description are required; the name use
 
 | # | Folder and header | Outcome | Why (shown as feedback) |
 |---|---|---|---|
-| 1 | Folder robot-arm; name robot-arm; description of 109 characters, with no colon. | Valid | Every rule is met. |
-| 2 | Folder robot-arm; name Robot_Arm; a short description. | Invalid: bad name | The name has a capital letter and an underscore, and it must use lowercase letters, digits and hyphens. |
+| 1 | Folder robot-arm; name robot-arm; description of 112 characters, with no colon. | Valid | Every rule is met. |
+| 2 | Folder Robot_Arm; name Robot_Arm; a short description. | Invalid: bad name | The name has a capital letter and an underscore, and it must use lowercase letters, digits and hyphens. |
 | 3 | Folder robot-arm; name robot-arm; no description line. | Invalid: missing field | The description is required. |
 | 4 | Folder arm-skill; name robot-arm; a short description. | Invalid: name and folder differ | The name should equal the folder's name. |
 | 5 | Folder robot-arm; name robot-arm; a description of 175 characters. | Invalid: description too long | The description must be under 160 characters. |
