@@ -1738,7 +1738,7 @@
     
   
   
-    <span class="md-status md-status--scaffold" title="Scaffold — placeholder, not yet implemented">
+    <span class="md-status md-status--built" title="Built — implementation complete, awaiting review">
     </span>
   
 
@@ -1767,7 +1767,7 @@
     
   
   
-    <span class="md-status md-status--scaffold" title="Scaffold — placeholder, not yet implemented">
+    <span class="md-status md-status--built" title="Built — implementation complete, awaiting review">
     </span>
   
 
@@ -3060,6 +3060,8 @@
           
         
       
+        
+      
     
     
     
@@ -3124,6 +3126,26 @@
   
   <span class="md-ellipsis">
     FAQ
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../teachers-guide/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Teacher's Guide
   </span>
   
 
@@ -3260,11 +3282,11 @@
 <p>Bend the elbow of a two-link arm and watch the determinant fall, the condition number climb and the joint speeds grow as the arm straightens or folds. Then classify eight elbow angles as safe, near a singularity, or singular, from the size of sin(theta2). Used in Chapter 12.</p>
 <p>The arm has links of 0.116 m and 0.135 m, and its shoulder stays at 20 degrees. The determinant of its Jacobian is l1 × l2 × sin(theta2). The classes use the size of sin(theta2), written |sin θ2|:</p>
 <ul>
-<li><strong>Singular:</strong> below 0.02</li>
-<li><strong>Near a singularity:</strong> from 0.02 up to 0.3</li>
+<li><strong>Singular:</strong> below 0.01 (only a straight or fully folded elbow)</li>
+<li><strong>Near a singularity:</strong> from 0.01 up to 0.3</li>
 <li><strong>Safe:</strong> 0.3 or more</li>
 </ul>
-<p>The limits 0.02 and 0.3 are teaching thresholds chosen for this MicroSim. A real program would set its own limits.</p>
+<p>The limits 0.01 and 0.3 are teaching thresholds chosen for this MicroSim. A real program would set its own limits.</p>
 <h2 id="lesson-plan">Lesson Plan<a class="headerlink" href="#lesson-plan" title="Permanent link">&para;</a></h2>
 <p><strong>Grade level:</strong> Middle school and up (age 12+).  <strong>Time:</strong> 10 to 15 minutes.</p>
 <ol>

@@ -21,7 +21,7 @@
     "subjectArea": "Robotics",
     "topic": "Setting servo IDs one servo at a time with lerobot-setup-motors",
     "learningObjectives": [
-      "Organize the eight steps of setting one servo's ID into their correct order, with at least 7 of the 8 steps in their correct positions within three attempts"
+      "Organize the eight steps of setting one servo's ID into their correct order, with all 8 steps in their correct positions within three attempts"
     ],
     "bloomsTaxonomy": "Analyze",
     "bloomsVerb": "organize",
@@ -63,7 +63,7 @@
       "The order of motors does not matter"
     ],
     "assessmentOpportunities": [
-      "One ordering exercise with up to three checked attempts; mastery is 7 or more of 8 cards in the correct position"
+      "One ordering exercise with up to three checked attempts; mastery is all 8 cards in the correct position"
     ]
   },
   "ui": {

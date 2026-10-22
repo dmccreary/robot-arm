@@ -1,23 +1,92 @@
 {
   "title": "Sourcing Listing Checker",
-  "description": "The learner will differentiate eight parts listings as Buy, Check first or Avoid by comparing each with the bill of materials, with at least 7 of 8 correct on the first attempt.",
-  "creator": "Controlling a Robot Arm",
-  "author": "Dan McCreary",
+  "creator": "Dan McCreary",
+  "subject": "Sourcing and Budgeting",
+  "description": "Compare eight illustrative parts listings with a reference plan for an SO-ARM101 build and give each a verdict of Buy, Check first or Avoid, then see which field decided it. Used in Chapter 6.",
   "date": "2026-10-08",
-  "subject": [
-    "Controlling a Robot Arm"
-  ],
   "type": "Interactive Simulation",
   "format": "text/html",
-  "language": "en",
+  "language": "en-US",
   "rights": "CC BY-NC-SA 4.0",
-  "identifier": "sourcing-listing-checker",
-  "library": "p5.js",
-  "bloomLevel": "Analyze",
-  "bloomVerb": "differentiate",
-  "completion_status": "scaffold",
-  "chapter_number": 6,
-  "chapter_title": "Sourcing Parts and Planning a Budget",
-  "chapter_dir": "06-sourcing-parts-and-budget",
-  "chapter_rel_dir": "chapters/06-sourcing-parts-and-budget"
+  "identifier": "https://dmccreary.github.io/robot-arm/sims/sourcing-listing-checker/",
+  "contributor": [
+    "Claude Code"
+  ],
+  "educational": {
+    "gradeLevel": [
+      "Middle School",
+      "High School",
+      "Maker"
+    ],
+    "subjectArea": "Robotics",
+    "topic": "Checking a parts listing against the bill of materials",
+    "learningObjectives": [
+      "Differentiate eight parts listings as Buy, Check first or Avoid by comparing each with the bill of materials, with at least 7 of 8 correct on the first attempt"
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "duration": "5-10 minutes",
+    "prerequisites": [
+      "bill of materials",
+      "datasheet",
+      "vendor documentation",
+      "part revisions",
+      "counterfeit parts",
+      "incompatible parts",
+      "substitute parts",
+      "fact-checking specifications"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.2",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 524
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5.js CDN"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": false
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Give the learner a fixed reference plan as the criteria, so each listing is compared with it field by field and not judged by its appearance",
+    "keyQuestions": [
+      "Which fields of the listing match the plan, and which do not?",
+      "Is the part genuine but wrong for this build, or is it suspect?",
+      "What does the listing leave unsaid?"
+    ],
+    "commonMisconceptions": [
+      "The cheapest listing is the best deal",
+      "A genuine part is always the right part",
+      "A kit has everything"
+    ],
+    "assessmentOpportunities": [
+      "Eight committed verdicts, one attempt each; 7 of 8 for mastery"
+    ]
+  },
+  "ui": {
+    "controls": [
+      {
+        "type": "select",
+        "label": "Mode",
+        "values": [
+          "Explore: the plan",
+          "Listings (8)"
+        ]
+      },
+      {
+        "type": "button",
+        "label": "Three verdict buttons: Buy, Check first, Avoid"
+      },
+      {
+        "type": "button",
+        "label": "Next listing / See score / Try again"
+      }
+    ]
+  }
 }

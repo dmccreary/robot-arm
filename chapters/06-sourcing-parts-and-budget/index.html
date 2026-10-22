@@ -1941,6 +1941,8 @@
           
         
       
+        
+      
     
     
     
@@ -2005,6 +2007,26 @@
   
   <span class="md-ellipsis">
     FAQ
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../teachers-guide/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Teacher's Guide
   </span>
   
 
@@ -2817,9 +2839,9 @@ A price with no date is a rumour. In your parts list, keep a column for the sour
 <h3 id="classroom-parts-orders">Classroom Parts Orders<a class="headerlink" href="#classroom-parts-orders" title="Permanent link">&para;</a></h3>
 <p>A <strong>classroom parts order</strong> multiplies a single build by the number of student teams and adds the spares for the whole class. The numbers grow quickly, and so do the places for an error. Here is a worked example. A class of 12 students working in pairs needs 6 leader-and-follower sets. Each set needs 12 servos, so the class needs 72. A 10 percent spare allowance is <span class="arithmatex">\( 0.10 \times 72 = 7.2 \)</span>, rounded <em>up</em> to 8 spare servos, for 80 servos in all, which at $13.89 each is <span class="arithmatex">\( 80 \times 13.89 = \$1111.20 \)</span>. Rounding up matters: a plan that rounds 7.2 down to 7 is short by a motor.</p>
 <h3 id="cost-calculator">Cost Calculator<a class="headerlink" href="#cost-calculator" title="Permanent link">&para;</a></h3>
-<p>A <strong>cost calculator</strong> is a tool that totals a BOM and adds the extras, and a spreadsheet or a Python script can be one. The first MicroSim here is a small one. You enter the sticker price, shipping, tax and fees of an order, and it shows the landed cost and the overhead. After you explore, four problems check that you can total an order yourself, including the project's own.</p>
+<p>A <strong>cost calculator</strong> is a tool that totals a BOM and adds the extras, and a spreadsheet or a Python script can be one. The first MicroSim here is a small one. You enter the sticker price, shipping, tax and fees of an order, and it shows the landed cost and the overhead. After you explore, five problems check that you can total an order yourself, including the project's own.</p>
 <h4 id="diagram-landed-cost-calculator">Diagram: Landed Cost Calculator<a class="headerlink" href="#diagram-landed-cost-calculator" title="Permanent link">&para;</a></h4>
-<iframe src="../../sims/landed-cost-calculator/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/landed-cost-calculator/main.html" height="584px" width="100%" scrolling="no"></iframe>
 
 <p><a class="md-button md-button--primary" href="../../sims/landed-cost-calculator/main.html">Run the Landed Cost Calculator MicroSim fullscreen</a></p>
 <details>
@@ -2958,7 +2980,7 @@ A wrong-voltage servo or a counterfeit motor can destroy a board or stop a build
 <h3 id="fact-checking-specifications">Fact-Checking Specifications<a class="headerlink" href="#fact-checking-specifications" title="Permanent link">&para;</a></h3>
 <p>Specifications in articles, listings and even repositories can disagree, and the safest habit is to treat each number as a claim until two independent sources agree. <strong>Fact-checking specifications</strong> means finding the primary source (the datasheet or the maker's documentation), comparing it with what the seller says, and writing down which source you trusted and when. A real example from this book: Seeed's guide lists the DM4310 with a rated torque of 3 N·m and a peak of 7 N·m, while one reseller's listing for a DM-J4310-2EC V1.2 gives a rated torque of 3.5 N·m and a peak of 12.5 N·m. They could describe different revisions, or one could be wrong, and a build that depended on the peak torque would have to find out which. The next MicroSim practises the habit of looking critically at listings.</p>
 <h4 id="diagram-sourcing-listing-checker">Diagram: Sourcing Listing Checker<a class="headerlink" href="#diagram-sourcing-listing-checker" title="Permanent link">&para;</a></h4>
-<iframe src="../../sims/sourcing-listing-checker/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/sourcing-listing-checker/main.html" height="526px" width="100%" scrolling="no"></iframe>
 
 <p><a class="md-button md-button--primary" href="../../sims/sourcing-listing-checker/main.html">Run the Sourcing Listing Checker MicroSim fullscreen</a></p>
 <details>
@@ -2975,7 +2997,7 @@ A wrong-voltage servo or a counterfeit motor can destroy a board or stop a build
 <p><strong>Misconceptions:</strong> (1) The cheapest listing is the best deal. (A price far below the BOM suggests a counterfeit or the wrong part.) (2) A genuine part is always the right part. (It must also match the voltage, bus and revision of the build.) (3) A kit has everything. (The listing says what is not included.)</p>
 <p><strong>Instructional Rationale:</strong> An Analyze-level differentiate objective asks the learner to tell similar-looking cases apart on the evidence. A fixed reference BOM and a plan give the learner the criteria, so each listing must be compared with them and not judged by its appearance.</p>
 <p><strong>Content:</strong></p>
-<p>The reference plan for every listing is an SO-ARM101 build that uses 7.4 V STS3215 servos at $13.89 each, a 5 V power supply with a 5.5 × 2.1 mm barrel jack, and servo control boards for serial bus servos. The three verdicts are: "Buy", "Check first", "Avoid". Eight listings in this fixed order:</p>
+<p>The reference plan for listings 1 to 7 is an SO-ARM101 build that uses 7.4 V STS3215 servos at $13.89 each, a 5 V power supply with a 5.5 × 2.1 mm barrel jack, and servo control boards for serial bus servos. Listing 8 states its own plan, with a 24 V power supply, and the sim shows that as a note with the listing. The three verdicts are: "Buy", "Check first", "Avoid". Eight listings in this fixed order:</p>
 <table>
 <thead>
 <tr>

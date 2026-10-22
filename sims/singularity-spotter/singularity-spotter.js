@@ -4,7 +4,7 @@
 // singularity, or singular, from the value of sin(theta2), with at least 7 of 8 correct on the first attempt.
 // Evidence: the class committed for each angle. Explore mode is exploration, not evidence.
 // Model: determinant = l1 l2 |sin(theta2)| with l1 = 0.116 m and l2 = 0.135 m. The condition number and the
-// joint speeds come from the two-link Jacobian at theta1 = 20 degrees. Teaching thresholds: singular below 0.02,
+// joint speeds come from the two-link Jacobian at theta1 = 20 degrees. Teaching thresholds: singular below 0.01,
 // near a singularity below 0.3. The arm is a schematic drawn by robot-arm-lib.js (skills/robot-arm-drawing).
 // MicroSim template version 2026.03
 
@@ -31,7 +31,7 @@ const CHOICES = ['Safe', 'Near a singularity', 'Singular'];
 
 const L1 = 0.116, L2 = 0.135;     // metres: the SO-101's upper arm and forearm
 const THETA1 = 20;                // degrees: the shoulder stays here
-const SINGULAR_BELOW = 0.02;      // teaching thresholds on |sin(theta2)|
+const SINGULAR_BELOW = 0.01;      // teaching thresholds on |sin(theta2)|
 const NEAR_BELOW = 0.3;
 const TIP_SPEED = 0.1;            // metres per second, along x
 const ZONE_FILL = ['#00695C', '#FFA000', '#B71C1C'];     // safe, near, singular
@@ -45,7 +45,7 @@ const ITEMS = [
   { t2: 45, answer: 0, why: '|sin θ2| is well above 0.3.' },
   { t2: 180, answer: 2, why: 'The arm is folded back on itself and the determinant is zero.' },
   { t2: -5, answer: 1, why: 'The sign does not matter, and |sin θ2| is below 0.3.' },
-  { t2: 170, answer: 1, why: 'The arm is almost folded back, and |sin θ2| is below 0.3.' },
+  { t2: 170, answer: 1, why: 'The arm is almost folded back, and |sin θ2| is below 0.3. The condition number is only 6.9 here, but one joint still needs about 280°/s.' },
   { t2: 20, answer: 0, why: '|sin θ2| is above 0.3, so the pose is acceptable.' }
 ];
 
@@ -390,7 +390,7 @@ function drawExplore() {
   y = para(CHOICES[k], x, y + 6, w, ZONE_TEXT[k], 18, true);
   if (!narrow) {
     y = para('Move the slider toward 0° or 180° and watch the joint speeds climb as the arm straightens or folds.', x, y + 6, w, 'dimgray');
-    y = para('The 0.02 and 0.3 limits are teaching thresholds chosen for this MicroSim.', x, y + 6, w, 'dimgray');
+    y = para('The 0.01 and 0.3 limits are teaching thresholds chosen for this MicroSim.', x, y + 6, w, 'dimgray');
   }
   fits(y, r);
 }
@@ -455,8 +455,8 @@ function drawPicture(r, t2, marked, showSpeed) {
 // three labelled zones for |sin(theta2)|, and a marker when a value is given
 function drawZoneBar(b, marked) {
   const zones = [
-    { name: 'Singular', range: 'below 0.02', lo: 0, hi: SINGULAR_BELOW, color: ZONE_FILL[2] },
-    { name: 'Near', range: '0.02 to 0.3', lo: SINGULAR_BELOW, hi: NEAR_BELOW, color: ZONE_FILL[1] },
+    { name: 'Singular', range: 'below 0.01', lo: 0, hi: SINGULAR_BELOW, color: ZONE_FILL[2] },
+    { name: 'Near', range: '0.01 to 0.3', lo: SINGULAR_BELOW, hi: NEAR_BELOW, color: ZONE_FILL[1] },
     { name: 'Safe', range: '0.3 to 1', lo: NEAR_BELOW, hi: 1, color: ZONE_FILL[0] }
   ];
   const zw = b.w / 3, top = b.y + 50, zh = 46;

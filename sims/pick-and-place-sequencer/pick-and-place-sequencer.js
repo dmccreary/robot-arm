@@ -1,7 +1,7 @@
 // Pick and Place Sequencer - p5.js MicroSim
 // CANVAS_HEIGHT: 654
 // Learning objective (Analyze, organize): organize the eight steps of a pick-and-place task into their correct
-// order, with at least 7 of the 8 steps in their correct positions within three attempts. Evidence: the card
+// order, with all 8 steps in their correct positions within three attempts. Evidence: the card
 // order committed with Check. Reading the explanations in Explore mode is exploration, not evidence.
 // The steps and their order are from the Chapter 11 section "The Pick-and-Place State Machine", whose table names
 // the eight states: approach, descend, grasp, lift, transport, lower, release and retreat.
@@ -38,7 +38,7 @@ const STEPS = [
     why: 'The arm goes up before it moves away, so it does not knock the object.' }
 ];
 const N = STEPS.length;
-const MASTERY = 7, MAX_ATTEMPTS = 3;
+const MASTERY = 8, MAX_ATTEMPTS = 3;
 const FIRST_SHUFFLE = [5, 2, 7, 0, 6, 3, 1, 4];      // no card starts in its correct position
 
 // controls

@@ -1,7 +1,7 @@
 // Servo ID Setup Sequencer - p5.js MicroSim
 // CANVAS_HEIGHT: 694
 // Learning objective (Analyze, organize): organize the eight steps of setting one servo's ID into their correct
-// order, with at least 7 of the 8 steps in their correct positions within three attempts. Evidence: the card
+// order, with all 8 steps in their correct positions within three attempts. Evidence: the card
 // order committed with Check. Reading the explanations in Explore mode is exploration, not evidence.
 // The steps and their order are from the Chapter 8 section "Servo Preparation, Testing, and IDs", which follows
 // the LeRobot SO-101 guide (the commands, the prompts and the order gripper to shoulder pan).
@@ -38,7 +38,7 @@ const STEPS = [
     why: 'The command works from joint 6 back to joint 1, so the order is part of the procedure.' }
 ];
 const N = STEPS.length;
-const MASTERY = 7, MAX_ATTEMPTS = 3;
+const MASTERY = 8, MAX_ATTEMPTS = 3;
 const FIRST_SHUFFLE = [4, 7, 1, 5, 2, 0, 3, 6];      // no card starts in its correct position
 
 // controls

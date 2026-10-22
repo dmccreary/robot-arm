@@ -1941,6 +1941,8 @@
           
         
       
+        
+      
     
     
     
@@ -2005,6 +2007,26 @@
   
   <span class="md-ellipsis">
     FAQ
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../teachers-guide/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Teacher's Guide
   </span>
   
 
@@ -3105,7 +3127,7 @@ Near full stretch, a tiny hand motion can demand a huge joint speed, and a progr
 <td>170 degrees</td>
 <td>0.174</td>
 <td>Near a singularity</td>
-<td>The arm is almost folded back, and abs(sin) is below 0.3.</td>
+<td>The arm is almost folded back, and abs(sin) is below 0.3. The condition number is only 6.9 here, but one joint still needs about 280 degrees per second.</td>
 </tr>
 <tr>
 <td>8</td>
@@ -3116,8 +3138,8 @@ Near full stretch, a tiny hand motion can demand a huge joint speed, and a progr
 </tr>
 </tbody>
 </table>
-<p><strong>Provenance:</strong> The determinant l1 l2 sin(theta2) is from the chapter section "Singular Poses". The thresholds 0.02 and 0.3 are teaching values chosen for this sim, and the sim labels them "teaching thresholds".</p>
-<p><strong>Rules:</strong> Singular: abs(sin(theta2)) &lt; 0.02. Near a singularity: 0.02 &lt;= abs(sin(theta2)) &lt; 0.3. Safe: abs(sin(theta2)) &gt;= 0.3. In Explore mode the determinant is l1 l2 abs(sin(theta2)), the condition number comes from the singular values of the Jacobian at theta1 = 20 degrees, and the joint speeds are shown as undefined when the class is Singular.</p>
+<p><strong>Provenance:</strong> The determinant l1 l2 sin(theta2) is from the chapter section "Singular Poses". The thresholds 0.01 and 0.3 are teaching values chosen for this sim, and the sim labels them "teaching thresholds".</p>
+<p><strong>Rules:</strong> Singular: abs(sin(theta2)) &lt; 0.01, which at the slider's 1 degree step means only a straight arm (0 degrees) or a folded one (180 or -180 degrees). Near a singularity: 0.01 &lt;= abs(sin(theta2)) &lt; 0.3. Safe: abs(sin(theta2)) &gt;= 0.3. In Explore mode the determinant is l1 l2 abs(sin(theta2)), the condition number comes from the singular values of the Jacobian at theta1 = 20 degrees, and the joint speeds are shown as undefined when the class is Singular.</p>
 <p><strong>Learner Activity:</strong></p>
 <ol>
 <li>In Explore mode the learner moves the elbow angle and watches the condition number and the joint speeds. The learner should notice that the speeds climb steeply as the arm straightens.</li>

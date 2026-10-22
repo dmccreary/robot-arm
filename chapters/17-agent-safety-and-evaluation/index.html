@@ -1941,6 +1941,8 @@
           
         
       
+        
+      
     
     
     
@@ -2005,6 +2007,26 @@
   
   <span class="md-ellipsis">
     FAQ
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../teachers-guide/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Teacher's Guide
   </span>
   
 
@@ -2590,7 +2612,7 @@ The refused calls are the most interesting lines in the log. They show what the 
 <p><strong>Misconceptions:</strong> (1) One strong check is enough. (Each layer catches things that the others cannot.) (2) The schema check covers every limit. (It says what is possible, and the workspace says what is allowed today.) (3) The agent can approve its own risky moves. (Only a person can, outside the agent's tools.)</p>
 <p><strong>Instructional Rationale:</strong> An Analyze-level attribute objective asks the learner to work out which of several mechanisms is responsible for an effect. Each request differs from a valid one in exactly one way, so the learner must find which layer's rule it breaks.</p>
 <p><strong>Content:</strong></p>
-<p>The layers are checked in this order: role, rate limit, schema, workspace, confirmation, and (in the tool itself) the stop state. The schema allows x 0.10 to 0.28 m, y -0.15 to 0.15 m, z 0.02 to 0.07 m and speed 5 to 60 degrees per second. Today's workspace is x 0.12 to 0.26 m, y -0.12 to 0.12 m and z 0.02 to 0.07 m. A move needs confirmation if its speed is above 40 degrees per second or z is below 0.03 m. The six layer names: "Role", "Rate limit", "Schema", "Workspace", "Confirmation", "Stop state". Eight requests in this fixed order:</p>
+<p>The layers are checked in this order: role, rate limit, schema, workspace, confirmation, and (in the tool itself) the stop state. One part of the schema check comes first: the tool's name is looked up in the tool list before the role is checked, so a tool that does not exist is refused by Schema. The schema allows x 0.10 to 0.28 m, y -0.15 to 0.15 m, z 0.02 to 0.07 m and speed 5 to 60 degrees per second. Today's workspace is x 0.12 to 0.26 m, y -0.12 to 0.12 m and z 0.02 to 0.07 m. A move needs confirmation if its speed is above 40 degrees per second or z is below 0.03 m. The six layer names: "Role", "Rate limit", "Schema", "Workspace", "Confirmation", "Stop state". Eight requests in this fixed order:</p>
 <table>
 <thead>
 <tr>
@@ -2641,7 +2663,7 @@ The refused calls are the most interesting lines in the log. They show what the 
 <td>7</td>
 <td>An operator agent calls a tool named run_python.</td>
 <td>Schema</td>
-<td>There is no such tool, and an unknown tool fails the tool list and schema check.</td>
+<td>There is no such tool. The tool list is part of the schema, and it is checked before the role.</td>
 </tr>
 <tr>
 <td>8</td>
@@ -2652,7 +2674,7 @@ The refused calls are the most interesting lines in the log. They show what the 
 </tbody>
 </table>
 <p><strong>Provenance:</strong> The layers, limits and order are those of the chapter's <code>SafetyLayer</code> in the lab, and each request's outcome was checked by running it. The requests are illustrative and written for this sim.</p>
-<p><strong>Rules:</strong> Each request has exactly one correct layer, the first in the order that refuses it. Request 6 happens after a stop.</p>
+<p><strong>Rules:</strong> Each request has exactly one correct layer, the first in the order that refuses it. Request 6 happens after a stop. Request 7 names a tool that does not exist, which the tool list (Schema) refuses before the role is checked.</p>
 <p><strong>Learner Activity:</strong></p>
 <ol>
 <li>In Explore mode the learner reads the six layers, the order and the limits.</li>

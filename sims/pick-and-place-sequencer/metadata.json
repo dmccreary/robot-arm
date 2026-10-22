@@ -21,7 +21,7 @@
     "subjectArea": "Robotics",
     "topic": "The order of the steps in a pick-and-place task",
     "learningObjectives": [
-      "Organize the eight steps of a pick-and-place task into their correct order, with at least 7 of the 8 steps in their correct positions within three attempts"
+      "Organize the eight steps of a pick-and-place task into their correct order, with all 8 steps in their correct positions within three attempts"
     ],
     "bloomsTaxonomy": "Analyze",
     "bloomsVerb": "organize",
@@ -63,7 +63,7 @@
       "The arm can move away as soon as the gripper opens"
     ],
     "assessmentOpportunities": [
-      "One ordering exercise with up to three checked attempts; mastery is 7 or more of 8 cards in the correct position"
+      "One ordering exercise with up to three checked attempts; mastery is all 8 cards in the correct position"
     ]
   },
   "ui": {

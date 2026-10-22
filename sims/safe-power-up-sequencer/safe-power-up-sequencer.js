@@ -1,7 +1,7 @@
 // Safe Power-Up Sequencer - p5.js MicroSim
 // CANVAS_HEIGHT: 584
 // Learning objective (Apply, implement): implement the safe power-up sequence by arranging seven shuffled steps
-// in the correct order, with at least 6 of the 7 steps in their correct positions on the first attempt.
+// in the correct order, with all 7 steps in their correct positions on the first attempt.
 // Evidence: the arrangement committed with the first Check. Rearranging before that, and every later practice
 // round after Shuffle, is exploration, not evidence.
 // The steps and their order are from the chapter section "Safe Power-Up Sequence".
@@ -34,7 +34,7 @@ const STEPS = [
     why: 'The first motion is small and slow so that a surprise costs little.' }
 ];
 const START_ORDER = [5, 2, 7, 4, 1, 6, 3];       // the first shuffle, as correct positions (fixed by the chapter)
-const MASTERY = 6;
+const MASTERY = 7;
 const PROMPT = 'Put the steps in the order you would do them before the first power-up.';
 
 // controls
@@ -92,7 +92,7 @@ function draw() {
 
   let L, P;
   if (narrow) {
-    L = { x: 8, y: top, w: canvasWidth - 16, h: STEPS.length * 42 + 8 };
+    L = { x: 8, y: top, w: canvasWidth - 16, h: STEPS.length * 40 + 8 };
     P = { x: 8, y: top + L.h + 6, w: canvasWidth - 16, h: drawHeight - (top + L.h + 6) - 6 };
   } else {
     const w = Math.round((canvasWidth - 26) * 0.58);
@@ -163,7 +163,7 @@ function drawPanel(P, size) {
   }
   // review: the result, then the reason for the selected step
   const ok = lastScore >= MASTERY;
-  let head = ok ? 'Mastery reached (6 of 7 or better).' : 'Mastery is 6 of 7.';
+  let head = ok ? 'Mastery reached (7 of 7).' : 'Mastery is 7 of 7.';
   if (rounds > 1) head = 'Practice round: ' + lastScore + ' of 7. Only your first Check (' + firstScore + ' of 7) counts.';
   y = para(head, x, y, w, { size: size, bold: true, col: rounds > 1 ? 'black' : (ok ? 'darkgreen' : 'firebrick') }) + 4;
   if (!narrow) y = para('The list now shows the correct order. Click a step to read why it belongs there.', x, y, w, { size: 15, col: 'dimgray' }) + 6;

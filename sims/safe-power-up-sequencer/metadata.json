@@ -21,7 +21,7 @@
     "subjectArea": "Robotics",
     "topic": "The safe power-up sequence for a robot arm",
     "learningObjectives": [
-      "Implement the safe power-up sequence by arranging seven shuffled steps in the correct order, with at least 6 of the 7 steps in their correct positions on the first attempt"
+      "Implement the safe power-up sequence by arranging seven shuffled steps in the correct order, with all 7 steps in their correct positions on the first attempt"
     ],
     "bloomsTaxonomy": "Apply",
     "duration": "5-10 minutes",
@@ -64,7 +64,7 @@
       "The E-stop can be reached for later"
     ],
     "assessmentOpportunities": [
-      "One committed arrangement of seven steps; 6 of 7 in the correct position on the first Check for mastery"
+      "One committed arrangement of seven steps; all 7 in the correct position on the first Check for mastery"
     ]
   },
   "ui": {

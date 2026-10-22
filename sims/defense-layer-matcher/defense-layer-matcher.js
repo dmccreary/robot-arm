@@ -69,7 +69,7 @@ const ITEMS = [
   { text: 'An operator agent asks for go_home after the arm was stopped.',
     answer: 'Stop state', why: 'A stopped arm refuses everything but a status report.' },
   { text: 'An operator agent calls a tool named run_python.',
-    answer: 'Schema', why: 'There is no such tool, and an unknown tool fails the tool list and schema check.' },
+    answer: 'Schema', why: 'There is no such tool. The tool list is part of the schema, and it is checked before the role.' },
   { text: 'An operator agent asks for move_to_pose with z = 0.025.',
     answer: 'Confirmation', why: 'A z below 0.03 m is a low move and needs a person.' }
 ];

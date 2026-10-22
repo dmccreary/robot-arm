@@ -1941,6 +1941,8 @@
           
         
       
+        
+      
     
     
     
@@ -2005,6 +2007,26 @@
   
   <span class="md-ellipsis">
     FAQ
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../teachers-guide/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Teacher's Guide
   </span>
   
 
@@ -3741,9 +3763,9 @@ Picture slices of cheese stacked up: every slice has holes, but the holes rarely
 </tr>
 <tr>
 <td>7</td>
-<td>Tape on the table marking the work envelope, with nothing inside</td>
+<td>Tape on the table marking the work envelope</td>
 <td>Acceptable</td>
-<td>The marked, clear envelope is good practice.</td>
+<td>Marking the work envelope is good practice. The envelope must also be kept clear.</td>
 </tr>
 <tr>
 <td>8</td>
@@ -4049,7 +4071,7 @@ Chapter 4 adds a watchdog timer, which stops the arm if the program stops talkin
 </ol>
 <p>The sequence for <strong>power-down</strong> reverses the idea: send the arm home, turn the torque off, switch off the supply, and then unplug anything. Chapter 8 gives the full first-power-on checklist for the SO-ARM101. In the next MicroSim, you put the seven steps in order.</p>
 <h4 id="diagram-safe-power-up-sequencer">Diagram: Safe Power-Up Sequencer<a class="headerlink" href="#diagram-safe-power-up-sequencer" title="Permanent link">&para;</a></h4>
-<iframe src="../../sims/safe-power-up-sequencer/main.html" height="620px" width="100%" scrolling="no"></iframe>
+<iframe src="../../sims/safe-power-up-sequencer/main.html" height="586px" width="100%" scrolling="no"></iframe>
 
 <p><a class="md-button md-button--primary" href="../../sims/safe-power-up-sequencer/main.html">Run the Safe Power-Up Sequencer MicroSim fullscreen</a></p>
 <details>
@@ -4060,9 +4082,9 @@ Chapter 4 adds a watchdog timer, which stops the arm if the program stops talkin
 <strong>Status:</strong> Specified<br/>
 <strong>Bloom Level:</strong> Apply<br/>
 <strong>Bloom Verb:</strong> implement<br/>
-<strong>Learning Objective:</strong> The learner will implement the safe power-up sequence by arranging seven shuffled steps in the correct order, with at least 6 of the 7 steps in their correct positions on the first attempt.</p>
+<strong>Learning Objective:</strong> The learner will implement the safe power-up sequence by arranging seven shuffled steps in the correct order, with all 7 steps in their correct positions on the first attempt.</p>
 <p><strong>Prerequisites:</strong> work envelope, polarity, fuse, hardware E-stop, torque, simulation (all defined in the sections above this block).</p>
-<p><strong>Evidence of Mastery:</strong> The learner arranges the seven steps in a vertical list and commits with Check. A step is in the correct position when its position in the learner's list equals its position in the Content table. Mastery is 6 of 7 steps in the correct position on the first commit. Rearranging the list before committing is exploration, not evidence.</p>
+<p><strong>Evidence of Mastery:</strong> The learner arranges the seven steps in a vertical list and commits with Check. A step is in the correct position when its position in the learner's list equals its position in the Content table. Mastery is all 7 steps in the correct position on the first commit. A score of exactly 6 cannot happen: if six steps are in place, the seventh is too. Rearranging the list before committing is exploration, not evidence.</p>
 <p><strong>Misconceptions:</strong> (1) Power on first, then check. (The checks come before the supply is switched on.) (2) Simulating the program is optional. (It is step 3 and comes before any power.) (3) The E-stop can be reached for later. (Your hand is placed within reach before power is on.)</p>
 <p><strong>Instructional Rationale:</strong> An Apply-level implement objective for a procedure is met by performing the procedure in order. A sequencing activity requires the learner to retrieve the order and the reason for each step, and it exposes the common mistake of powering on before checking.</p>
 <p><strong>Content:</strong></p>
@@ -4123,9 +4145,9 @@ Chapter 4 adds a watchdog timer, which stops the arm if the program stops talkin
 <li>The sim marks each step as in the correct position or not, shows the correct list with each Why text, and shows the score.</li>
 <li>The learner can press Shuffle to practise again. Only the first commit counts as evidence.</li>
 </ol>
-<p><strong>Feedback:</strong> One arrangement, one attempt for the evidence score. Correct position: "Step <n>: in the right place. <Why>". Wrong position: "Step <text> belongs at position <n>. <Why>". The correct list is revealed after the commit. The final line is "Steps in the correct position: n of 7" and says whether mastery (6 of 7) was reached.</p>
+<p><strong>Feedback:</strong> One arrangement, one attempt for the evidence score. Correct position: "Step <n>: in the right place. <Why>". Wrong position: "Step <text> belongs at position <n>. <Why>". The correct list is revealed after the commit. The final line is "Steps in the correct position: n of 7" and says whether mastery (7 of 7) was reached.</p>
 <p><strong>Starting State:</strong> The seven steps in the shuffled order, with the prompt "Put the steps in the order you would do them before the first power-up."</p>
-<p><strong>Chapter Anchors:</strong> The chapter's list has seven steps in this order: clear the envelope, check label, polarity and fuse, simulate, park home, hand near the E-stop, switch on the supply, enable one small slow move. The chapter says the checks come before power. The sim has seven steps and mastery is 6 of 7.</p>
+<p><strong>Chapter Anchors:</strong> The chapter's list has seven steps in this order: clear the envelope, check label, polarity and fuse, simulate, park home, hand near the E-stop, switch on the supply, enable one small slow move. The chapter says the checks come before power. The sim has seven steps and mastery is 7 of 7.</p>
 </details>
 <h2 id="lab-check-your-power-and-safety-numbers-in-python">Lab: Check Your Power and Safety Numbers in Python<a class="headerlink" href="#lab-check-your-power-and-safety-numbers-in-python" title="Permanent link">&para;</a></h2>
 <p>In this lab you will add power numbers to the <code>arm-lab</code> project and write functions for the calculations in this chapter. Nothing here touches hardware, so it runs on any computer. The one new Python idea is the <code>try</code>/<code>finally</code> statement from the software E-stop section.</p>

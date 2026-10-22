@@ -1941,6 +1941,8 @@
           
         
       
+        
+      
     
     
     
@@ -2005,6 +2007,26 @@
   
   <span class="md-ellipsis">
     FAQ
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../teachers-guide/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Teacher's Guide
   </span>
   
 
@@ -2721,7 +2743,7 @@ A language model that moves the arm directly is hard to test, because you cannot
 <p><strong>Misconceptions:</strong> (1) A plan is fine if each step is individually legal. (The order matters: closing the gripper before the approach, or lifting without checking the grasp, are order faults.) (2) A plan that the model wrote needs no checking. (A plan is data that should always be checked as a whole.) (3) The executor can fix a bad plan as it goes. (It should refuse a bad plan before anything moves.)</p>
 <p><strong>Instructional Rationale:</strong> An Analyze-level examine objective asks the learner to break a plan into its steps and test each against rules and against its neighbors. Each plan has at most one fault, so the learner must look for the specific rule that is broken.</p>
 <p><strong>Content:</strong></p>
-<p>The model plan, shown in Explore mode, is the ten-step plan of the chapter. The six outcomes: "Valid plan", "Missing status check", "Gripper closed on approach", "Value out of range", "No grasp check before lifting", "Uses a tool that does not exist". Eight plans in this fixed order, each a short list of steps:</p>
+<p>The model plan, shown in Explore mode, is the ten-step plan of the chapter. In that plan the grasp is checked inside step 5: close_gripper reports holding_something and the executor reads it. The plans below write that reading as its own line, "check holding_something", so that a plan that skips it can be told apart. It is not a separate tool. The six outcomes: "Valid plan", "Missing status check", "Gripper closed on approach", "Value out of range", "No grasp check before lifting", "Uses a tool that does not exist". Eight plans in this fixed order, each a short list of steps:</p>
 <table>
 <thead>
 <tr>
@@ -2985,7 +3007,7 @@ A vision model can give a confident box around something that is not there, or p
 <p><strong>Rules:</strong> Each situation has exactly one correct action. "Retry once" applies to a first failure that may be due to chance. "Replan" applies when an error message says how to change the plan. "Ask a human" applies to repeated failure, ambiguity and a stop. "Stop the arm" applies to a user's request to stop.</p>
 <p><strong>Learner Activity:</strong></p>
 <ol>
-<li>In Explore mode the learner reads the table of situations and actions.</li>
+<li>In Explore mode the learner reads the four actions and when each one fits. The eight situations are not shown there, so the answers are not given away.</li>
 <li>The learner switches to the eight situations. Situation 1 is shown.</li>
 <li>The learner chooses an action and commits.</li>
 <li>The sim shows whether the choice was correct and the Why text, then moves on. After situation 8 it shows the score.</li>

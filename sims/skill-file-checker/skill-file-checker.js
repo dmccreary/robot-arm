@@ -40,14 +40,14 @@ const EXAMPLE = { folder: 'hello-world', name: 'hello-world', desc: 'A simple sk
 
 // descriptions used in the headers. Their lengths are counted by the program and shown to the learner.
 const SHORT = 'Move a desktop robot arm with safe, bounded commands.';                                   // 53 characters
-const D109 = 'Move a desktop robot arm with safe, bounded commands for status, moves, the gripper, going home and stopping.';
+const D112 = 'Move a desktop robot arm with safe, bounded commands for status, movement, the gripper, going home and stopping.';
 const D175 = 'Move a desktop robot arm with safe, bounded commands for status, movement, the gripper, going home ' +
   'and stopping, and tell the user in plain words what happened after each one.';
 
 // the eight headers, in fixed order: folder, name, description (null when the line is missing), an optional
 // extra line, the correct outcome and the reason
 const ITEMS = [
-  { folder: 'robot-arm', name: 'robot-arm', desc: D109,
+  { folder: 'robot-arm', name: 'robot-arm', desc: D112,
     answer: 'Valid', why: 'Every rule is met.' },
   { folder: 'Robot_Arm', name: 'Robot_Arm', desc: SHORT,
     answer: 'Invalid: bad name',
