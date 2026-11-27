@@ -1,0 +1,208 @@
+{
+  "title": "SO-ARM101 Kits Side by Side: This Book's Kit and the Hiwonder Kit",
+  "image": "kit-comparison.svg",
+  "layout": "grid",
+  "showLabels": false,
+  "palette": [
+    "#F57C00",
+    "#3949AB",
+    "#26A69A",
+    "#FFB300"
+  ],
+  "zones": [
+    {
+      "id": "book-servos",
+      "label": "This book's kit: servos",
+      "color": "#E65100",
+      "x1": 0.8,
+      "y1": 11.8,
+      "x2": 49.4,
+      "y2": 34.0,
+      "summary": "Twelve Feetech STS3215 serial bus servos, six in each arm.",
+      "facts": [
+        "Leader: six 7.4 V STS3215s in three gear ratios (Chapter 8).",
+        "Follower: six 1/345 STS3215s, in a 7.4 V or a 12 V version (Chapter 6).",
+        "The box label on our 7.4 V, 1/345 servo (code C001): 19.5 kg·cm and 0.192 s per 60° at 7.4 V.",
+        "The 12 V version is rated 30 kg·cm (SO-ARM100 repository, Chapter 5).",
+        "12-bit magnetic encoder, 4096 steps per turn (Chapter 5)."
+      ]
+    },
+    {
+      "id": "hiwonder-servos",
+      "label": "Hiwonder kit: servos",
+      "color": "#3949AB",
+      "x1": 50.6,
+      "y1": 11.8,
+      "x2": 99.2,
+      "y2": 34.0,
+      "summary": "Hiwonder's own HX-series bus servos: HX-10HM in the leader, HX-30HM in the follower.",
+      "facts": [
+        "Leader: six HX-10HM, 10 kg·cm and 0.10 s per 60° at 11.1 V (Hiwonder user manual).",
+        "Follower: six HX-30HM, 30 kg·cm and 0.19 s per 60° at 11.1 V (Hiwonder user manual).",
+        "Both models are rated 9 to 12.6 V (Hiwonder user manual).",
+        "HX-30HM positions run 0 to 4095 over 360°, the same 12-bit range as the STS3215 (Hiwonder HX-30HM product page).",
+        "A reseller lists the HX-30HM case as 45.2 × 24.7 × 35 mm, the STS3215's size, so it fits the same printed frame (OpenELab)."
+      ]
+    },
+    {
+      "id": "book-price",
+      "label": "This book's kit: estimated price",
+      "color": "#E65100",
+      "x1": 0.8,
+      "y1": 35.2,
+      "x2": 49.4,
+      "y2": 49.8,
+      "summary": "About $350 for the leader and follower pair, as this book actually paid.",
+      "facts": [
+        "Motor kit (Kit Pro, AliExpress): $258.94 sale price, $332.04 delivered with shipping, sales tax and a delivery fee (Procurement Notes).",
+        "3D-printed parts: about $20 or more if you print them yourself in PLA+.",
+        "Shipping, tax and the fee added 28% to the sticker price.",
+        "No spare servo in the box. One more STS3215 costs $13.89 before shipping (Chapter 6).",
+        "You assemble both arms yourself (Chapter 8)."
+      ]
+    },
+    {
+      "id": "hiwonder-price",
+      "label": "Hiwonder kit: estimated price",
+      "color": "#3949AB",
+      "x1": 50.6,
+      "y1": 35.2,
+      "x2": 99.2,
+      "y2": 49.8,
+      "summary": "About $440 to $530 for an assembled pair, before shipping and sales tax.",
+      "facts": [
+        "Starter Kit, assembled: US$439.99 (RobotShop, November 2026).",
+        "Advanced Kit, assembled: US$529.99 (RobotShop, November 2026).",
+        "DIY Kit, unassembled: CA$429.99 on RobotShop's Canadian store. The DIY kit has no printed parts, so you print the frame (Hiwonder user manual).",
+        "Shipping and sales tax are extra. They added 28% to this book's order, so budget for them too."
+      ]
+    },
+    {
+      "id": "book-leader",
+      "label": "This book's kit: leader gear ratios",
+      "color": "#E65100",
+      "x1": 0.8,
+      "y1": 50.9,
+      "x2": 49.4,
+      "y2": 67.6,
+      "summary": "Three gear ratios in one arm, so the leader holds its own weight but still moves easily by hand.",
+      "facts": [
+        "shoulder_pan 1/191, shoulder_lift 1/345, elbow_flex 1/191 (LeRobot SO-101 documentation).",
+        "wrist_flex, wrist_roll and gripper: 1/147.",
+        "The 1/345 servo sits at shoulder_lift, the joint that carries the most weight.",
+        "A joint built with the wrong ratio still works but feels too stiff or too light (Chapter 8)."
+      ]
+    },
+    {
+      "id": "hiwonder-leader",
+      "label": "Hiwonder kit: leader gear ratios",
+      "color": "#3949AB",
+      "x1": 50.6,
+      "y1": 50.9,
+      "x2": 99.2,
+      "y2": 67.6,
+      "summary": "One ratio, 1/147, on all six leader joints.",
+      "facts": [
+        "Every leader joint is an HX-10HM at 1/147. Hiwonder writes it 1:147 (Hiwonder user manual).",
+        "Its shoulder_lift has far less reduction than this book's 1/345, so expect it to move more freely.",
+        "The sources do not say whether it holds a pose as well with the torque off. Try it before you record.",
+        "Six identical servos make sorting and labeling easier during assembly."
+      ]
+    },
+    {
+      "id": "book-power",
+      "label": "This book's kit: power",
+      "color": "#E65100",
+      "x1": 0.8,
+      "y1": 68.7,
+      "x2": 49.4,
+      "y2": 83.8,
+      "summary": "A 5 V supply for the leader, and a follower supply that must match the servo label.",
+      "facts": [
+        "Leader: 7.4 V servos on a 5 V supply, as the project's parts list gives (Chapter 3).",
+        "Follower: 5 V for 7.4 V servos, or 12 V at 5 A or more for 12 V servos (Chapter 3).",
+        "Plugs are 5.5 × 2.1 mm barrel plugs (Chapter 8).",
+        "A 12 V supply on a 7.4 V servo board can destroy it (Chapter 3)."
+      ]
+    },
+    {
+      "id": "hiwonder-power",
+      "label": "Hiwonder kit: power",
+      "color": "#3949AB",
+      "x1": 50.6,
+      "y1": 68.7,
+      "x2": 99.2,
+      "y2": 83.8,
+      "summary": "Two identical 12 V 5 A adapters, one for each arm.",
+      "facts": [
+        "The packing list has two 12 V 5 A adapters with 5.5 × 2.5 mm plugs (Hiwonder user manual).",
+        "Both servo models are rated 9 to 12.6 V, so the leader runs at 12 V too.",
+        "Each arm connects through a BusLinker V3.0 board.",
+        "Never use a Hiwonder adapter on this book's 7.4 V leader."
+      ]
+    },
+    {
+      "id": "book-software",
+      "label": "This book's kit: software",
+      "color": "#E65100",
+      "x1": 0.8,
+      "y1": 84.9,
+      "x2": 49.4,
+      "y2": 99.1,
+      "summary": "Stock Hugging Face LeRobot, as used throughout this book.",
+      "facts": [
+        "LeRobot drives the STS3215 through Feetech's SDK and its FeetechMotorsBus class (Chapter 4).",
+        "Each STS3215 reports model number 777, and LeRobot checks it during setup (Chapters 6 and 8).",
+        "New servos ship as ID 1 at 1,000,000 baud (Chapter 8)."
+      ]
+    },
+    {
+      "id": "hiwonder-software",
+      "label": "Hiwonder kit: software",
+      "color": "#3949AB",
+      "x1": 50.6,
+      "y1": 84.9,
+      "x2": 99.2,
+      "y2": 99.1,
+      "summary": "Hiwonder's guide uses the standard LeRobot commands, but the servo protocol is not documented.",
+      "facts": [
+        "The user manual runs lerobot-setup-motors, lerobot-calibrate and teleoperation with so101_leader and so101_follower.",
+        "No Hiwonder page we read mentions Feetech, the STS3215, or a model number.",
+        "Hiwonder's ServoStudio app talks to the HX-30HM at 1,000,000 baud, the same rate as the STS3215 (Hiwonder firmware tutorial).",
+        "To test a kit, run lerobot-setup-motors: it stops with an error if a servo's model number is not the one it expects."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which kit's leader arm uses the same gear ratio on all six joints?",
+      "correct_zone": "hiwonder-leader",
+      "explanation": "Hiwonder fits an HX-10HM at 1/147 on every leader joint. This book's leader mixes 1/345, 1/191 and 1/147."
+    },
+    {
+      "question": "Which kit's leader puts a 1/345 servo at shoulder_lift so the arm can hold up its own weight?",
+      "correct_zone": "book-leader",
+      "explanation": "LeRobot's SO-101 parts list puts the high-reduction 1/345 servo at shoulder_lift, the joint that carries the most weight."
+    },
+    {
+      "question": "In which kit do both arms run from the same kind of 12 V adapter?",
+      "correct_zone": "hiwonder-power",
+      "explanation": "Hiwonder ships two 12 V 5 A adapters because both the HX-10HM and the HX-30HM are rated 9 to 12.6 V."
+    },
+    {
+      "question": "Which kit came to about $350 in total, including shipping, tax and printed parts?",
+      "correct_zone": "book-price",
+      "explanation": "This book paid $332.04 delivered for the motor kit, and the printed parts add about $20 or more."
+    },
+    {
+      "question": "Which kit's servos are known to report model number 777, the number LeRobot expects for the STS3215?",
+      "correct_zone": "book-software",
+      "explanation": "LeRobot's motor tables list 777 for the STS3215. Hiwonder's pages give no model number for the HX servos."
+    },
+    {
+      "question": "Which kit's follower servos are rated 30 kg·cm at 11.1 V?",
+      "correct_zone": "hiwonder-servos",
+      "explanation": "Hiwonder's user manual rates the HX-30HM at 30 kg·cm at 11.1 V."
+    }
+  ]
+}

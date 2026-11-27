@@ -1,0 +1,1915 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="How the Hiwonder SO-ARM101 kit, with HX-10HM and HX-30HM servos, compares with this book's Feetech STS3215 kit: servos, estimated price, leader gear ratios, power, and LeRobot compatibility.">
+      
+      
+        <meta name="author" content="Dan McCreary">
+      
+      
+        <link rel="canonical" href="https://dmccreary.github.io/robot-arm/appendices/hiwonder/">
+      
+      
+        <link rel="prev" href="../unpacking/">
+      
+      
+        <link rel="next" href="../../glossary/">
+      
+      
+      <link rel="icon" href="../../img/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.43">
+    
+    
+      
+        <title>Appendix C: The Hiwonder SO-ARM101 Kit - Controlling a Robot Arm</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.0253249f.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/extra.css">
+    
+      <link rel="stylesheet" href="../../css/mascot.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-RM2RYMCZQ1"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-RM2RYMCZQ1",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-RM2RYMCZQ1",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#appendix-c-the-hiwonder-so-arm101-kit" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Controlling a Robot Arm" class="md-header__button md-logo" aria-label="Controlling a Robot Arm" data-md-component="logo">
+      
+  <img src="../../img/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Controlling a Robot Arm
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Appendix C: The Hiwonder SO-ARM101 Kit
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/dmccreary/robot-arm" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Controlling a Robot Arm" class="md-nav__button md-logo" aria-label="Controlling a Robot Arm" data-md-component="logo">
+      
+  <img src="../../img/logo.png" alt="logo">
+
+    </a>
+    Controlling a Robot Arm
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/dmccreary/robot-arm" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    About
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../course-description/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Course Description
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../procurement-notes/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Procurement Notes
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../chapters/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Chapters
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../labs/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Labs
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../learning-graph/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../sims/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    MicroSims
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../stories/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Stories
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Appendices
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_10" id="__nav_10_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            Appendices
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pwm-servos/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    A. Why PWM Servos Won't Work
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unpacking/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    B. Unpacking
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    C. The Hiwonder SO-ARM101 Kit
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    C. The Hiwonder SO-ARM101 Kit
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#the-two-kits-side-by-side" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Two Kits Side by Side
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-servos-in-this-books-kit" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Servos in This Book's Kit
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-servos-in-the-hiwonder-kit" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Servos in the Hiwonder Kit
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#joint-by-joint" class="md-nav__link">
+    <span class="md-ellipsis">
+      Joint by Joint
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Joint by Joint">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-leader-and-follower-servo-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Leader and Follower Servo Map
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#power-the-difference-that-can-destroy-a-servo" class="md-nav__link">
+    <span class="md-ellipsis">
+      Power: the Difference That Can Destroy a Servo
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Power: the Difference That Can Destroy a Servo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-supply-paths-in-the-two-kits" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Supply Paths in the Two Kits
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#software-will-stock-lerobot-work" class="md-nav__link">
+    <span class="md-ellipsis">
+      Software: Will Stock LeRobot Work?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-changes-in-this-book-for-a-hiwonder-builder" class="md-nav__link">
+    <span class="md-ellipsis">
+      What Changes in This Book for a Hiwonder Builder
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sources" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sources
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../glossary/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Glossary
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../faq/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    FAQ
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../teachers-guide/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Teacher's Guide
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../license/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    License
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../contact/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Contact
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#the-two-kits-side-by-side" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Two Kits Side by Side
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-servos-in-this-books-kit" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Servos in This Book's Kit
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-servos-in-the-hiwonder-kit" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Servos in the Hiwonder Kit
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#joint-by-joint" class="md-nav__link">
+    <span class="md-ellipsis">
+      Joint by Joint
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Joint by Joint">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-leader-and-follower-servo-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Leader and Follower Servo Map
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#power-the-difference-that-can-destroy-a-servo" class="md-nav__link">
+    <span class="md-ellipsis">
+      Power: the Difference That Can Destroy a Servo
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Power: the Difference That Can Destroy a Servo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-supply-paths-in-the-two-kits" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Supply Paths in the Two Kits
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#software-will-stock-lerobot-work" class="md-nav__link">
+    <span class="md-ellipsis">
+      Software: Will Stock LeRobot Work?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-changes-in-this-book-for-a-hiwonder-builder" class="md-nav__link">
+    <span class="md-ellipsis">
+      What Changes in This Book for a Hiwonder Builder
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sources" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sources
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  
+    <a href="https://github.com/dmccreary/robot-arm/blob/main/docs/appendices/hiwonder/index.md" title="Edit this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="appendix-c-the-hiwonder-so-arm101-kit">Appendix C: The Hiwonder SO-ARM101 Kit<a class="headerlink" href="#appendix-c-the-hiwonder-so-arm101-kit" title="Permanent link">&para;</a></h1>
+<p>The SO-ARM101 is open hardware, so several companies sell kits for it. This
+book's kit uses twelve Feetech STS3215 servos. Hiwonder sells a kit for the
+same arm built around its own servos: six <strong>HX-10HM</strong> servos in the leader and
+six <strong>HX-30HM</strong> servos in the follower. If you, a classmate or a friend owns
+one, most of this book still applies. Three things change: the leader's gear
+ratios, the supply voltage, and possibly the software check.</p>
+<div class="admonition note">
+<p class="admonition-title">Short answer</p>
+<p>The servos are the same class, not the same part. Hiwonder's follower
+servo, the HX-30HM, is a close match for the 12 V STS3215. Both are 1/345
+gear ratio servos rated 30 kg·cm, with 12-bit magnetic encoders, in the same
+size case. The leader is where the kits differ: Hiwonder uses six identical
+10 kg·cm HX-10HM servos at 1/147 on every joint, and both arms run at 12 V.</p>
+</div>
+<h2 id="the-two-kits-side-by-side">The Two Kits Side by Side<a class="headerlink" href="#the-two-kits-side-by-side" title="Permanent link">&para;</a></h2>
+<p>This book's kit is on the left and the Hiwonder kit is on the right. Click any
+box for the details behind it, each with its source, or press <strong>Quiz Me</strong> to
+test yourself.</p>
+<iframe src="../../sims/hiwonder-kit-comparison/main.html" height="1028px" width="100%" scrolling="no"></iframe>
+
+<p><a class="md-button md-button--primary" href="../../sims/hiwonder-kit-comparison/main.html">Run the SO-ARM101 Kits Side by Side MicroSim Fullscreen</a></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>This book's kit</th>
+<th>Hiwonder kit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Servos</td>
+<td>12 × Feetech STS3215</td>
+<td>6 × HX-10HM (leader) and 6 × HX-30HM (follower)</td>
+</tr>
+<tr>
+<td>Estimated price</td>
+<td>About $350: $332.04 delivered, plus $20 or more of printed parts</td>
+<td>US$439.99 (Starter) to US$529.99 (Advanced), assembled, before shipping and tax</td>
+</tr>
+<tr>
+<td>Follower</td>
+<td>6 × STS3215, all 1/345, 7.4 V or 12 V</td>
+<td>6 × HX-30HM, all 1/345, 30 kg·cm at 11.1 V</td>
+</tr>
+<tr>
+<td>Leader</td>
+<td>6 × STS3215 at 7.4 V, three ratios: 1/345, 1/191, 1/147</td>
+<td>6 × HX-10HM, <strong>all 1/147</strong>, 10 kg·cm at 11.1 V</td>
+</tr>
+<tr>
+<td>Servo voltage</td>
+<td>Leader 7.4 V on a 5 V supply; follower 7.4 V or 12 V</td>
+<td>9–12.6 V on both arms, with two 12 V 5 A adapters</td>
+</tr>
+<tr>
+<td>Servo bus</td>
+<td>Serial bus, 1,000,000 baud, every new servo is ID 1</td>
+<td>Serial bus, 1,000,000 baud, every new servo is ID 1</td>
+</tr>
+<tr>
+<td>Controller board</td>
+<td>Bus servo board × 2</td>
+<td>BusLinker V3.0 × 2</td>
+</tr>
+<tr>
+<td>Printed parts</td>
+<td>Not included</td>
+<td>Not included in the DIY kit; the assembled kits come built</td>
+</tr>
+<tr>
+<td>Software</td>
+<td>Stock LeRobot</td>
+<td>Standard LeRobot commands; servo protocol not documented</td>
+</tr>
+</tbody>
+</table>
+<p>The prices are as of November 2026. This book's price is what we actually paid
+(see the <a href="../../procurement-notes/">Procurement Notes</a>). The Hiwonder prices
+are RobotShop's listings. RobotShop's Canadian store also lists the
+unassembled DIY kit at CA$429.99.</p>
+<h2 id="the-servos-in-this-books-kit">The Servos in This Book's Kit<a class="headerlink" href="#the-servos-in-this-books-kit" title="Permanent link">&para;</a></h2>
+<p>Our kit arrived with twelve Feetech boxes, one servo in each, and every box
+carries a printed specification on its side.</p>
+<figure>
+  <img alt="An open shipping box holding twelve white and black Feetech servo boxes in rows, with bags of cables above them and a printed Seeed Studio card on top" src="../../img/unpacking-3.jpg" width="640" />
+  <figcaption>The twelve STS3215 servos in this book's kit, each in its own Feetech box. The box at the top right shows the specification label.</figcaption>
+</figure>
+<figure>
+  <img alt="Close-up of the STS3215 specification label: torque 16.5 kg·cm at 6 V and 19.5 kg·cm at 7.4 V, speed 0.238 s per 60 degrees at 6 V and 0.192 s at 7.4 V, size 45.22 by 24.7 by 35 mm, command signal digital packet, code ST-3215-C001" src="img/sts3215-c001-box-label.jpg" width="320" />
+  <figcaption>The label on that box: code ST-3215-C001, the 7.4 V, 1/345 servo. It gives the torque and speed at 6 V and 7.4 V, and the case size.</figcaption>
+</figure>
+<p>The code at the bottom of the label is the part to check. Chapter 6's parts
+list gives the three codes in a 7.4 V pair: C001 for 1/345, C044 for 1/191 and
+C046 for 1/147. Every leader needs one C001, at shoulder_lift, so a single C001
+box does not tell you what voltage the follower uses. Some "Pro" kits use 12 V
+servos for the follower (CNX Software describes one). Read all six follower
+boxes before you choose the follower's supply.</p>
+<h2 id="the-servos-in-the-hiwonder-kit">The Servos in the Hiwonder Kit<a class="headerlink" href="#the-servos-in-the-hiwonder-kit" title="Permanent link">&para;</a></h2>
+<p>Hiwonder makes its own line of magnetic-encoder bus servos, named HX. Its
+<a href="https://www.hiwonder.com/products/hx-30hm">HX-30HM product page</a> has
+photographs of the servo. The table puts the two HX models beside the two
+STS3215 versions. Hiwonder writes gear ratios with a colon (1:345), and the
+table uses this book's style (1/345).</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>STS3215, 7.4 V (C001)</th>
+<th>STS3215, 12 V</th>
+<th>HX-30HM</th>
+<th>HX-10HM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Used in</td>
+<td>This book's leader (shoulder_lift) and 7.4 V followers</td>
+<td>12 V followers</td>
+<td>Hiwonder follower</td>
+<td>Hiwonder leader</td>
+</tr>
+<tr>
+<td>Gear ratio</td>
+<td>1/345</td>
+<td>1/345</td>
+<td>1/345</td>
+<td>1/147</td>
+</tr>
+<tr>
+<td>Stall torque</td>
+<td>19.5 kg·cm at 7.4 V</td>
+<td>30 kg·cm</td>
+<td>30 kg·cm at 11.1 V</td>
+<td>10 kg·cm at 11.1 V</td>
+</tr>
+<tr>
+<td>Speed</td>
+<td>0.192 s per 60° at 7.4 V</td>
+<td>Not in our sources</td>
+<td>0.19 s per 60° at 11.1 V</td>
+<td>0.10 s per 60° at 11.1 V</td>
+</tr>
+<tr>
+<td>Supply range</td>
+<td>6 to 7.4 V</td>
+<td>12 V</td>
+<td>9 to 12.6 V</td>
+<td>9 to 12.6 V</td>
+</tr>
+<tr>
+<td>Position range</td>
+<td>4096 steps per turn</td>
+<td>4096 steps per turn</td>
+<td>0 to 4095 over 360°</td>
+<td>Not in our sources</td>
+</tr>
+<tr>
+<td>Case</td>
+<td>45.22 × 24.7 × 35 mm</td>
+<td>Same body</td>
+<td>45.2 × 24.7 × 35 mm</td>
+<td>Not in our sources</td>
+</tr>
+<tr>
+<td>Model number</td>
+<td>777</td>
+<td>777</td>
+<td>Not published</td>
+<td>Not published</td>
+</tr>
+</tbody>
+</table>
+<p>Sources: the box label above and Chapters 3 and 5 for the STS3215; Hiwonder's
+<a href="https://wiki.hiwonder.com/projects/LeRobot/en/latest/docs/1_SO_ARM101_Open_Source_6_Axis_Robotic_Arm_User_Manual.html">SO-ARM101 user manual</a>
+for the HX torque, speed and voltage; Hiwonder's HX-30HM product page for its
+position range; and the reseller
+<a href="https://openelab.io/products/hx-30hm-bus-servo">OpenELab</a> for its case size.</p>
+<p>Two things stand out. The HX-30HM matches the STS3215 in gear ratio, encoder
+range and case size, so it fits the same printed frame and does the same job.
+The HX-10HM trades torque for speed: a third of the HX-30HM's torque at about
+twice its speed. That suits a leader arm, which a person moves by hand and
+which never has to lift a load.</p>
+<h2 id="joint-by-joint">Joint by Joint<a class="headerlink" href="#joint-by-joint" title="Permanent link">&para;</a></h2>
+<p>The biggest design difference is in the leader. The figure shows each joint's
+servo ID and gear ratio for all four arms.</p>
+<h4 id="diagram-leader-and-follower-servo-map">Diagram: Leader and Follower Servo Map<a class="headerlink" href="#diagram-leader-and-follower-servo-map" title="Permanent link">&para;</a></h4>
+<figure>
+  <img alt="Four side-view arm schematics in a two by two grid. Top row, this book's kit: the leader's joints are colored by gear ratio, 1/191 at shoulder_pan and elbow_flex, 1/345 at shoulder_lift, and 1/147 at the three wrist and gripper joints; the follower is 1/345 at every joint. Bottom row, the Hiwonder kit: the leader is 1/147 at every joint and the follower is 1/345 at every joint." src="diagrams/servo-map.svg" />
+  <figcaption>Servo IDs and gear ratios for both kits. Only the leader differs: this book's leader mixes three ratios, and Hiwonder's uses 1/147 throughout. Source: diagrams/servo-map.py.</figcaption>
+</figure>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Joint</th>
+<th>This book's leader</th>
+<th>Hiwonder leader</th>
+<th>Both followers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>shoulder_pan</td>
+<td>1/191</td>
+<td>1/147</td>
+<td>1/345</td>
+</tr>
+<tr>
+<td>2</td>
+<td>shoulder_lift</td>
+<td>1/345</td>
+<td>1/147</td>
+<td>1/345</td>
+</tr>
+<tr>
+<td>3</td>
+<td>elbow_flex</td>
+<td>1/191</td>
+<td>1/147</td>
+<td>1/345</td>
+</tr>
+<tr>
+<td>4</td>
+<td>wrist_flex</td>
+<td>1/147</td>
+<td>1/147</td>
+<td>1/345</td>
+</tr>
+<tr>
+<td>5</td>
+<td>wrist_roll</td>
+<td>1/147</td>
+<td>1/147</td>
+<td>1/345</td>
+</tr>
+<tr>
+<td>6</td>
+<td>gripper</td>
+<td>1/147</td>
+<td>1/147</td>
+<td>1/345</td>
+</tr>
+</tbody>
+</table>
+<p>LeRobot's guide mixes three ratios so the leader can hold up its own weight
+while a hand can still move it without much force (Chapter 2). The 1/345
+servo goes at shoulder_lift, the joint that carries the most weight. Hiwonder
+uses 1/147 everywhere, so expect its shoulder to move more freely. We could not
+find a source that says whether it also drifts down when you let go with the
+torque off. Before you record a demonstration, raise the leader, let go, and
+watch the shoulder.</p>
+<h2 id="power-the-difference-that-can-destroy-a-servo">Power: the Difference That Can Destroy a Servo<a class="headerlink" href="#power-the-difference-that-can-destroy-a-servo" title="Permanent link">&para;</a></h2>
+<h4 id="diagram-supply-paths-in-the-two-kits">Diagram: Supply Paths in the Two Kits<a class="headerlink" href="#diagram-supply-paths-in-the-two-kits" title="Permanent link">&para;</a></h4>
+<figure>
+  <img alt="Two block diagrams. This book's kit: a 5 V supply feeds a bus servo board and the leader arm of six 7.4 V STS3215 servos, and a 5 V or 12 V supply feeds a second board and the follower. Hiwonder kit: two 12 V 5 A adapters each feed a BusLinker V3.0 board, one for the leader of six HX-10HM servos and one for the follower of six HX-30HM servos, all rated 9 to 12.6 V. Dashed warnings say never to plug a 12 V adapter into a 7.4 V servo board and never to run the HX servos from 5 V." src="diagrams/power-paths.svg" />
+  <figcaption>Each arm has its own supply and board in both kits, but the voltages differ. Source: diagrams/power-paths.py.</figcaption>
+</figure>
+<p>This book's leader uses 7.4 V servos on a 5 V supply, as the project's parts
+list gives (Chapter 3). Hiwonder's two adapters are both 12 V, because both HX
+models are rated 9 to 12.6 V. The two kits' supplies must therefore never be
+mixed. A 12 V adapter on this book's 7.4 V leader can destroy the servos. A 5 V
+supply on the HX servos is below their 9 V minimum, so they will not work
+properly.</p>
+<div class="admonition warning">
+<p class="admonition-title">Different plugs do not protect you</p>
+<p>Hiwonder's adapters have 5.5 × 2.5 mm plugs, and this book's boards take
+5.5 × 2.1 mm plugs. A 2.5 mm plug can still slide onto a 2.1 mm socket and
+make contact, so the mismatch will not stop the mistake. Keep each kit's
+supplies with that kit, and read the supply, board and servo labels before
+every first power-up.</p>
+</div>
+<p>The controller boards differ too. Chapter 8's jumper check (channel B) is for
+the bus servo board in this book's parts list. For the BusLinker V3.0, follow
+the wiring in Hiwonder's manual.</p>
+<h2 id="software-will-stock-lerobot-work">Software: Will Stock LeRobot Work?<a class="headerlink" href="#software-will-stock-lerobot-work" title="Permanent link">&para;</a></h2>
+<p>Hiwonder's manual uses the standard LeRobot commands with the standard SO-101
+robot types: <code>lerobot-setup-motors</code> with <code>so101_leader</code>, then
+<code>lerobot-calibrate</code>, teleoperation and recording with the leader and the
+<code>so101_follower</code>. That is good news, because Chapters 8 and 14 of this book use
+the same commands.</p>
+<p>Some things are still unknown. None of the Hiwonder pages we read mentions
+Feetech, the STS3215, or the model number the HX servos report. Hiwonder's
+firmware tutorial updates the HX-30HM with its Windows app, ServoStudio, but
+does not say why. The tutorial does connect at 1,000,000 baud, the same rate as
+the STS3215.</p>
+<p>You can settle the question with the first command of Chapter 8. While it
+sets an ID, <code>lerobot-setup-motors</code> reads the servo's model number and stops
+with an error if the number is not the one it expects. Connect one follower
+servo to its board and run:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>lerobot-setup-motors<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">    </span>--robot.type<span class="o">=</span>so101_follower<span class="w"> </span><span class="se">\</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span>--robot.port<span class="o">=</span>/dev/tty.usbmodem585A0076841
+</span></code></pre></div>
+<p>Use your own port name, which <code>lerobot-find-port</code> reports (Chapter 8). If the
+command sets the ID, the HX servo answers the way stock LeRobot expects. If it
+stops with a model-number error, use the software that Hiwonder publishes on
+its <a href="https://wiki.hiwonder.com/projects/LeRobot/en/latest/docs/3_resources_download.html">resources page</a>,
+and write down what you found.</p>
+<h2 id="what-changes-in-this-book-for-a-hiwonder-builder">What Changes in This Book for a Hiwonder Builder<a class="headerlink" href="#what-changes-in-this-book-for-a-hiwonder-builder" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Chapter</th>
+<th>What still applies</th>
+<th>What to change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../chapters/03-electricity-power-and-safety/">3. Electricity, Power, and Safety Basics</a></td>
+<td>Everything about voltage, current and safe power-up</td>
+<td>Both arms use 12 V. The 5 V supply rows are for this book's kit only</td>
+</tr>
+<tr>
+<td><a href="../../chapters/04-serial-and-can-communication/">4. Serial and CAN Communication</a></td>
+<td>Bus wiring, IDs and the unplug trick for finding a port</td>
+<td>Packet layouts and register addresses apply only if the setup test above passes</td>
+</tr>
+<tr>
+<td><a href="../../chapters/05-actuators-and-sensors/">5. Actuators and Sensors</a></td>
+<td>Gears, torque, encoders and PID</td>
+<td>The STS3215 numbers. Use the HX table above</td>
+</tr>
+<tr>
+<td><a href="../../chapters/06-sourcing-parts-and-budget/">6. Sourcing Parts and Planning a Budget</a></td>
+<td>How to read a BOM and check a listing</td>
+<td>The servo lines and codes. The arrival check expects model 777, so record what the HX servos report</td>
+</tr>
+<tr>
+<td><a href="../../chapters/07-printing-fasteners-and-tools/">7. 3D Printing, Fasteners, and Tools</a></td>
+<td>The printing and fastening skills</td>
+<td>Print from Hiwonder's 3D files if you have the DIY kit</td>
+</tr>
+<tr>
+<td><a href="../../chapters/08-building-the-so-arm/">8. Building and Calibrating the SO-ARM100</a></td>
+<td>Assembly order, ID setting, calibration and troubleshooting steps</td>
+<td>The leader gear-ratio table (all 1/147), the supply checks, the board's jumper check, and the STS3215 protection limits</td>
+</tr>
+<tr>
+<td>10 to 13: the Python library, motion, kinematics and testing</td>
+<td>The ideas, the math and the tests</td>
+<td>Code that reads servo registers assumes the STS3215's, so run the setup test first</td>
+</tr>
+<tr>
+<td><a href="../../chapters/14-perception-and-learning/">14. Cameras, Perception, and Learning from Demonstration</a></td>
+<td>Recording and training with LeRobot</td>
+<td>Nothing, once the setup test passes</td>
+</tr>
+</tbody>
+</table>
+<h2 id="sources">Sources<a class="headerlink" href="#sources" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Hiwonder, <a href="https://wiki.hiwonder.com/projects/LeRobot/en/latest/docs/1_SO_ARM101_Open_Source_6_Axis_Robotic_Arm_User_Manual.html">SO-ARM101 user manual</a>:
+  servo models, gear ratios, torque, speed, voltage, packing list and LeRobot commands.</li>
+<li>Hiwonder, <a href="https://wiki.hiwonder.com/projects/LeRobot/en/latest/docs/2_Magnetic%20Encoder%20Servo%20Firmware%20Flashing%20Tutorial.html">magnetic encoder servo firmware tutorial</a>:
+  ServoStudio and the 1,000,000 baud setting.</li>
+<li>Hiwonder, <a href="https://wiki.hiwonder.com/projects/LeRobot/en/latest/docs/3_resources_download.html">resources page</a>:
+  3D-print files and software downloads.</li>
+<li>Hiwonder, <a href="https://www.hiwonder.com/products/hx-30hm">HX-30HM product page</a>, and
+  OpenELab, <a href="https://openelab.io/products/hx-30hm-bus-servo">HX-30HM listing</a>.</li>
+<li>RobotShop listings for the Hiwonder
+  <a href="https://www.robotshop.com/products/hiwonder-hiwonder-lerobot-so-arm101-open-source-6-axis-robotic-arm-with-ai-vision-ai-recognition-embodied-intelligence-programming-starter-kit-assembled">Starter Kit</a>,
+  <a href="https://www.robotshop.com/products/hiwonder-hiwonder-lerobot-so-arm101-open-source-6-axis-robotic-arm-with-ai-vision-ai-recognition-embodied-intelligence-programming-advanced-kit-assembled">Advanced Kit</a>
+  and <a href="https://ca.robotshop.com/products/hiwonder-hiwonder-lerobot-so-arm101-open-source-6-axis-robotic-arm-with-ai-vision-ai-recognition-embodied-intelligence-programming-diy-kit-unassembled">DIY Kit</a>,
+  November 2026.</li>
+<li>Hugging Face, <a href="https://huggingface.co/docs/lerobot/so101">LeRobot SO-101 documentation</a>:
+  the leader's three gear ratios.</li>
+<li>CNX Software, <a href="https://www.cnx-software.com/2025/05/02/so-arm101-open-source-dual-robotic-arm-kit-works-with-hugging-faces-lerobot/">SO-ARM101 kit announcement</a>:
+  12 V follower servos in the Pro kit.</li>
+</ul>
+
+
+
+
+
+
+
+  
+  
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../unpacking/" class="md-footer__link md-footer__link--prev" aria-label="Previous: B. Unpacking">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                B. Unpacking
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../glossary/" class="md-footer__link md-footer__link--next" aria-label="Next: Glossary">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Glossary
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../..", "features": ["content.code.copy", "content.action.edit", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "navigation.top", "navigation.footer", "toc.follow", "search.suggest", "search.highlight", "search.share"], "search": "../../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.83f73b43.min.js"></script>
+      
+        <script src="../../js/katex.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+  <title>SO-ARM101 Kits Side by Side — Interactive Infographic</title>
+  <link rel="stylesheet" href="../shared-libs/grid-overlay.css">
+  <style>
+    /* This book keeps MicroSim text at 16 px or larger. The shared
+       grid-overlay.css uses 13 px in the panels, so raise it here only. */
+    body { background: white; }
+    .mode-btn { font-size: 16px; }
+    #quiz-score { font-size: 16px; }
+    #panel-prompt { font-size: 16px; color: #555; }
+    #panel-label { font-size: 20px; }
+    #panel-summary { font-size: 16px; }
+    #panel-facts { font-size: 16px; line-height: 1.55; }
+    #quiz-question { font-size: 17px; margin: 0 0 10px; }
+    .quiz-prompt-label { font-size: 14px; }
+    .quiz-wrong-msg { font-size: 16px; }
+  </style>
+</head>
+<body>
+<main>
+
+<!-- The quiz question sits above the image so a learner reads it before
+     clicking a box. grid-diagram.js finds every element by id. -->
+<div id="quiz-question"></div>
+
+<div id="image-wrapper">
+  <!-- image and zone overlay injected by grid-diagram.js -->
+</div>
+
+<div id="controls">
+  <button class="mode-btn active" id="btn-explore">Explore</button>
+  <button class="mode-btn"        id="btn-quiz">Quiz Me</button>
+  <span id="quiz-score" style="display:none">
+    Score: <strong id="score-val">0</strong> / <strong id="score-total">0</strong>
+  </span>
+  <span id="edit-badge">EDIT MODE</span>
+</div>
+
+<div id="detail-panel">
+  <div id="panel-prompt">Click any box to see the details behind it. This book's kit is on the left, the Hiwonder kit on the right.</div>
+  <div id="panel-content">
+    <div id="panel-label"></div>
+    <div id="panel-summary"></div>
+    <ul id="panel-facts"></ul>
+  </div>
+</div>
+
+<div id="edit-panel">
+  <h3>Edit Mode — drag corner handles to calibrate zone boundaries</h3>
+  <div id="coord-display">Drag a corner handle to see live coordinates.</div>
+  <textarea id="json-output" readonly spellcheck="false"></textarea>
+  <div id="edit-actions">
+    <button id="copy-json-btn" onclick="sim.copyJSON()">Copy JSON</button>
+    <span id="copy-confirm"></span>
+  </div>
+</div>
+
+</main>
+<script src="../shared-libs/grid-diagram.js"></script>
+</body>
+</html>

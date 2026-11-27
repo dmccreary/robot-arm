@@ -1,0 +1,71 @@
+{
+  "title": "SO-ARM101 Kits Side by Side",
+  "creator": "Dan McCreary",
+  "subject": "Robotics",
+  "description": "Interactive side-by-side infographic comparing this book's SO-ARM101 kit (Feetech STS3215 servos) with the Hiwonder SO-ARM101 kit (HX-10HM and HX-30HM servos): servos, estimated price, leader gear ratios, power, and software. Click a box for sourced details, or take a six-question quiz.",
+  "date": "2026-11-27",
+  "type": "Interactive Infographic",
+  "format": "text/html",
+  "language": "en-US",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/robot-arm/sims/hiwonder-kit-comparison/",
+  "contributor": ["Claude Code"],
+  "canvasHeight": 1024,
+  "educational": {
+    "gradeLevel": ["Undergraduate", "Maker"],
+    "subjectArea": "Robotics",
+    "topic": "Comparing two SO-ARM101 kits that use different servos",
+    "learningObjectives": [
+      "Compare the servos, gear ratios, supply voltages and estimated prices of two SO-ARM101 kits",
+      "Identify which parts and power supplies can and cannot move between the two kits",
+      "Explain how to test whether a kit's servos work with stock LeRobot"
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Knows that the SO-ARM101 is a leader and follower pair of six-joint arms",
+      "Knows what a gear ratio and a supply voltage are (Chapters 3 and 5)"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "grid-diagram.js",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 1024
+    },
+    "responsive": true,
+    "dependencies": ["../shared-libs/grid-diagram.js", "../shared-libs/grid-overlay.css"],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": false
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Side-by-side comparison with click-to-reveal sourced details and a find-the-box quiz",
+    "keyQuestions": [
+      "Which differences between the two kits change how you build the arm?",
+      "Which difference could destroy a servo if parts were swapped?",
+      "What evidence would show that the Hiwonder servos work with stock LeRobot?"
+    ],
+    "commonMisconceptions": [
+      "Two kits sold under the same arm name use the same servos",
+      "Any 12 V adapter is safe for any SO-ARM101 arm",
+      "A leader arm needs as much torque as the follower"
+    ],
+    "assessmentOpportunities": [
+      "Six quiz questions, each answered by clicking the matching box",
+      "Explain to a classmate which supply each arm of each kit needs"
+    ]
+  },
+  "ui": {
+    "controls": [
+      {"type": "button", "label": "Explore", "description": "Click any box to show its details"},
+      {"type": "button", "label": "Quiz Me", "description": "Answer six questions by clicking the matching box"},
+      {"type": "url-parameter", "label": "?edit=true", "description": "Drag zone corners to recalibrate the boxes"}
+    ]
+  },
+  "library": "Custom (grid-diagram.js)",
+  "chapter": ""
+}
