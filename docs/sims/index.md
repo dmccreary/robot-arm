@@ -20,6 +20,14 @@ Plotly, Venn.js).
     SO-ARM100/101: command and readback, leader/follower, and wiring.
     Used in [Appendix A](../appendices/pwm-servos/index.md).
 
+- **[SO-ARM101 Kits Side by Side](hiwonder-kit-comparison/index.md)**
+
+    [![SO-ARM101 Kits Side by Side](hiwonder-kit-comparison/hiwonder-kit-comparison.png)](hiwonder-kit-comparison/index.md)
+
+    This book's STS3215 kit beside the Hiwonder kit: servos, estimated price,
+    leader gear ratios, power and software. Click a box for the details.
+    Used in [Appendix C](../appendices/hiwonder/index.md).
+
 - **[Python Run Stage Sorter](python-run-stage-sorter/index.md)**
 
     [![Python Run Stage Sorter](python-run-stage-sorter/python-run-stage-sorter.png)](python-run-stage-sorter/index.md)

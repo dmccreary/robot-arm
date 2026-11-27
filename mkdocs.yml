@@ -12,7 +12,8 @@ site_url: 'https://dmccreary.github.io/robot-arm/'
 # `plugins/social_override.py` injects og:title, og:description, og:image,
 # og:type, og:url, and twitter:* meta tags on every page using each page's
 # frontmatter `title:` / `description:` / `image:` (falling back to the site-
-# wide values and `img/cover.png`). This is the Cairo-free path to social-
+# wide name and description; a page with no `image:` gets no image tags, so
+# give every page you expect to be shared an `image:`). This is the Cairo-free path to social-
 # media previews — works without `pip install "mkdocs-material[imaging]"`.
 # If the `social` plugin below is ever enabled, the same hook also rewrites
 # its auto-generated `/assets/images/social/...` URLs to point at the
@@ -138,6 +139,7 @@ nav:
       - List of MicroSims: sims/index.md
       - Learning Graph Viewer: sims/graph-viewer/index.md
       - Hobby PWM Servo vs. Serial Bus Servo: sims/pwm-vs-bus-servos/index.md
+      - SO-ARM101 Kits Side by Side: sims/hiwonder-kit-comparison/index.md
       - Python Run Stage Sorter: sims/python-run-stage-sorter/index.md
       - Virtual Environment Explorer: sims/virtual-environment-explorer/index.md
       - Traceback Detective: sims/traceback-detective/index.md
@@ -217,6 +219,7 @@ nav:
       - List of Appendices: appendices/index.md
       - "A. Why PWM Servos Won't Work": appendices/pwm-servos/index.md
       - "B. Unpacking": appendices/unpacking.md
+      - "C. The Hiwonder SO-ARM101 Kit": appendices/hiwonder/index.md
 
   - Glossary: glossary.md
   - FAQ: faq.md
