@@ -2,7 +2,7 @@
 title: "Ohm's Law Explorer"
 description: "Change the supply voltage and the load resistance in a simple loop and watch animated current dots speed up and slow down with the ammeter reading. Then solve five challenges that set a target current or power. Used in Chapter 3."
 status: built
-image: /sims/ohms-law-explorer/ohms-law-explorer.png
+image: sims/ohms-law-explorer/ohms-law-explorer.png
 og:image: /sims/ohms-law-explorer/ohms-law-explorer.png
 twitter:image: /sims/ohms-law-explorer/ohms-law-explorer.png
 social:

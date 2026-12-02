@@ -2,7 +2,7 @@
 title: "Print Defect Diagnoser"
 description: "Read about five common 3D print faults, each with what you see, its usual cause and its usual remedy. Then read eight descriptions of failed prints and decide which fault each one is. Used in Chapter 7."
 status: built
-image: /sims/print-defect-diagnoser/print-defect-diagnoser.png
+image: sims/print-defect-diagnoser/print-defect-diagnoser.png
 og:image: /sims/print-defect-diagnoser/print-defect-diagnoser.png
 twitter:image: /sims/print-defect-diagnoser/print-defect-diagnoser.png
 social:

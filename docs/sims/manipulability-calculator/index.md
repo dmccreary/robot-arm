@@ -2,7 +2,7 @@
 title: "Manipulability Calculator"
 description: "Bend the elbow of a two-link arm and watch its manipulability, its condition number and the ellipse at its tip. Then calculate the manipulability in six problems with the formula w = l1 × l2 × |sin(bend)|. Used in Chapter 19."
 status: built
-image: /sims/manipulability-calculator/manipulability-calculator.png
+image: sims/manipulability-calculator/manipulability-calculator.png
 og:image: /sims/manipulability-calculator/manipulability-calculator.png
 twitter:image: /sims/manipulability-calculator/manipulability-calculator.png
 social:

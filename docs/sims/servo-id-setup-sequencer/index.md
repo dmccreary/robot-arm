@@ -2,7 +2,7 @@
 title: "Servo ID Setup Sequencer"
 description: "Read the eight steps of giving one servo its ID, each with the reason it comes where it does. Then put eight shuffled step cards into the right order, with three attempts to get them all in place. Used in Chapter 8."
 status: built
-image: /sims/servo-id-setup-sequencer/servo-id-setup-sequencer.png
+image: sims/servo-id-setup-sequencer/servo-id-setup-sequencer.png
 og:image: /sims/servo-id-setup-sequencer/servo-id-setup-sequencer.png
 twitter:image: /sims/servo-id-setup-sequencer/servo-id-setup-sequencer.png
 social:

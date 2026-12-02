@@ -2,7 +2,7 @@
 title: "ROS Concept Matcher"
 description: "Read six ROS 2 and robot-description terms beside a picture of two nodes joined by one topic. Then match eight short descriptions to the terms Node, Topic, Message, Publisher, Subscriber and URDF. Used in Chapter 13."
 status: built
-image: /sims/ros-concept-matcher/ros-concept-matcher.png
+image: sims/ros-concept-matcher/ros-concept-matcher.png
 og:image: /sims/ros-concept-matcher/ros-concept-matcher.png
 twitter:image: /sims/ros-concept-matcher/ros-concept-matcher.png
 social:

@@ -2,7 +2,7 @@
 title: "Calibration Range Recorder"
 description: "Set the raw position of one joint at its middle pose and at the two ends of its sweep, and see the homing offset, the recorded range and its width in degrees. Then predict the result of a calibration run in six situations. Used in Chapter 8."
 status: built
-image: /sims/calibration-range-recorder/calibration-range-recorder.png
+image: sims/calibration-range-recorder/calibration-range-recorder.png
 og:image: /sims/calibration-range-recorder/calibration-range-recorder.png
 twitter:image: /sims/calibration-range-recorder/calibration-range-recorder.png
 social:

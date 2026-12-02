@@ -2,7 +2,7 @@
 title: "Encoder Resolution Reader"
 description: "Turn a shaft and change the number of encoder bits, and watch the step number, the step size and the reported angle on a dial with a magnified strip that shows single steps. Then solve five problems on step size, steps and degrees, and speed from two readings. Used in Chapter 5."
 status: built
-image: /sims/encoder-resolution-reader/encoder-resolution-reader.png
+image: sims/encoder-resolution-reader/encoder-resolution-reader.png
 og:image: /sims/encoder-resolution-reader/encoder-resolution-reader.png
 twitter:image: /sims/encoder-resolution-reader/encoder-resolution-reader.png
 social:

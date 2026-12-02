@@ -2,7 +2,7 @@
 title: "RRT Step Tracer"
 description: "Grow a small RRT tree one step at a time: move a random point, see which node is nearest, and watch the new node appear one step toward the point. Then carry out the step by hand in six problems. Used in Chapter 19."
 status: built
-image: /sims/rrt-step-tracer/rrt-step-tracer.png
+image: sims/rrt-step-tracer/rrt-step-tracer.png
 og:image: /sims/rrt-step-tracer/rrt-step-tracer.png
 twitter:image: /sims/rrt-step-tracer/rrt-step-tracer.png
 social:

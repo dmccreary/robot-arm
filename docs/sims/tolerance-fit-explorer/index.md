@@ -2,7 +2,7 @@
 title: "Tolerance Fit Explorer"
 description: "Set a designed hole size, a printer size error and a mating part size, and see whether the printed hole is too tight, snug, a good sliding fit or loose. Then predict the outcome for six cases before it is shown. Used in Chapter 7."
 status: built
-image: /sims/tolerance-fit-explorer/tolerance-fit-explorer.png
+image: sims/tolerance-fit-explorer/tolerance-fit-explorer.png
 og:image: /sims/tolerance-fit-explorer/tolerance-fit-explorer.png
 twitter:image: /sims/tolerance-fit-explorer/tolerance-fit-explorer.png
 social:

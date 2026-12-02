@@ -2,7 +2,7 @@
 title: "Trapezoid Profile Calculator"
 description: "Set a distance, a speed limit and an acceleration limit and watch the speed graph of a joint move change between a trapezoid and a triangle. Then calculate the times and the peak speed for six problems. Used in Chapter 11."
 status: built
-image: /sims/trapezoid-profile-calculator/trapezoid-profile-calculator.png
+image: sims/trapezoid-profile-calculator/trapezoid-profile-calculator.png
 og:image: /sims/trapezoid-profile-calculator/trapezoid-profile-calculator.png
 twitter:image: /sims/trapezoid-profile-calculator/trapezoid-profile-calculator.png
 social:

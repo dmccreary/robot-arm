@@ -2,7 +2,7 @@
 title: "Two-Link Workspace Explorer"
 description: "Seven reachability problems for a flat two-link arm: decide whether the tip can reach a target, given the link lengths and an elbow limit. Afterwards, an explore mode lets you change both links and the elbow limit and watch the reachable ring change shape. Used in Chapter 2."
 status: built
-image: /sims/two-link-workspace-explorer/two-link-workspace-explorer.png
+image: sims/two-link-workspace-explorer/two-link-workspace-explorer.png
 og:image: /sims/two-link-workspace-explorer/two-link-workspace-explorer.png
 twitter:image: /sims/two-link-workspace-explorer/two-link-workspace-explorer.png
 social:

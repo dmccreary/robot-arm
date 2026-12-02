@@ -2,7 +2,7 @@
 title: "Accuracy and Repeatability Targets"
 description: "Classify four sets of five landing points on a target as accurate, repeatable, both or neither, then see the mean point and the spread that decide the answer. Used in Chapter 2."
 status: built
-image: /sims/accuracy-repeatability-targets/accuracy-repeatability-targets.png
+image: sims/accuracy-repeatability-targets/accuracy-repeatability-targets.png
 og:image: /sims/accuracy-repeatability-targets/accuracy-repeatability-targets.png
 twitter:image: /sims/accuracy-repeatability-targets/accuracy-repeatability-targets.png
 social:

@@ -2,7 +2,7 @@
 title: "Sourcing Listing Checker"
 description: "Compare eight illustrative parts listings with a reference plan for an SO-ARM101 build and give each a verdict of Buy, Check first or Avoid, then see which field decided it. Used in Chapter 6."
 status: built
-image: /sims/sourcing-listing-checker/sourcing-listing-checker.png
+image: sims/sourcing-listing-checker/sourcing-listing-checker.png
 og:image: /sims/sourcing-listing-checker/sourcing-listing-checker.png
 twitter:image: /sims/sourcing-listing-checker/sourcing-listing-checker.png
 social:

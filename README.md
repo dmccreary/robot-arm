@@ -70,35 +70,47 @@ cd robot-arm
 
 ### Install Dependencies
 
-This project uses MkDocs with the Material theme:
+This project builds with both MkDocs Material and Zensical, the Rust-based
+successor to MkDocs from the Material for MkDocs team (see `AGENTS.md`):
 
 ```bash
 pip install mkdocs mkdocs-material
+pip install zensical
 ```
 
 ### Build and Serve Locally
 
-Build the site (strict mode turns broken links and missing files into errors):
+Build the site (strict mode turns broken links and missing files into errors)
+-- this remains the authoritative check, run from either environment:
 
 ```bash
 mkdocs build --strict
 ```
 
-Serve locally with live reload:
+A quicker check while iterating:
 
 ```bash
-mkdocs serve
+zensical build --strict
+```
+
+Serve locally with live reload. Prefer `zensical serve` -- it's what the
+live site actually builds with, and MkDocs doesn't rewrite relative
+`<iframe src>` paths the way Zensical does, so some MicroSim embeds can
+look broken under `mkdocs serve` even when they work live:
+
+```bash
+zensical serve
+# or: mkdocs serve
 ```
 
 Open your browser to `http://localhost:8000`.
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
-
-This builds the site and pushes it to the `gh-pages` branch.
+Deployment runs via GitHub Actions (`.github/workflows/docs.yml`) on every
+push to `main`: it installs Zensical, runs `zensical build --clean`, and
+publishes the `site/` output to GitHub Pages. There is no `mkdocs
+gh-deploy` step anymore -- just push to `main`.
 
 ## Repository Structure
 

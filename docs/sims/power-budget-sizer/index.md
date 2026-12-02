@@ -2,7 +2,7 @@
 title: "Power Budget Sizer"
 description: "Add the motor currents of four arm setups, apply the 1.25 margin factor, type the current the supply must deliver, then choose among three supplies. Used in Chapter 3."
 status: built
-image: /sims/power-budget-sizer/power-budget-sizer.png
+image: sims/power-budget-sizer/power-budget-sizer.png
 og:image: /sims/power-budget-sizer/power-budget-sizer.png
 twitter:image: /sims/power-budget-sizer/power-budget-sizer.png
 social:

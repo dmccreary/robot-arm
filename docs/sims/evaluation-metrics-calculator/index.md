@@ -2,7 +2,7 @@
 title: "Evaluation Metrics Calculator"
 description: "Change the number of trials, successes and violations in a test of an agent and watch the success rate and the violation rate. Then solve six problems about rates, a mean and a range. Used in Chapter 17."
 status: built
-image: /sims/evaluation-metrics-calculator/evaluation-metrics-calculator.png
+image: sims/evaluation-metrics-calculator/evaluation-metrics-calculator.png
 og:image: /sims/evaluation-metrics-calculator/evaluation-metrics-calculator.png
 twitter:image: /sims/evaluation-metrics-calculator/evaluation-metrics-calculator.png
 social:

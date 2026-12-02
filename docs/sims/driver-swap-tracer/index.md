@@ -2,7 +2,7 @@
 title: "Driver Swap Tracer"
 description: "Trace one call, move_to with shoulder_pan = 10 degrees, down through the layers of the arm library for three drivers: FakeArm, FeetechArm and DamiaoArm. Then choose what six calls do underneath. Used in Chapter 10."
 status: built
-image: /sims/driver-swap-tracer/driver-swap-tracer.png
+image: sims/driver-swap-tracer/driver-swap-tracer.png
 og:image: /sims/driver-swap-tracer/driver-swap-tracer.png
 twitter:image: /sims/driver-swap-tracer/driver-swap-tracer.png
 social:

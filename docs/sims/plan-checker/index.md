@@ -2,7 +2,7 @@
 title: "Plan Checker"
 description: "Check eight pick-and-place plans before the arm moves. Each plan is a numbered list of tool calls, and you name the one problem with it or say that the plan is valid. Used in Chapter 16."
 status: built
-image: /sims/plan-checker/plan-checker.png
+image: sims/plan-checker/plan-checker.png
 og:image: /sims/plan-checker/plan-checker.png
 twitter:image: /sims/plan-checker/plan-checker.png
 social:

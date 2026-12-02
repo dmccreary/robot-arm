@@ -2,7 +2,7 @@
 title: "File Path Resolver"
 description: "Work out which file a path reaches from a given working directory in eight problems on a small project folder tree, see each step of the resolution, then try your own paths. Used in Chapter 1."
 status: built
-image: /sims/file-path-resolver/file-path-resolver.png
+image: sims/file-path-resolver/file-path-resolver.png
 og:image: /sims/file-path-resolver/file-path-resolver.png
 twitter:image: /sims/file-path-resolver/file-path-resolver.png
 social:

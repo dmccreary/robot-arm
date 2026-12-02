@@ -1,7 +1,7 @@
 ---
 title: "The Lobster and the Arm: How OpenClaw Took Over the Internet"
 description: "A graphic-novel story of how a weekend AI assistant called OpenClaw exploded in popularity in 2026, what went wrong, and what it taught robot builders about keeping an agent on a safe leash."
-image: /stories/openclaw-lobster-and-the-arm/cover.png
+image: stories/openclaw-lobster-and-the-arm/cover.png
 og:image: /stories/openclaw-lobster-and-the-arm/cover.png
 twitter:image: /stories/openclaw-lobster-and-the-arm/cover.png
 social:

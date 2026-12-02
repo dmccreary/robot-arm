@@ -2,7 +2,7 @@
 title: "Script Policy Agent Sorter"
 description: "Sort eight situations into three kinds of control: a script, a learned policy or an agent. The deciding question is who chooses the next move: fixed code, a trained model, or a language model choosing tools. Used in Chapter 18."
 status: built
-image: /sims/script-policy-agent-sorter/script-policy-agent-sorter.png
+image: sims/script-policy-agent-sorter/script-policy-agent-sorter.png
 og:image: /sims/script-policy-agent-sorter/script-policy-agent-sorter.png
 twitter:image: /sims/script-policy-agent-sorter/script-policy-agent-sorter.png
 social:

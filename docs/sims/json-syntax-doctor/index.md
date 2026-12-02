@@ -2,7 +2,7 @@
 title: "JSON Syntax Doctor"
 description: "Judge six short JSON settings files against five JSON rules: mark the line that breaks a rule and name the rule, or decide that the file is valid. Used in Chapter 1."
 status: built
-image: /sims/json-syntax-doctor/json-syntax-doctor.png
+image: sims/json-syntax-doctor/json-syntax-doctor.png
 og:image: /sims/json-syntax-doctor/json-syntax-doctor.png
 twitter:image: /sims/json-syntax-doctor/json-syntax-doctor.png
 social:

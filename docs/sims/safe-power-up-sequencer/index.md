@@ -2,7 +2,7 @@
 title: "Safe Power-Up Sequencer"
 description: "Put the seven shuffled steps of the safe power-up sequence into the order you would do them, commit once, then read why each step sits where it does. Used in Chapter 3."
 status: built
-image: /sims/safe-power-up-sequencer/safe-power-up-sequencer.png
+image: sims/safe-power-up-sequencer/safe-power-up-sequencer.png
 og:image: /sims/safe-power-up-sequencer/safe-power-up-sequencer.png
 twitter:image: /sims/safe-power-up-sequencer/safe-power-up-sequencer.png
 social:

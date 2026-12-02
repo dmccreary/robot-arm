@@ -2,7 +2,7 @@
 title: "Singularity Spotter"
 description: "Bend the elbow of a two-link arm and watch the determinant fall, the condition number climb and the joint speeds grow as the arm straightens or folds. Then classify eight elbow angles as safe, near a singularity, or singular, from the size of sin(theta2). Used in Chapter 12."
 status: built
-image: /sims/singularity-spotter/singularity-spotter.png
+image: sims/singularity-spotter/singularity-spotter.png
 og:image: /sims/singularity-spotter/singularity-spotter.png
 twitter:image: /sims/singularity-spotter/singularity-spotter.png
 social:

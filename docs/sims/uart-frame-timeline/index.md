@@ -2,7 +2,7 @@
 title: "UART Frame Timeline"
 description: "Choose a baud rate and a packet and see every byte laid out as a ten-bit frame on a time line, with the total time to send it. Then answer five timing problems with the formula bytes times 10 divided by baud. Used in Chapter 4."
 status: built
-image: /sims/uart-frame-timeline/uart-frame-timeline.png
+image: sims/uart-frame-timeline/uart-frame-timeline.png
 og:image: /sims/uart-frame-timeline/uart-frame-timeline.png
 twitter:image: /sims/uart-frame-timeline/uart-frame-timeline.png
 social:

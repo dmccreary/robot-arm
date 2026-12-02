@@ -2,7 +2,7 @@
 title: "Packet Checksum Calculator"
 description: "Build a servo instruction packet and watch its checksum worked out in three steps: add from the ID, keep the low byte, flip every bit. Then calculate the checksum of six packets yourself. Used in Chapter 4."
 status: built
-image: /sims/packet-checksum-calculator/packet-checksum-calculator.png
+image: sims/packet-checksum-calculator/packet-checksum-calculator.png
 og:image: /sims/packet-checksum-calculator/packet-checksum-calculator.png
 twitter:image: /sims/packet-checksum-calculator/packet-checksum-calculator.png
 social:

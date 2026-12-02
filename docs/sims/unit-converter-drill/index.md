@@ -2,7 +2,7 @@
 title: "Unit Converter Drill"
 description: "Set a joint position in raw steps, degrees, radians or percent and see the other three units for a calibrated range you choose. Then calculate six conversions yourself and type the answers. Used in Chapter 10."
 status: built
-image: /sims/unit-converter-drill/unit-converter-drill.png
+image: sims/unit-converter-drill/unit-converter-drill.png
 og:image: /sims/unit-converter-drill/unit-converter-drill.png
 twitter:image: /sims/unit-converter-drill/unit-converter-drill.png
 social:

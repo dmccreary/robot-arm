@@ -2,7 +2,7 @@
 title: "Startup Order Sequencer"
 description: "Put the four startup steps and the three shutdown steps of a robot arm in order. In each of eight rounds you see the steps that are already done and choose the next one from three choices. Used in Chapter 18."
 status: built
-image: /sims/startup-order-sequencer/startup-order-sequencer.png
+image: sims/startup-order-sequencer/startup-order-sequencer.png
 og:image: /sims/startup-order-sequencer/startup-order-sequencer.png
 twitter:image: /sims/startup-order-sequencer/startup-order-sequencer.png
 social:

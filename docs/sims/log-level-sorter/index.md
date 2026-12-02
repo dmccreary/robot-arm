@@ -2,7 +2,7 @@
 title: "Log Level Sorter"
 description: "Set the minimum log level and watch which of eight messages from an arm program stay on the console. Then sort the same eight messages into the five log levels DEBUG, INFO, WARNING, ERROR and CRITICAL. Used in Chapter 13."
 status: built
-image: /sims/log-level-sorter/log-level-sorter.png
+image: sims/log-level-sorter/log-level-sorter.png
 og:image: /sims/log-level-sorter/log-level-sorter.png
 twitter:image: /sims/log-level-sorter/log-level-sorter.png
 social:

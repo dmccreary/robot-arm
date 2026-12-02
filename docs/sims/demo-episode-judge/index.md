@@ -2,7 +2,7 @@
 title: "Demo Episode Judge"
 description: "Read the five rules for recording good demonstration episodes for imitation learning. Then judge eight described episodes: is each one worth keeping, or must it be recorded again? Used in Chapter 14."
 status: built
-image: /sims/demo-episode-judge/demo-episode-judge.png
+image: sims/demo-episode-judge/demo-episode-judge.png
 og:image: /sims/demo-episode-judge/demo-episode-judge.png
 twitter:image: /sims/demo-episode-judge/demo-episode-judge.png
 social:

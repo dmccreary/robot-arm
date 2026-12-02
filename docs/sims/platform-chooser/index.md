@@ -2,7 +2,7 @@
 title: "Platform Chooser"
 description: "Set a weight for each of five criteria and watch the weighted totals of three robot arms reorder. Then recommend the SO-ARM101, the reBot B601-DM or the reBot B601-RS for six project situations, applying each requirement as a filter before weighing the rest. Used in Chapter 9."
 status: built
-image: /sims/platform-chooser/platform-chooser.png
+image: sims/platform-chooser/platform-chooser.png
 og:image: /sims/platform-chooser/platform-chooser.png
 twitter:image: /sims/platform-chooser/platform-chooser.png
 social:

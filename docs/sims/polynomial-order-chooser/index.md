@@ -2,7 +2,7 @@
 title: "Polynomial Order Chooser"
 description: "Compare a cubic, a quintic and a cubic spline: what each can control, and what the position and the acceleration of an example move look like. Then decide which kind each of eight trajectory requirements needs. Used in Chapter 19."
 status: built
-image: /sims/polynomial-order-chooser/polynomial-order-chooser.png
+image: sims/polynomial-order-chooser/polynomial-order-chooser.png
 og:image: /sims/polynomial-order-chooser/polynomial-order-chooser.png
 twitter:image: /sims/polynomial-order-chooser/polynomial-order-chooser.png
 social:

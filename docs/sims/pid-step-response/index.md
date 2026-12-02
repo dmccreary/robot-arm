@@ -2,7 +2,7 @@
 title: "PID Step Response"
 description: "Set the gains Kp, Ki and Kd of a toy joint, switch gravity on or off, and watch the plot of its step response with the overshoot, the settling time and the final angle. Then look at five responses and choose the gain change that fixes each one. Used in Chapter 5."
 status: built
-image: /sims/pid-step-response/pid-step-response.png
+image: sims/pid-step-response/pid-step-response.png
 og:image: /sims/pid-step-response/pid-step-response.png
 twitter:image: /sims/pid-step-response/pid-step-response.png
 social:

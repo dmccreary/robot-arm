@@ -2,7 +2,7 @@
 title: "Status Packet Decoder"
 description: "Click the bytes of a servo reply to see which field each one belongs to. Then classify six replies as a valid reading, a bad checksum, a servo-reported error or not a packet, by checking the header, length, checksum and error byte in order. Used in Chapter 4."
 status: built
-image: /sims/status-packet-decoder/status-packet-decoder.png
+image: sims/status-packet-decoder/status-packet-decoder.png
 og:image: /sims/status-packet-decoder/status-packet-decoder.png
 twitter:image: /sims/status-packet-decoder/status-packet-decoder.png
 social:

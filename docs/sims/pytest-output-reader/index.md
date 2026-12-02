@@ -2,7 +2,7 @@
 title: "Pytest Output Reader"
 description: "Read six real pytest failure messages from the lab's code, each with a bug put in on purpose, and decide which of six causes each one points to. Explore mode explains every cause and the fix it usually needs. Used in Chapter 13."
 status: built
-image: /sims/pytest-output-reader/pytest-output-reader.png
+image: sims/pytest-output-reader/pytest-output-reader.png
 og:image: /sims/pytest-output-reader/pytest-output-reader.png
 twitter:image: /sims/pytest-output-reader/pytest-output-reader.png
 social:

@@ -2,7 +2,7 @@
 title: "Maintenance Due Calculator"
 description: "Move three sliders to see when a maintenance task becomes due: the hours of use now, the hours at which the task was last done, and its interval. Then solve six problems about hours left, percent used and weeks until due. Used in Chapter 18."
 status: built
-image: /sims/maintenance-due-calculator/maintenance-due-calculator.png
+image: sims/maintenance-due-calculator/maintenance-due-calculator.png
 og:image: /sims/maintenance-due-calculator/maintenance-due-calculator.png
 twitter:image: /sims/maintenance-due-calculator/maintenance-due-calculator.png
 social:

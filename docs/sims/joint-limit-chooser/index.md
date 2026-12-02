@@ -2,7 +2,7 @@
 title: "Joint Limit Chooser"
 description: "Move a torque limit against the torque a task needs and watch a joint hold with margin, hold with little margin, or stall. Then recommend a torque limit for five joint tasks with the rule of thumb: the smallest limit that is at least 1.5 times the need. Used in Chapter 5."
 status: built
-image: /sims/joint-limit-chooser/joint-limit-chooser.png
+image: sims/joint-limit-chooser/joint-limit-chooser.png
 og:image: /sims/joint-limit-chooser/joint-limit-chooser.png
 twitter:image: /sims/joint-limit-chooser/joint-limit-chooser.png
 social:

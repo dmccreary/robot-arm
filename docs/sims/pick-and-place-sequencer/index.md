@@ -2,7 +2,7 @@
 title: "Pick and Place Sequencer"
 description: "Read the eight steps of a pick-and-place task, each with the reason it comes where it does. Then put eight shuffled step cards into the right order, with three attempts to get them all in place. Used in Chapter 11."
 status: built
-image: /sims/pick-and-place-sequencer/pick-and-place-sequencer.png
+image: sims/pick-and-place-sequencer/pick-and-place-sequencer.png
 og:image: /sims/pick-and-place-sequencer/pick-and-place-sequencer.png
 twitter:image: /sims/pick-and-place-sequencer/pick-and-place-sequencer.png
 social:

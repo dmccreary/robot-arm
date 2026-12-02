@@ -2,7 +2,7 @@
 title: "Traceback Detective"
 description: "Read five real Python tracebacks. For each one, click the line that names the error type, then click the frame you would check first, and see why. Used in Chapter 1."
 status: built
-image: /sims/traceback-detective/traceback-detective.png
+image: sims/traceback-detective/traceback-detective.png
 og:image: /sims/traceback-detective/traceback-detective.png
 twitter:image: /sims/traceback-detective/traceback-detective.png
 social:

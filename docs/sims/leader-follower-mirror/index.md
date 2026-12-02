@@ -2,7 +2,7 @@
 title: "Leader and Follower Mirror"
 description: "Six scenarios in which you predict where a follower arm's joint ends up when it copies a leader arm, stops at its own joint limits, and adds any calibration error. Afterwards, a free mode lets you move the leader's shoulder pan, elbow flex and wrist roll. Used in Chapter 2."
 status: built
-image: /sims/leader-follower-mirror/leader-follower-mirror.png
+image: sims/leader-follower-mirror/leader-follower-mirror.png
 og:image: /sims/leader-follower-mirror/leader-follower-mirror.png
 twitter:image: /sims/leader-follower-mirror/leader-follower-mirror.png
 social:

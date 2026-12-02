@@ -2,7 +2,7 @@
 title: "With Block Predictor"
 description: "Step through six short Python programs that use a fake robot arm and watch what happens to the error and to the torque. Then predict the outcome of each program before it is run. Used in Chapter 10."
 status: built
-image: /sims/with-block-predictor/with-block-predictor.png
+image: sims/with-block-predictor/with-block-predictor.png
 og:image: /sims/with-block-predictor/with-block-predictor.png
 twitter:image: /sims/with-block-predictor/with-block-predictor.png
 social:

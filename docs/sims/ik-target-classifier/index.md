@@ -2,7 +2,7 @@
 title: "IK Target Classifier"
 description: "Move a target around a two-link arm and see the ring of positions the tip can reach, with the elbow-up and elbow-down arms that reach it. Then classify eight targets as having two solutions, one solution, or being too far or too close to reach. Used in Chapter 12."
 status: built
-image: /sims/ik-target-classifier/ik-target-classifier.png
+image: sims/ik-target-classifier/ik-target-classifier.png
 og:image: /sims/ik-target-classifier/ik-target-classifier.png
 twitter:image: /sims/ik-target-classifier/ik-target-classifier.png
 social:

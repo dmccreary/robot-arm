@@ -2,7 +2,7 @@
 title: "Python Run Stage Sorter"
 description: "Open the six stages a Python script passes through between pressing Enter and seeing output, then sort five real error messages onto the stage that produces each one. Used in Chapter 1."
 status: built
-image: /sims/python-run-stage-sorter/python-run-stage-sorter.png
+image: sims/python-run-stage-sorter/python-run-stage-sorter.png
 og:image: /sims/python-run-stage-sorter/python-run-stage-sorter.png
 twitter:image: /sims/python-run-stage-sorter/python-run-stage-sorter.png
 social:

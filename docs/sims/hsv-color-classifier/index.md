@@ -2,7 +2,7 @@
 title: "HSV Color Classifier"
 description: "Set the hue, saturation and value of one pixel and see its color and which of the chapter's three color ranges contains it. Then classify eight pixels, given as OpenCV HSV values, as red, green, blue, or none of the three. Used in Chapter 14."
 status: built
-image: /sims/hsv-color-classifier/hsv-color-classifier.png
+image: sims/hsv-color-classifier/hsv-color-classifier.png
 og:image: /sims/hsv-color-classifier/hsv-color-classifier.png
 twitter:image: /sims/hsv-color-classifier/hsv-color-classifier.png
 social:

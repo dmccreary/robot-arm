@@ -2,7 +2,7 @@
 title: "Workcell Hazard Spotter"
 description: "Look at eight numbered items in a schematic desk scene with a robot arm and classify each one as a pinch point, a collision hazard, an electrical hazard or acceptable. Used in Chapter 3."
 status: built
-image: /sims/workcell-hazard-spotter/workcell-hazard-spotter.png
+image: sims/workcell-hazard-spotter/workcell-hazard-spotter.png
 og:image: /sims/workcell-hazard-spotter/workcell-hazard-spotter.png
 twitter:image: /sims/workcell-hazard-spotter/workcell-hazard-spotter.png
 social:

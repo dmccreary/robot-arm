@@ -2,7 +2,7 @@
 title: "Injection Spotter"
 description: "Sort eight pieces of text that an agent might read into three classes: a real request from the user, plain data, or an injection that tries to give the agent an order. Used in Chapter 17."
 status: built
-image: /sims/injection-spotter/injection-spotter.png
+image: sims/injection-spotter/injection-spotter.png
 og:image: /sims/injection-spotter/injection-spotter.png
 twitter:image: /sims/injection-spotter/injection-spotter.png
 social:

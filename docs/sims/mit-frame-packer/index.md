@@ -2,7 +2,7 @@
 title: "MIT Frame Packer"
 description: "Set the position, speed, Kp, Kd and torque of an MIT-mode command for a Damiao motor and see each value become a whole number, its hexadecimal form and the eight bytes of the CAN frame. Then work out the whole number yourself in six problems. Used in Chapter 9."
 status: built
-image: /sims/mit-frame-packer/mit-frame-packer.png
+image: sims/mit-frame-packer/mit-frame-packer.png
 og:image: /sims/mit-frame-packer/mit-frame-packer.png
 twitter:image: /sims/mit-frame-packer/mit-frame-packer.png
 social:

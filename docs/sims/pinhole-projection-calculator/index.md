@@ -2,7 +2,7 @@
 title: "Pinhole Projection Calculator"
 description: "Move a point in front of a pinhole camera and watch the pixel where it lands. Then use the pinhole formula in six problems: five ask for a pixel coordinate, and one runs the formula backward from a pixel and a depth to a distance. Used in Chapter 14."
 status: built
-image: /sims/pinhole-projection-calculator/pinhole-projection-calculator.png
+image: sims/pinhole-projection-calculator/pinhole-projection-calculator.png
 og:image: /sims/pinhole-projection-calculator/pinhole-projection-calculator.png
 twitter:image: /sims/pinhole-projection-calculator/pinhole-projection-calculator.png
 social:

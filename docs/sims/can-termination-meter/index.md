@@ -2,7 +2,7 @@
 title: "CAN Termination Meter"
 description: "Switch 120 ohm terminators on and off on a CAN bus and watch a resistance meter between CAN_H and CAN_L respond. Then diagnose six meter readings as healthy, one terminator missing, none or a broken wire, an extra terminator, or a short circuit. Used in Chapter 4."
 status: built
-image: /sims/can-termination-meter/can-termination-meter.png
+image: sims/can-termination-meter/can-termination-meter.png
 og:image: /sims/can-termination-meter/can-termination-meter.png
 twitter:image: /sims/can-termination-meter/can-termination-meter.png
 social:

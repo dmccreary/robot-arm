@@ -2,7 +2,7 @@
 title: "Tool Call Checker"
 description: "Act as the validator for the arm's move_to_pose tool. Check eight tool calls against the schema and name the first problem with each one, or say that the call is valid. Used in Chapter 15."
 status: built
-image: /sims/tool-call-checker/tool-call-checker.png
+image: sims/tool-call-checker/tool-call-checker.png
 og:image: /sims/tool-call-checker/tool-call-checker.png
 twitter:image: /sims/tool-call-checker/tool-call-checker.png
 social:

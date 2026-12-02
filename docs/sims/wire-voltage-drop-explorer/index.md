@@ -2,7 +2,7 @@
 title: "Wire Voltage-Drop Explorer"
 description: "Choose a wire gauge, a wire length and a load current for a 12 V arm supply and see how much voltage is lost in the wires, with animated current dots and wire thickness that follows the gauge. Then pick the thinnest safe wire for five loads. Used in Chapter 3."
 status: built
-image: /sims/wire-voltage-drop-explorer/wire-voltage-drop-explorer.png
+image: sims/wire-voltage-drop-explorer/wire-voltage-drop-explorer.png
 og:image: /sims/wire-voltage-drop-explorer/wire-voltage-drop-explorer.png
 twitter:image: /sims/wire-voltage-drop-explorer/wire-voltage-drop-explorer.png
 social:

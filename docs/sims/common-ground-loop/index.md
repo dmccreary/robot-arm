@@ -2,7 +2,7 @@
 title: "Common Ground Loop"
 description: "A 5 V controller and a 12 V motor driver each have their own supply. Predict what the driver's input reads with and without a shared ground wire, and watch the signal's current loop appear and vanish. Used in Chapter 3."
 status: built
-image: /sims/common-ground-loop/common-ground-loop.png
+image: sims/common-ground-loop/common-ground-loop.png
 og:image: /sims/common-ground-loop/common-ground-loop.png
 twitter:image: /sims/common-ground-loop/common-ground-loop.png
 social:

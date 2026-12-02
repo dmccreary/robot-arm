@@ -2,7 +2,7 @@
 title: "Assembly Fault Finder"
 description: "Read six causes of faults on an SO-ARM101, each with what it looks like and what to check first. Then read eight symptoms and choose the most likely cause of each. Used in Chapter 8."
 status: built
-image: /sims/assembly-fault-finder/assembly-fault-finder.png
+image: sims/assembly-fault-finder/assembly-fault-finder.png
 og:image: /sims/assembly-fault-finder/assembly-fault-finder.png
 twitter:image: /sims/assembly-fault-finder/assembly-fault-finder.png
 social:

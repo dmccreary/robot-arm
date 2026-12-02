@@ -2,7 +2,7 @@
 title: "Fuse and E-Stop Power Path"
 description: "A 12 V supply, a fuse, an E-stop contact and an arm motor board in series. Predict whether the arm runs, the fuse blows, or the E-stop stops the arm in six situations, watch the current dots stop, then explore your own fuse, load and E-stop settings. Used in Chapter 3."
 status: built
-image: /sims/protected-power-path/protected-power-path.png
+image: sims/protected-power-path/protected-power-path.png
 og:image: /sims/protected-power-path/protected-power-path.png
 twitter:image: /sims/protected-power-path/protected-power-path.png
 social:

@@ -2,7 +2,7 @@
 title: "Degrees of Freedom Counter"
 description: "Use the counting rule on eight mechanisms, from a door hinge to the reBot-DevArm: read the joints each one contains and work out its degrees of freedom. Used in Chapter 2."
 status: built
-image: /sims/degrees-of-freedom-counter/degrees-of-freedom-counter.png
+image: sims/degrees-of-freedom-counter/degrees-of-freedom-counter.png
 og:image: /sims/degrees-of-freedom-counter/degrees-of-freedom-counter.png
 twitter:image: /sims/degrees-of-freedom-counter/degrees-of-freedom-counter.png
 social:

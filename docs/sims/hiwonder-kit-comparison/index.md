@@ -2,7 +2,7 @@
 title: "SO-ARM101 Kits Side by Side"
 description: "An interactive side-by-side infographic comparing this book's SO-ARM101 kit (Feetech STS3215 servos) with the Hiwonder SO-ARM101 kit (HX-10HM and HX-30HM servos): servos, estimated price, leader gear ratios, power and software."
 status: built
-image: /sims/hiwonder-kit-comparison/hiwonder-kit-comparison.png
+image: sims/hiwonder-kit-comparison/hiwonder-kit-comparison.png
 og:image: /sims/hiwonder-kit-comparison/hiwonder-kit-comparison.png
 twitter:image: /sims/hiwonder-kit-comparison/hiwonder-kit-comparison.png
 social:

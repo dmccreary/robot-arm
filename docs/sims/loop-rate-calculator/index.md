@@ -2,7 +2,7 @@
 title: "Loop Rate Calculator"
 description: "Set a target rate and the work done in each cycle, and compare the rate that a naive loop and a scheduled loop really achieve. Then calculate six periods and rates yourself. Used in Chapter 11."
 status: built
-image: /sims/loop-rate-calculator/loop-rate-calculator.png
+image: sims/loop-rate-calculator/loop-rate-calculator.png
 og:image: /sims/loop-rate-calculator/loop-rate-calculator.png
 twitter:image: /sims/loop-rate-calculator/loop-rate-calculator.png
 social:

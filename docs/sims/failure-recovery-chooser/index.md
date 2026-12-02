@@ -2,7 +2,7 @@
 title: "Failure Recovery Chooser"
 description: "Choose the best next action for an agent in eight situations where something has gone wrong. The four actions are retry once, replan, ask a human and stop the arm. Used in Chapter 16."
 status: built
-image: /sims/failure-recovery-chooser/failure-recovery-chooser.png
+image: sims/failure-recovery-chooser/failure-recovery-chooser.png
 og:image: /sims/failure-recovery-chooser/failure-recovery-chooser.png
 twitter:image: /sims/failure-recovery-chooser/failure-recovery-chooser.png
 social:

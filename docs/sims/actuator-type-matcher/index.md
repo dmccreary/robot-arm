@@ -2,7 +2,7 @@
 title: "Actuator Type Matcher"
 description: "Read a comparison of three families of actuator, the hobby servo, the serial bus servo and the brushless CAN actuator, and then match eight short descriptions to the family each one fits. Used in Chapter 5."
 status: built
-image: /sims/actuator-type-matcher/actuator-type-matcher.png
+image: sims/actuator-type-matcher/actuator-type-matcher.png
 og:image: /sims/actuator-type-matcher/actuator-type-matcher.png
 twitter:image: /sims/actuator-type-matcher/actuator-type-matcher.png
 social:

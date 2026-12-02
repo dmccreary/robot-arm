@@ -2,7 +2,7 @@
 title: "Agent or Workflow Sorter"
 description: "Sort eight described systems into four classes: ordinary program, chatbot, workflow or agent. The deciding question is who chooses the next step, the code or the model, and whether there are tools. Used in Chapter 15."
 status: built
-image: /sims/agent-or-workflow-sorter/agent-or-workflow-sorter.png
+image: sims/agent-or-workflow-sorter/agent-or-workflow-sorter.png
 og:image: /sims/agent-or-workflow-sorter/agent-or-workflow-sorter.png
 twitter:image: /sims/agent-or-workflow-sorter/agent-or-workflow-sorter.png
 social:

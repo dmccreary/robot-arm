@@ -2,7 +2,7 @@
 title: "Virtual Environment Explorer"
 description: "Predict what an import or a pip install does in eight terminal situations while the package lists of system Python and two virtual environments stay in view, then run your own commands. Used in Chapter 1."
 status: built
-image: /sims/virtual-environment-explorer/virtual-environment-explorer.png
+image: sims/virtual-environment-explorer/virtual-environment-explorer.png
 og:image: /sims/virtual-environment-explorer/virtual-environment-explorer.png
 twitter:image: /sims/virtual-environment-explorer/virtual-environment-explorer.png
 social:

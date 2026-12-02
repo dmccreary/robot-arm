@@ -2,7 +2,7 @@
 title: "Robot Arm Part Identifier"
 description: "A labeling MicroSim for a six-axis robot arm: explore the seven named parts (base, shoulder, upper arm, elbow, forearm, wrist and end effector), then click each part as it is named. Used in Chapter 2."
 status: built
-image: /sims/robot-arm-part-identifier/robot-arm-part-identifier.png
+image: sims/robot-arm-part-identifier/robot-arm-part-identifier.png
 og:image: /sims/robot-arm-part-identifier/robot-arm-part-identifier.png
 twitter:image: /sims/robot-arm-part-identifier/robot-arm-part-identifier.png
 social:

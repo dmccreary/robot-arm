@@ -2,7 +2,7 @@
 title: Hobby PWM Servo vs. Serial Bus Servo
 description: An interactive side-by-side comparison showing why a hobby PWM servo such as the MG995 cannot replace the STS3215 serial bus servos in an SO-ARM100/101 robot arm.
 status: built
-image: /sims/pwm-vs-bus-servos/pwm-vs-bus-servos.png
+image: sims/pwm-vs-bus-servos/pwm-vs-bus-servos.png
 og:image: /sims/pwm-vs-bus-servos/pwm-vs-bus-servos.png
 twitter:image: /sims/pwm-vs-bus-servos/pwm-vs-bus-servos.png
 social:

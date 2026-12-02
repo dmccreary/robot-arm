@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{#
+  Per-page social preview meta tags (og:*/twitter:*), ported from the
+  MkDocs `hooks:` entry at plugins/social_override.py (an `on_post_page`
+  hook) so the same feature works under both MkDocs and Zensical --
+  `hooks:` entries are silently ignored under Zensical. The old hook only
+  ADDED a tag when it wasn't already present in the rendered HTML; this
+  template can't inspect previously-rendered HTML the same way, but that's
+  fine here because the `social` plugin is commented out in `plugins:`
+  for both builders, so nothing else is emitting these tags to collide
+  with. If `social` is ever enabled, give every page with `image:`
+  frontmatter a `social: {cards: false}` frontmatter key too, to avoid a
+  duplicate og:image tag (see the Zensical conversion-plan.md /
+  fleet-rollout-status.md in the zensical-test repo for why).
+
+  `image:` frontmatter must be docs/-relative with no leading "/" --
+  config.site_url already ends in one, so a leading slash on `image:`
+  would produce a double slash in the published URL.
+
+  NOTE: the old hook set og:type to "website" on the homepage and
+  "article" elsewhere, using `page.is_homepage`. That attribute is NOT
+  reliable across both builders -- confirmed empirically, Zensical's
+  page object does not report the homepage as true the way MkDocs'
+  does, and `page.file.src_path` turned out not to be exposed the same
+  way either (tried and confirmed wrong on Zensical). Comparing the
+  page's own canonical URL to the site's root URL is plain string
+  comparison with no page-object semantics involved, and is confirmed
+  identical on both builders.
+#}
+{% block extrahead %}
+  {{ super() }}
+  {% set image = page.meta.image if page and page.meta else None %}
+  {% set is_home = page and page.canonical_url == config.site_url %}
+  {% set social_title = (page.meta.title if page and page.meta and page.meta.title else (page.title if page else config.site_name)) %}
+  {% set social_description = (page.meta.description if page and page.meta and page.meta.description else config.site_description) %}
+  <meta property="og:type" content="{{ 'website' if is_home else 'article' }}">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ social_title }}">
+  <meta property="og:description" content="{{ social_description }}">
+  {% if page %}<meta property="og:url" content="{{ page.canonical_url }}">{% endif %}
+  {% if image %}<meta property="og:image" content="{{ config.site_url ~ image }}">{% endif %}
+  <meta name="twitter:card" content="{{ 'summary_large_image' if image else 'summary' }}">
+  <meta name="twitter:title" content="{{ social_title }}">
+  <meta name="twitter:description" content="{{ social_description }}">
+  {% if image %}<meta name="twitter:image" content="{{ config.site_url ~ image }}">{% endif %}
+{% endblock %}

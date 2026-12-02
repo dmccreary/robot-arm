@@ -2,7 +2,7 @@
 title: "Skill File Checker"
 description: "Check eight skill-file headers against the five rules of the OpenClaw skill format. For each header, say that it is valid or name the one rule that it breaks. Used in Chapter 15."
 status: built
-image: /sims/skill-file-checker/skill-file-checker.png
+image: sims/skill-file-checker/skill-file-checker.png
 og:image: /sims/skill-file-checker/skill-file-checker.png
 twitter:image: /sims/skill-file-checker/skill-file-checker.png
 social:

@@ -2,7 +2,7 @@
 title: "Transform Chain Calculator"
 description: "Turn the two joints of a flat two-link arm and watch the two link vectors add up to the position of the tip. Then work out one coordinate of the tip in six problems, using the forward kinematics formulas, and check each answer. Used in Chapter 12."
 status: built
-image: /sims/transform-chain-calculator/transform-chain-calculator.png
+image: sims/transform-chain-calculator/transform-chain-calculator.png
 og:image: /sims/transform-chain-calculator/transform-chain-calculator.png
 twitter:image: /sims/transform-chain-calculator/transform-chain-calculator.png
 social:

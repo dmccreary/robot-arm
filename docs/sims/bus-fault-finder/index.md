@@ -2,7 +2,7 @@
 title: "Bus Fault Finder"
 description: "Read eight symptom reports from a servo bus, each with a scan result and the bytes received, and choose the most likely of six causes: wrong port, no motor power, baud rate mismatch, duplicate ID, broken chain link, or noise and a missing ground. Used in Chapter 4."
 status: built
-image: /sims/bus-fault-finder/bus-fault-finder.png
+image: sims/bus-fault-finder/bus-fault-finder.png
 og:image: /sims/bus-fault-finder/bus-fault-finder.png
 twitter:image: /sims/bus-fault-finder/bus-fault-finder.png
 social:

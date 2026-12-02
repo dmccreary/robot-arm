@@ -2,7 +2,7 @@
 title: "Landed Cost Calculator"
 description: "Change the sticker price, shipping, tax and fees of a parts order and watch the landed cost and the overhead on a stacked bar, then solve five problems on real and illustrative orders. Used in Chapter 6."
 status: built
-image: /sims/landed-cost-calculator/landed-cost-calculator.png
+image: sims/landed-cost-calculator/landed-cost-calculator.png
 og:image: /sims/landed-cost-calculator/landed-cost-calculator.png
 twitter:image: /sims/landed-cost-calculator/landed-cost-calculator.png
 social:

@@ -2,7 +2,7 @@
 title: "Defense Layer Matcher"
 description: "Match eight requests from an agent to the safety layer that refuses each one first. The six layers are role, rate limit, schema, workspace, confirmation and the stop state. Used in Chapter 17."
 status: built
-image: /sims/defense-layer-matcher/defense-layer-matcher.png
+image: sims/defense-layer-matcher/defense-layer-matcher.png
 og:image: /sims/defense-layer-matcher/defense-layer-matcher.png
 twitter:image: /sims/defense-layer-matcher/defense-layer-matcher.png
 social:

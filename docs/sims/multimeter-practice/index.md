@@ -2,7 +2,7 @@
 title: "Multimeter Practice"
 description: "Set a virtual multimeter's mode, choose whether the circuit power is on, and connect the probes across two points or in series, then read the display. Six tasks from this book's circuits check that you can make all three choices correctly. Used in Chapter 7."
 status: built
-image: /sims/multimeter-practice/multimeter-practice.png
+image: sims/multimeter-practice/multimeter-practice.png
 og:image: /sims/multimeter-practice/multimeter-practice.png
 twitter:image: /sims/multimeter-practice/multimeter-practice.png
 social:

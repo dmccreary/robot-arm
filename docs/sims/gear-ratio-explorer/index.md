@@ -2,7 +2,7 @@
 title: "Gear Ratio Explorer"
 description: "Set a gear ratio, a motor speed, a motor torque and an efficiency, and watch a small motor gear turn many times for each turn of the output while the output speed and torque update. Then solve five gear problems. Used in Chapter 5."
 status: built
-image: /sims/gear-ratio-explorer/gear-ratio-explorer.png
+image: sims/gear-ratio-explorer/gear-ratio-explorer.png
 og:image: /sims/gear-ratio-explorer/gear-ratio-explorer.png
 twitter:image: /sims/gear-ratio-explorer/gear-ratio-explorer.png
 social:

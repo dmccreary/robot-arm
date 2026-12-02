@@ -2,7 +2,7 @@
 title: "HTTP Status Reader"
 description: "Read eight HTTP status codes that come back from the arm's tool server or from a model provider, and choose what the client should do about each one. Used in Chapter 16."
 status: built
-image: /sims/http-status-reader/http-status-reader.png
+image: sims/http-status-reader/http-status-reader.png
 og:image: /sims/http-status-reader/http-status-reader.png
 twitter:image: /sims/http-status-reader/http-status-reader.png
 social:

@@ -2,7 +2,7 @@
 title: "H-Bridge Current Paths"
 description: "Set the four switches of an H-bridge motor driver and predict whether the motor runs forward, runs in reverse, coasts, brakes, or short-circuits the supply, then watch animated current dots follow the closed path. Used in Chapter 5."
 status: built
-image: /sims/h-bridge-current-paths/h-bridge-current-paths.png
+image: sims/h-bridge-current-paths/h-bridge-current-paths.png
 og:image: /sims/h-bridge-current-paths/h-bridge-current-paths.png
 twitter:image: /sims/h-bridge-current-paths/h-bridge-current-paths.png
 social:

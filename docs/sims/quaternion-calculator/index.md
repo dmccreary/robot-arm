@@ -2,7 +2,7 @@
 title: "Quaternion Calculator"
 description: "Choose an axis and an angle and read the four numbers of the unit quaternion for that turn, with a picture of the half angle that the formula uses. Then calculate quaternion components, turn angles and SLERP angles in six problems. Used in Chapter 19."
 status: built
-image: /sims/quaternion-calculator/quaternion-calculator.png
+image: sims/quaternion-calculator/quaternion-calculator.png
 og:image: /sims/quaternion-calculator/quaternion-calculator.png
 twitter:image: /sims/quaternion-calculator/quaternion-calculator.png
 social:
